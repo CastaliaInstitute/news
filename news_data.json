@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:04:37.036401",
+  "generated_at": "2026-11-28T23:04:48.508157",
   "total_items": 10,
   "items": [
     {
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.027487147782643117,
+      "relevance_score": 0.02755985174036153,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -76,11 +76,11 @@
     },
     {
       "type": "article",
-      "title": "Moratorium",
+      "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "url": "https://tinysfo.com/",
       "source": "Hacker News",
-      "date": "2026-11-28T17:53:02",
+      "date": "2026-11-28T20:19:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -89,9 +89,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Moratorium",
+          "title": "Show HN: I made a tiny live replica of SFO",
           "publisher": "Hacker News",
-          "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+          "url": "https://tinysfo.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -120,11 +120,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: I made a tiny live replica of SFO",
+      "title": "PocketBase has moved off GitHub",
       "description": "Comments",
-      "url": "https://tinysfo.com/",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
-      "date": "2026-11-28T20:19:37",
+      "date": "2026-11-28T22:12:15",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,31 +133,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: I made a tiny live replica of SFO",
+          "title": "PocketBase has moved off GitHub",
           "publisher": "Hacker News",
-          "url": "https://tinysfo.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "description": "Comments",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "source": "Hacker News",
-      "date": "2026-11-28T20:07:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Gmail \"Send as\" ends January 2027",
-          "publisher": "Hacker News",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
         }
       ],
       "faculty_summary": "Comments"
@@ -208,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
       "description": "Comments",
-      "url": "https://trost.co/venndetta/",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "source": "Hacker News",
-      "date": "2026-11-28T21:47:13",
+      "date": "2026-11-28T17:53:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +199,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
           "publisher": "Hacker News",
-          "url": "https://trost.co/venndetta/"
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "description": "Comments",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "date": "2026-11-28T15:55:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
         }
       ],
       "faculty_summary": "Comments"
