@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:04:35.432425",
+  "generated_at": "2026-11-28T22:04:37.036401",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05511833056772677,
+      "relevance_score": 0.05516048656583703,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02776997970284436,
+      "relevance_score": 0.027487147782643117,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -76,7 +76,7 @@
     },
     {
       "type": "article",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "title": "Moratorium",
       "description": "Comments",
       "url": "https://cs.stanford.edu/~knuth/moratorium.html",
       "source": "Hacker News",
@@ -89,31 +89,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "title": "Moratorium",
           "publisher": "Hacker News",
           "url": "https://cs.stanford.edu/~knuth/moratorium.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "description": "Comments",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "source": "Hacker News",
-      "date": "2026-11-28T20:07:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Gmail \"Send as\" ends January 2027",
-          "publisher": "Hacker News",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
         }
       ],
       "faculty_summary": "Comments"
@@ -142,50 +120,6 @@
     },
     {
       "type": "article",
-      "title": "Computer Disease",
-      "description": "Comments",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News",
-      "date": "2026-11-28T17:12:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Computer Disease",
-          "publisher": "Hacker News",
-          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "description": "Comments",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News",
-      "date": "2026-11-28T10:37:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "publisher": "Hacker News",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
       "url": "https://tinysfo.com/",
@@ -208,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "5.0 Earthquake West of LA",
+      "title": "Gmail \"Send as\" ends January 2027",
       "description": "Comments",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
-      "date": "2026-11-28T17:53:53",
+      "date": "2026-11-28T20:07:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +155,75 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "5.0 Earthquake West of LA",
+          "title": "Gmail \"Send as\" ends January 2027",
           "publisher": "Hacker News",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive"
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Computer Disease (2020)",
+      "description": "Comments",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "Hacker News",
+      "date": "2026-11-28T17:12:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Computer Disease (2020)",
+          "publisher": "Hacker News",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "description": "Comments",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News",
+      "date": "2026-11-28T10:37:40",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "publisher": "Hacker News",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "description": "Comments",
+      "url": "https://trost.co/venndetta/",
+      "source": "Hacker News",
+      "date": "2026-11-28T21:47:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+          "publisher": "Hacker News",
+          "url": "https://trost.co/venndetta/"
         }
       ],
       "faculty_summary": "Comments"
