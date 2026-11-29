@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:04:17.206064",
+  "generated_at": "2026-11-29T20:04:54.970261",
   "total_items": 10,
   "items": [
     {
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02754510040139059,
+      "relevance_score": 0.026980978354288813,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -73,6 +73,28 @@
         }
       ],
       "faculty_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+    },
+    {
+      "type": "article",
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "description": "Comments",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News",
+      "date": "2026-11-29T18:35:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why I can't sell you a \u20ac1 email inbox",
+          "publisher": "Hacker News",
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -164,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "title": "Underrated reasons to be thankful VI",
       "description": "Comments",
-      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "url": "https://dynomight.net/thanks-6/",
       "source": "Hacker News",
-      "date": "2026-11-29T16:32:52",
+      "date": "2026-11-29T18:03:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -177,20 +199,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+          "title": "Underrated reasons to be thankful VI",
           "publisher": "Hacker News",
-          "url": "https://bbenchoff.com/pages/Salesforce.html"
+          "url": "https://dynomight.net/thanks-6/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "title": "A curated selection of Arc-inspired browsers",
       "description": "Comments",
-      "url": "https://github.com/abedegno/borland-reborn",
+      "url": "https://arclikes.com",
       "source": "Hacker News",
-      "date": "2026-11-29T12:51:39",
+      "date": "2026-11-29T18:35:45",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,31 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Borland's DOS compilers, rebuilt from their own binaries",
+          "title": "A curated selection of Arc-inspired browsers",
           "publisher": "Hacker News",
-          "url": "https://github.com/abedegno/borland-reborn"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "description": "Comments",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "source": "Hacker News",
-      "date": "2026-11-29T18:35:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why I can't sell you a \u20ac1 email inbox",
-          "publisher": "Hacker News",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+          "url": "https://arclikes.com"
         }
       ],
       "faculty_summary": "Comments"
