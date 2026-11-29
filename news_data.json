@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:05:52.272794",
+  "generated_at": "2026-11-29T03:05:32.303811",
   "total_items": 10,
   "items": [
     {
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.027091030155137058,
+      "relevance_score": 0.026980978354288813,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -186,6 +186,28 @@
     },
     {
       "type": "article",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "description": "Comments",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "date": "2026-11-28T20:07:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "publisher": "Hacker News",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "description": "Comments",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -202,28 +224,6 @@
           "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
           "publisher": "Hacker News",
           "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Computer Disease (2020)",
-      "description": "Comments",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News",
-      "date": "2026-11-28T17:12:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Computer Disease (2020)",
-          "publisher": "Hacker News",
-          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
         }
       ],
       "faculty_summary": "Comments"
