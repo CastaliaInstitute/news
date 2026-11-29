@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:04:36.604973",
+  "generated_at": "2026-11-29T18:05:09.001021",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05465093081647268,
+      "relevance_score": 0.054506702246033274,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0278466226439594,
+      "relevance_score": 0.02754510040139059,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -73,6 +73,50 @@
         }
       ],
       "faculty_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+    },
+    {
+      "type": "article",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:12:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2611.27425"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "If you want failover to work well, use it often",
+      "description": "Comments",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:02:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "If you want failover to work well, use it often",
+          "publisher": "Hacker News",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -92,50 +136,6 @@
           "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
           "publisher": "Hacker News",
           "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Your family should have a shared two-factor authentication code",
-      "description": "Comments",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "source": "Hacker News",
-      "date": "2026-11-29T13:02:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Your family should have a shared two-factor authentication code",
-          "publisher": "Hacker News",
-          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-      "description": "Comments",
-      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "source": "Hacker News",
-      "date": "2026-11-29T15:38:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-          "publisher": "Hacker News",
-          "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"
         }
       ],
       "faculty_summary": "Comments"
@@ -164,11 +164,11 @@
     },
     {
       "type": "article",
-      "title": "Google account banned due to Gemini usage",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
       "description": "Comments",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
       "source": "Hacker News",
-      "date": "2026-11-29T14:01:07",
+      "date": "2026-11-29T16:32:52",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -177,31 +177,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google account banned due to Gemini usage",
+          "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
           "publisher": "Hacker News",
-          "url": "https://twitter.com/complex_maths/status/2126864616538165581"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Disk Utility needs loving care and attention",
-      "description": "Comments",
-      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-      "source": "Hacker News",
-      "date": "2026-11-28T14:37:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Disk Utility needs loving care and attention",
-          "publisher": "Hacker News",
-          "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/"
+          "url": "https://bbenchoff.com/pages/Salesforce.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -224,6 +202,28 @@
           "title": "An exhaustive review of design tool hover areas",
           "publisher": "Hacker News",
           "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Your family should have a shared two-factor authentication code",
+      "description": "Comments",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "source": "Hacker News",
+      "date": "2026-11-29T13:02:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Your family should have a shared two-factor authentication code",
+          "publisher": "Hacker News",
+          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
         }
       ],
       "faculty_summary": "Comments"
