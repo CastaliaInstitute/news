@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-11-29T09:05:14.702647",
+  "generated_at": "2026-11-29T10:05:00.266002",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview",
+      "source": "Hugging Face",
+      "date": "2026-11-29T10:04:54.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "metis17",
+          "text-generation",
+          "metis",
+          "preview",
+          "reasoning",
+          "tool-use",
+          "mixture-of-experts",
+          "mamba",
+          "conversational",
+          "custom_code",
+          "base_model:Lernex/Metis-1.7-Logos-Base",
+          "base_model:finetune:Lernex/Metis-1.7-Logos-Base",
+          "license:apache-2.0",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.0694786641328462,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -17,7 +56,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.054506702246033274,
+      "relevance_score": 0.05069097038081807,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -39,7 +78,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.031864931902011194,
+      "relevance_score": 0.027293442465669192,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +103,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02687225693742461,
+      "relevance_score": 0.026930399510505174,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -120,11 +159,11 @@
     },
     {
       "type": "article",
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
       "description": "Comments",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
       "source": "Hacker News",
-      "date": "2026-11-29T05:43:28",
+      "date": "2026-11-24T15:43:52",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,20 +172,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+          "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
           "publisher": "Hacker News",
-          "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+          "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "People who refuse to let their gadgets die",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
       "description": "Comments",
-      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
       "source": "Hacker News",
-      "date": "2026-11-26T15:34:06",
+      "date": "2026-11-29T01:14:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -155,9 +194,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "People who refuse to let their gadgets die",
+          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
           "publisher": "Hacker News",
-          "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/"
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,28 +241,6 @@
           "title": "Show HN: I made a tiny live replica of SFO",
           "publisher": "Hacker News",
           "url": "https://tinysfo.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "description": "Comments",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "source": "Hacker News",
-      "date": "2026-11-29T01:14:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-          "publisher": "Hacker News",
-          "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
         }
       ],
       "faculty_summary": "Comments"
