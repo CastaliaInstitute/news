@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:06:19.096217",
+  "generated_at": "2026-11-29T07:05:07.847800",
   "total_items": 10,
   "items": [
     {
@@ -164,28 +164,6 @@
     },
     {
       "type": "article",
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "description": "Comments",
-      "url": "https://github.com/petabyt/clanker-rkqemu",
-      "source": "Hacker News",
-      "date": "2026-11-29T04:52:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-          "publisher": "Hacker News",
-          "url": "https://github.com/petabyt/clanker-rkqemu"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
       "url": "https://tinysfo.com/",
@@ -224,6 +202,28 @@
           "title": "The importance of understanding what the fuck is going on",
           "publisher": "Hacker News",
           "url": "https://blog.jsbarretto.com/post/understanding"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "description": "Comments",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source": "Hacker News",
+      "date": "2026-11-29T01:14:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+          "publisher": "Hacker News",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
         }
       ],
       "faculty_summary": "Comments"
