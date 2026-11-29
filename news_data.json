@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-11-29T03:05:32.303811",
+  "generated_at": "2026-11-29T04:05:38.976345",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: NoeFlandre/gpt2-fineweb-edu-curriculum-learning",
+      "description": "Downloads: 34 | Likes: 0",
+      "url": "https://huggingface.co/NoeFlandre/gpt2-fineweb-edu-curriculum-learning",
+      "source": "Hugging Face",
+      "date": "2026-11-29T04:01:57.000Z",
+      "metadata": {
+        "downloads": 34,
+        "likes": 0,
+        "tags": [
+          "pytorch",
+          "gpt2",
+          "curriculum-learning",
+          "data-ordering",
+          "fineweb-edu",
+          "pretraining",
+          "text-generation",
+          "en",
+          "dataset:HuggingFaceFW/fineweb-edu",
+          "license:mit",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.1748836663567028,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: NoeFlandre/gpt2-fineweb-edu-curriculum-learning",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/NoeFlandre/gpt2-fineweb-edu-curriculum-learning"
+        }
+      ],
+      "faculty_summary": "Downloads: 34 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -17,7 +51,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.054506702246033274,
+      "relevance_score": 0.05557556563441359,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -39,7 +73,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.031864931902011194,
+      "relevance_score": 0.03248979559179295,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +98,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026980978354288813,
+      "relevance_score": 0.02751006888365908,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -120,11 +154,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: I made a tiny live replica of SFO",
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
       "description": "Comments",
-      "url": "https://tinysfo.com/",
+      "url": "https://www.attentionshoppers.net/",
       "source": "Hacker News",
-      "date": "2026-11-28T20:19:37",
+      "date": "2026-11-29T02:24:23",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,9 +167,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: I made a tiny live replica of SFO",
+          "title": "Attention Kmart shoppers \u2013 music played over the store PA",
           "publisher": "Hacker News",
-          "url": "https://tinysfo.com/"
+          "url": "https://www.attentionshoppers.net/"
         }
       ],
       "faculty_summary": "Comments"
@@ -164,11 +198,11 @@
     },
     {
       "type": "article",
-      "title": "Lua as a Query Language",
+      "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
-      "url": "https://remy.wang/blog/lua-ql.html",
+      "url": "https://tinysfo.com/",
       "source": "Hacker News",
-      "date": "2026-11-29T00:09:06",
+      "date": "2026-11-28T20:19:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -177,20 +211,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Lua as a Query Language",
+          "title": "Show HN: I made a tiny live replica of SFO",
           "publisher": "Hacker News",
-          "url": "https://remy.wang/blog/lua-ql.html"
+          "url": "https://tinysfo.com/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Gmail \"Send as\" ends January 2027",
+      "title": "Optimizing Rustc's next trait solver",
       "description": "Comments",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "source": "Hacker News",
-      "date": "2026-11-28T20:07:37",
+      "date": "2026-11-25T13:23:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,31 +233,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Gmail \"Send as\" ends January 2027",
+          "title": "Optimizing Rustc's next trait solver",
           "publisher": "Hacker News",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "description": "Comments",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News",
-      "date": "2026-11-28T10:37:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "publisher": "Hacker News",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
         }
       ],
       "faculty_summary": "Comments"
