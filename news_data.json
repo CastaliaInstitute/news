@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:04:48.508157",
+  "generated_at": "2026-11-29T00:09:55.074012",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05516048656583703,
+      "relevance_score": 0.054506702246033274,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.03200309397319252,
+      "relevance_score": 0.031864931902011194,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02755985174036153,
+      "relevance_score": 0.027091030155137058,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -76,11 +76,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: I made a tiny live replica of SFO",
+      "title": "PocketBase has moved off GitHub",
       "description": "Comments",
-      "url": "https://tinysfo.com/",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
-      "date": "2026-11-28T20:19:37",
+      "date": "2026-11-28T22:12:15",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -89,9 +89,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: I made a tiny live replica of SFO",
+          "title": "PocketBase has moved off GitHub",
           "publisher": "Hacker News",
-          "url": "https://tinysfo.com/"
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
         }
       ],
       "faculty_summary": "Comments"
@@ -120,11 +120,11 @@
     },
     {
       "type": "article",
-      "title": "PocketBase has moved off GitHub",
+      "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "url": "https://tinysfo.com/",
       "source": "Hacker News",
-      "date": "2026-11-28T22:12:15",
+      "date": "2026-11-28T20:19:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,31 +133,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "PocketBase has moved off GitHub",
+          "title": "Show HN: I made a tiny live replica of SFO",
           "publisher": "Hacker News",
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Computer Disease (2020)",
-      "description": "Comments",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News",
-      "date": "2026-11-28T17:12:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Computer Disease (2020)",
-          "publisher": "Hacker News",
-          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+          "url": "https://tinysfo.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,6 +158,28 @@
           "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
           "publisher": "Hacker News",
           "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Computer Disease (2020)",
+      "description": "Comments",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "Hacker News",
+      "date": "2026-11-28T17:12:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Computer Disease (2020)",
+          "publisher": "Hacker News",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
         }
       ],
       "faculty_summary": "Comments"
