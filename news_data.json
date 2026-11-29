@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:04:54.970261",
+  "generated_at": "2026-11-29T21:04:57.570938",
   "total_items": 10,
   "items": [
     {
@@ -98,28 +98,6 @@
     },
     {
       "type": "article",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "source": "Hacker News",
-      "date": "2026-11-29T17:12:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2611.27425"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "If you want failover to work well, use it often",
       "description": "Comments",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
@@ -136,6 +114,28 @@
           "title": "If you want failover to work well, use it often",
           "publisher": "Hacker News",
           "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:12:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2611.27425"
         }
       ],
       "faculty_summary": "Comments"
@@ -164,6 +164,50 @@
     },
     {
       "type": "article",
+      "title": "How the US Economy Works \u2013 an interactive map",
+      "description": "Comments",
+      "url": "https://economy.fogpier.com/",
+      "source": "Hacker News",
+      "date": "2026-11-29T20:16:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "How the US Economy Works \u2013 an interactive map",
+          "publisher": "Hacker News",
+          "url": "https://economy.fogpier.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Microplastics in household dust",
+      "description": "Comments",
+      "url": "https://idw-online.de/en/news881452",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:48:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Microplastics in household dust",
+          "publisher": "Hacker News",
+          "url": "https://idw-online.de/en/news881452"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "description": "Comments",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
@@ -180,50 +224,6 @@
           "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
           "publisher": "Hacker News",
           "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Underrated reasons to be thankful VI",
-      "description": "Comments",
-      "url": "https://dynomight.net/thanks-6/",
-      "source": "Hacker News",
-      "date": "2026-11-29T18:03:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Underrated reasons to be thankful VI",
-          "publisher": "Hacker News",
-          "url": "https://dynomight.net/thanks-6/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A curated selection of Arc-inspired browsers",
-      "description": "Comments",
-      "url": "https://arclikes.com",
-      "source": "Hacker News",
-      "date": "2026-11-29T18:35:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A curated selection of Arc-inspired browsers",
-          "publisher": "Hacker News",
-          "url": "https://arclikes.com"
         }
       ],
       "faculty_summary": "Comments"
