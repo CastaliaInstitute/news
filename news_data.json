@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:04:53.637338",
+  "generated_at": "2026-11-29T15:04:43.678618",
   "total_items": 10,
   "items": [
     {
@@ -98,6 +98,28 @@
     },
     {
       "type": "article",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "description": "Comments",
+      "url": "https://pequalnp.com/pnp",
+      "source": "Hacker News",
+      "date": "2026-11-29T13:43:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "publisher": "Hacker News",
+          "url": "https://pequalnp.com/pnp"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Disk Utility needs loving care and attention",
       "description": "Comments",
       "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
@@ -142,6 +164,28 @@
     },
     {
       "type": "article",
+      "title": "Google account banned due to Gemini usage",
+      "description": "Comments",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source": "Hacker News",
+      "date": "2026-11-29T14:01:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Google account banned due to Gemini usage",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
       "description": "Comments",
       "url": "https://arxiv.org/abs/2609.37693",
@@ -180,50 +224,6 @@
           "title": "Attention Kmart shoppers \u2013 music played over the store PA",
           "publisher": "Hacker News",
           "url": "https://www.attentionshoppers.net/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "description": "Comments",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "source": "Hacker News",
-      "date": "2026-11-29T08:37:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Get a Cable Modem Go to Jail (1999)",
-          "publisher": "Hacker News",
-          "url": "http://telecom.csail.mit.edu/judy-sammel.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "An exhaustive review of design tool hover areas",
-      "description": "Comments",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "source": "Hacker News",
-      "date": "2026-11-28T14:49:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "An exhaustive review of design tool hover areas",
-          "publisher": "Hacker News",
-          "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
         }
       ],
       "faculty_summary": "Comments"
