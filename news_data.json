@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:05:31.805273",
+  "generated_at": "2026-11-29T13:04:42.416146",
   "total_items": 10,
   "items": [
     {
@@ -142,28 +142,6 @@
     },
     {
       "type": "article",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "description": "Comments",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "source": "Hacker News",
-      "date": "2026-11-29T08:37:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Get a Cable Modem Go to Jail (1999)",
-          "publisher": "Hacker News",
-          "url": "http://telecom.csail.mit.edu/judy-sammel.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
       "description": "Comments",
       "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
@@ -186,11 +164,11 @@
     },
     {
       "type": "article",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "title": "Get a Cable Modem Go to Jail (1999)",
       "description": "Comments",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
       "source": "Hacker News",
-      "date": "2026-11-24T15:43:52",
+      "date": "2026-11-29T08:37:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,9 +177,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+          "title": "Get a Cable Modem Go to Jail (1999)",
           "publisher": "Hacker News",
-          "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
+          "url": "http://telecom.csail.mit.edu/judy-sammel.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -224,6 +202,28 @@
           "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
           "publisher": "Hacker News",
           "url": "https://akkartik.name/post/straumli"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "description": "Comments",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "source": "Hacker News",
+      "date": "2026-11-24T15:43:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+          "publisher": "Hacker News",
+          "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
         }
       ],
       "faculty_summary": "Comments"
