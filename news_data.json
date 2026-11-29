@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:04:57.570938",
+  "generated_at": "2026-11-29T22:04:51.985031",
   "total_items": 10,
   "items": [
     {
@@ -98,6 +98,28 @@
     },
     {
       "type": "article",
+      "title": "I Fucking Hate Snaps",
+      "description": "Comments",
+      "url": "https://ifuckinghatesnaps.com/",
+      "source": "Hacker News",
+      "date": "2026-11-29T20:53:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I Fucking Hate Snaps",
+          "publisher": "Hacker News",
+          "url": "https://ifuckinghatesnaps.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "If you want failover to work well, use it often",
       "description": "Comments",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
@@ -114,50 +136,6 @@
           "title": "If you want failover to work well, use it often",
           "publisher": "Hacker News",
           "url": "https://bencane.com/posts/2026-11-25-failover-often/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "source": "Hacker News",
-      "date": "2026-11-29T17:12:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2611.27425"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "description": "Comments",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "source": "Hacker News",
-      "date": "2026-11-29T17:26:09",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nearly 2B credentials exposed in a publicly accessible database",
-          "publisher": "Hacker News",
-          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
         }
       ],
       "faculty_summary": "Comments"
@@ -186,11 +164,11 @@
     },
     {
       "type": "article",
-      "title": "Microplastics in household dust",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "description": "Comments",
-      "url": "https://idw-online.de/en/news881452",
+      "url": "https://arxiv.org/abs/2611.27425",
       "source": "Hacker News",
-      "date": "2026-11-29T17:48:42",
+      "date": "2026-11-29T17:12:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,20 +177,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Microplastics in household dust",
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
           "publisher": "Hacker News",
-          "url": "https://idw-online.de/en/news881452"
+          "url": "https://arxiv.org/abs/2611.27425"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "title": "Software Is Dead, Dying, or on Notice",
       "description": "Comments",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
       "source": "Hacker News",
-      "date": "2026-11-29T10:46:31",
+      "date": "2026-11-29T21:17:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +199,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "title": "Software Is Dead, Dying, or on Notice",
           "publisher": "Hacker News",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+          "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "description": "Comments",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:26:09",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "publisher": "Hacker News",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
         }
       ],
       "faculty_summary": "Comments"
