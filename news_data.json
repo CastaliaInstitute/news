@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:05:04.718464",
+  "generated_at": "2026-11-29T02:05:52.272794",
   "total_items": 10,
   "items": [
     {
@@ -98,6 +98,28 @@
     },
     {
       "type": "article",
+      "title": "Audible removes download option for purchased audiobooks",
+      "description": "Comments",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "date": "2026-11-28T11:51:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "publisher": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
       "url": "https://tinysfo.com/",
@@ -120,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "Audible removes download option for purchased audiobooks",
+      "title": "The importance of understanding what the fuck is going on",
       "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "url": "https://blog.jsbarretto.com/post/understanding",
       "source": "Hacker News",
-      "date": "2026-11-28T11:51:27",
+      "date": "2026-11-28T21:41:36",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,9 +155,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Audible removes download option for purchased audiobooks",
+          "title": "The importance of understanding what the fuck is going on",
           "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+          "url": "https://blog.jsbarretto.com/post/understanding"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Lua as a Query Language",
+      "description": "Comments",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "source": "Hacker News",
+      "date": "2026-11-29T00:09:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Lua as a Query Language",
+          "publisher": "Hacker News",
+          "url": "https://remy.wang/blog/lua-ql.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,50 +224,6 @@
           "title": "Computer Disease (2020)",
           "publisher": "Hacker News",
           "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The importance of understanding what the fuck is going on",
-      "description": "Comments",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "source": "Hacker News",
-      "date": "2026-11-28T21:41:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The importance of understanding what the fuck is going on",
-          "publisher": "Hacker News",
-          "url": "https://blog.jsbarretto.com/post/understanding"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "description": "Comments",
-      "url": "https://github.com/Zabaca/peat",
-      "source": "Hacker News",
-      "date": "2026-11-28T22:39:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-          "publisher": "Hacker News",
-          "url": "https://github.com/Zabaca/peat"
         }
       ],
       "faculty_summary": "Comments"
