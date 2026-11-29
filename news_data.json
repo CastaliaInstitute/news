@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:05:09.001021",
+  "generated_at": "2026-11-29T19:04:17.206064",
   "total_items": 10,
   "items": [
     {
@@ -120,6 +120,28 @@
     },
     {
       "type": "article",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "description": "Comments",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:26:09",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "publisher": "Hacker News",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "description": "Comments",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
@@ -136,28 +158,6 @@
           "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
           "publisher": "Hacker News",
           "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "description": "Comments",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "source": "Hacker News",
-      "date": "2026-11-29T12:51:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Borland's DOS compilers, rebuilt from their own binaries",
-          "publisher": "Hacker News",
-          "url": "https://github.com/abedegno/borland-reborn"
         }
       ],
       "faculty_summary": "Comments"
@@ -186,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "An exhaustive review of design tool hover areas",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
       "description": "Comments",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "url": "https://github.com/abedegno/borland-reborn",
       "source": "Hacker News",
-      "date": "2026-11-28T14:49:00",
+      "date": "2026-11-29T12:51:39",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,20 +199,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "An exhaustive review of design tool hover areas",
+          "title": "Borland's DOS compilers, rebuilt from their own binaries",
           "publisher": "Hacker News",
-          "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
+          "url": "https://github.com/abedegno/borland-reborn"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Your family should have a shared two-factor authentication code",
+      "title": "Why I can't sell you a \u20ac1 email inbox",
       "description": "Comments",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Hacker News",
-      "date": "2026-11-29T13:02:00",
+      "date": "2026-11-29T18:35:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Your family should have a shared two-factor authentication code",
+          "title": "Why I can't sell you a \u20ac1 email inbox",
           "publisher": "Hacker News",
-          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
         }
       ],
       "faculty_summary": "Comments"
