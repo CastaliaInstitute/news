@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:05:24.196390",
+  "generated_at": "2026-11-29T17:04:36.604973",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.054506702246033274,
+      "relevance_score": 0.05465093081647268,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02754510040139059,
+      "relevance_score": 0.0278466226439594,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -114,6 +114,28 @@
           "title": "Your family should have a shared two-factor authentication code",
           "publisher": "Hacker News",
           "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "description": "Comments",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "source": "Hacker News",
+      "date": "2026-11-29T15:38:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+          "publisher": "Hacker News",
+          "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,28 +202,6 @@
           "title": "Disk Utility needs loving care and attention",
           "publisher": "Hacker News",
           "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: A free online PDF editor that runs in the browser",
-      "description": "Comments",
-      "url": "https://pdfbop.com/",
-      "source": "Hacker News",
-      "date": "2026-11-29T14:06:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: A free online PDF editor that runs in the browser",
-          "publisher": "Hacker News",
-          "url": "https://pdfbop.com/"
         }
       ],
       "faculty_summary": "Comments"
