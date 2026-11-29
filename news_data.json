@@ -1,98 +1,7 @@
 {
-  "generated_at": "2026-11-29T05:06:00.353720",
+  "generated_at": "2026-11-29T06:06:19.096217",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Blackfrost-Research/Kimi-K3.1-Pro-DERISKED-v2",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Blackfrost-Research/Kimi-K3.1-Pro-DERISKED-v2",
-      "source": "Hugging Face",
-      "date": "2026-11-29T04:57:35.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "kimi_k31",
-          "text-generation",
-          "kimi",
-          "kimi-k3.1-pro",
-          "moe",
-          "hybrid-attention",
-          "vision-language",
-          "multimodal",
-          "derisked",
-          "sft",
-          "cot-healed",
-          "cybersecurity",
-          "reverse-engineering",
-          "bug-hunting",
-          "security-research",
-          "red-team",
-          "blackfrost",
-          "image-text-to-text",
-          "custom_code",
-          "base_model:Blackfrost-Research/Kimi-K3.1-Pro-DERISKED",
-          "base_model:finetune:Blackfrost-Research/Kimi-K3.1-Pro-DERISKED",
-          "license:other",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.05309448613898729,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Blackfrost-Research/Kimi-K3.1-Pro-DERISKED-v2",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Blackfrost-Research/Kimi-K3.1-Pro-DERISKED-v2"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: tablinum/Moon-Beam-2-8B-A1B-Research-Preview",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-Research-Preview",
-      "source": "Hugging Face",
-      "date": "2026-11-29T04:57:28.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "tablinum",
-          "engram",
-          "moon-beam",
-          "moon-beam-2",
-          "ling",
-          "moe",
-          "looped-transformer",
-          "thinking",
-          "research-preview",
-          "custom_code",
-          "text-generation",
-          "en",
-          "base_model:tablinum/Moon-Beam-8B-A1B",
-          "base_model:finetune:tablinum/Moon-Beam-8B-A1B",
-          "license:mit",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.05309448613898729,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: tablinum/Moon-Beam-2-8B-A1B-Research-Preview",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-Research-Preview"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -108,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.04777855857623063,
+      "relevance_score": 0.054506702246033274,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -117,6 +26,28 @@
         }
       ],
       "faculty_summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+    },
+    {
+      "type": "article",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "date": "2026-11-24T00:00:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+      },
+      "relevance_score": 0.031864931902011194,
+      "sources": [
+        {
+          "title": "How Intentful uses dots to make more time for growth",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intentful-dots"
+        }
+      ],
+      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -133,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026974715574868188,
+      "relevance_score": 0.02687225693742461,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -142,28 +73,6 @@
         }
       ],
       "faculty_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "type": "article",
-      "title": "How Intentful uses dots to make more time for growth",
-      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "date": "2026-11-24T00:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-      },
-      "relevance_score": 0.02379993434159288,
-      "sources": [
-        {
-          "title": "How Intentful uses dots to make more time for growth",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intentful-dots"
-        }
-      ],
-      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -189,11 +98,11 @@
     },
     {
       "type": "article",
-      "title": "Audible removes download option for purchased audiobooks",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
       "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
       "source": "Hacker News",
-      "date": "2026-11-28T11:51:27",
+      "date": "2026-11-29T05:43:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -202,31 +111,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Audible removes download option for purchased audiobooks",
+          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
           "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "PocketBase has moved off GitHub",
-      "description": "Comments",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "source": "Hacker News",
-      "date": "2026-11-28T22:12:15",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "PocketBase has moved off GitHub",
-          "publisher": "Hacker News",
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+          "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -255,6 +142,50 @@
     },
     {
       "type": "article",
+      "title": "PocketBase has moved off GitHub",
+      "description": "Comments",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "Hacker News",
+      "date": "2026-11-28T22:12:15",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "PocketBase has moved off GitHub",
+          "publisher": "Hacker News",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "description": "Comments",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "source": "Hacker News",
+      "date": "2026-11-29T04:52:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+          "publisher": "Hacker News",
+          "url": "https://github.com/petabyt/clanker-rkqemu"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: I made a tiny live replica of SFO",
       "description": "Comments",
       "url": "https://tinysfo.com/",
@@ -271,6 +202,28 @@
           "title": "Show HN: I made a tiny live replica of SFO",
           "publisher": "Hacker News",
           "url": "https://tinysfo.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The importance of understanding what the fuck is going on",
+      "description": "Comments",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "source": "Hacker News",
+      "date": "2026-11-28T21:41:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The importance of understanding what the fuck is going on",
+          "publisher": "Hacker News",
+          "url": "https://blog.jsbarretto.com/post/understanding"
         }
       ],
       "faculty_summary": "Comments"
