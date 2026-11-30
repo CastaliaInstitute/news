@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:05:40.126603",
+  "generated_at": "2026-11-30T19:04:44.500909",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05369826005226693,
+      "relevance_score": 0.05404150265510065,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.031126244570900668,
+      "relevance_score": 0.032147404461008056,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026737583275708316,
+      "relevance_score": 0.026706438573925243,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -73,6 +73,50 @@
         }
       ],
       "faculty_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+    },
+    {
+      "type": "article",
+      "title": "A 5090 has more transistors than existed on the planet in 1968",
+      "description": "Comments",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "source": "Hacker News",
+      "date": "2026-11-30T18:28:15",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A 5090 has more transistors than existed on the planet in 1968",
+          "publisher": "Hacker News",
+          "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Now It Can Be Told",
+      "description": "Comments",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "source": "Hacker News",
+      "date": "2026-11-30T18:22:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Now It Can Be Told",
+          "publisher": "Hacker News",
+          "url": "https://scottaaronson.blog/?p=10405"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -142,6 +186,28 @@
     },
     {
       "type": "article",
+      "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
+      "description": "Comments",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "Hacker News",
+      "date": "2026-11-30T18:11:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
+          "publisher": "Hacker News",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Roc version 0.1.0, eight years in the making",
       "description": "Comments",
       "url": "https://rtfeldman.com/roc-0.1.0",
@@ -158,72 +224,6 @@
           "title": "Roc version 0.1.0, eight years in the making",
           "publisher": "Hacker News",
           "url": "https://rtfeldman.com/roc-0.1.0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Compare AI models side by side in a spreadsheet format",
-      "description": "Comments",
-      "url": "https://gentable.ai/",
-      "source": "Hacker News",
-      "date": "2026-11-30T17:47:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Compare AI models side by side in a spreadsheet format",
-          "publisher": "Hacker News",
-          "url": "https://gentable.ai/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "description": "Comments",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "source": "Hacker News",
-      "date": "2026-11-30T13:15:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-          "publisher": "Hacker News",
-          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "description": "Comments",
-      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "source": "Hacker News",
-      "date": "2026-11-30T12:41:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-          "publisher": "Hacker News",
-          "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
         }
       ],
       "faculty_summary": "Comments"
