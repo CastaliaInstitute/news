@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:05:48.385857",
+  "generated_at": "2026-11-30T15:05:19.288310",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.053415180027889544,
+      "relevance_score": 0.05380595774582878,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.031126244570900668,
+      "relevance_score": 0.03128353800321618,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026460168498637845,
+      "relevance_score": 0.02658690498606081,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -120,28 +120,6 @@
     },
     {
       "type": "article",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "description": "Comments",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "Hacker News",
-      "date": "2026-11-30T12:24:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "publisher": "Hacker News",
-          "url": "https://github.com/QuixiAI/nvdriver"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "People report Claude sabotages any ML-related projects/tasks",
       "description": "Comments",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
@@ -164,7 +142,7 @@
     },
     {
       "type": "article",
-      "title": "AlexNot, a pure-symbolic ARC-AGI solver on par with last year's Top 3 winners",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
       "description": "Comments",
       "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
       "source": "Hacker News",
@@ -177,9 +155,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "AlexNot, a pure-symbolic ARC-AGI solver on par with last year's Top 3 winners",
+          "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
           "publisher": "Hacker News",
           "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "description": "Comments",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "date": "2026-11-30T12:24:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "publisher": "Hacker News",
+          "url": "https://github.com/QuixiAI/nvdriver"
         }
       ],
       "faculty_summary": "Comments"
@@ -208,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: gh-stats \u2013 one self-hostable SVG card for a GitHub profile README",
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
       "description": "Comments",
-      "url": "https://gh-stats.com/",
+      "url": "https://github.com/0xSufi/fieldforge",
       "source": "Hacker News",
-      "date": "2026-11-30T13:05:36",
+      "date": "2026-11-30T12:05:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: gh-stats \u2013 one self-hostable SVG card for a GitHub profile README",
+          "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
           "publisher": "Hacker News",
-          "url": "https://gh-stats.com/"
+          "url": "https://github.com/0xSufi/fieldforge"
         }
       ],
       "faculty_summary": "Comments"
