@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:05:29.652799",
+  "generated_at": "2026-11-30T17:05:19.877915",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05380595774582878,
+      "relevance_score": 0.0538184895398845,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+    },
+    {
+      "type": "article",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "description": "Comments",
+      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "source": "Hacker News",
+      "date": "2026-11-30T15:30:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.051647199977232564,
+      "sources": [
+        {
+          "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+          "publisher": "Hacker News",
+          "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -39,7 +61,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.03128353800321618,
+      "relevance_score": 0.031278708196285164,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +86,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02658690498606081,
+      "relevance_score": 0.026589776592167977,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -98,6 +120,28 @@
     },
     {
       "type": "article",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "description": "Comments",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "date": "2026-11-30T12:24:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "publisher": "Hacker News",
+          "url": "https://github.com/QuixiAI/nvdriver"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Roc version 0.1.0, eight years in the making",
       "description": "Comments",
       "url": "https://rtfeldman.com/roc-0.1.0",
@@ -114,6 +158,28 @@
           "title": "Roc version 0.1.0, eight years in the making",
           "publisher": "Hacker News",
           "url": "https://rtfeldman.com/roc-0.1.0"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Americans Don't Like Being Told What to Think",
+      "description": "Comments",
+      "url": "https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what",
+      "source": "Hacker News",
+      "date": "2026-11-30T16:30:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Americans Don't Like Being Told What to Think",
+          "publisher": "Hacker News",
+          "url": "https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,72 +224,6 @@
           "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
           "publisher": "Hacker News",
           "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "description": "Comments",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "source": "Hacker News",
-      "date": "2026-11-30T12:09:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "People report Claude sabotages any ML-related projects/tasks",
-          "publisher": "Hacker News",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "description": "Comments",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "Hacker News",
-      "date": "2026-11-30T12:24:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "publisher": "Hacker News",
-          "url": "https://github.com/QuixiAI/nvdriver"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
-      "description": "Comments",
-      "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
-      "source": "Hacker News",
-      "date": "2026-11-30T14:53:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
-          "publisher": "Hacker News",
-          "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/"
         }
       ],
       "faculty_summary": "Comments"
