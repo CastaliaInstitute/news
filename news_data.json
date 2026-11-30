@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:10:06.961678",
+  "generated_at": "2026-11-30T01:05:56.533998",
   "total_items": 10,
   "items": [
     {
@@ -76,11 +76,11 @@
     },
     {
       "type": "article",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title": "Claude and I found a dwarf planet candidate",
       "description": "Comments",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "date": "2026-11-29T21:46:02",
+      "date": "2026-11-29T23:39:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -89,53 +89,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title": "Claude and I found a dwarf planet candidate",
           "publisher": "Hacker News",
-          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Banned from Google?",
-      "description": "Comments",
-      "url": "https://bannedfromgoogle.com/",
-      "source": "Hacker News",
-      "date": "2026-11-29T23:02:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Banned from Google?",
-          "publisher": "Hacker News",
-          "url": "https://bannedfromgoogle.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "description": "Comments",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "source": "Hacker News",
-      "date": "2026-11-29T18:35:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why I can't sell you a \u20ac1 email inbox",
-          "publisher": "Hacker News",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
         }
       ],
       "faculty_summary": "Comments"
@@ -164,28 +120,6 @@
     },
     {
       "type": "article",
-      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
-      "description": "Comments",
-      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
-      "source": "Hacker News",
-      "date": "2026-11-29T23:03:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
-          "publisher": "Hacker News",
-          "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "If you want failover to work well, use it often",
       "description": "Comments",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
@@ -208,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "title": "Post-Quantum Encryption Adoption",
       "description": "Comments",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News",
-      "date": "2026-11-29T23:39:37",
+      "date": "2026-11-29T23:31:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +155,75 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Claude and I Found a Dwarf Planet Candidate",
+          "title": "Post-Quantum Encryption Adoption",
           "publisher": "Hacker News",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+          "url": "https://radar.cloudflare.com/post-quantum"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Banned from Google?",
+      "description": "Comments",
+      "url": "https://bannedfromgoogle.com/",
+      "source": "Hacker News",
+      "date": "2026-11-29T23:02:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Banned from Google?",
+          "publisher": "Hacker News",
+          "url": "https://bannedfromgoogle.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "So, I rewrote my game in C3",
+      "description": "Comments",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "source": "Hacker News",
+      "date": "2026-11-27T20:29:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "So, I rewrote my game in C3",
+          "publisher": "Hacker News",
+          "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:12:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2611.27425"
         }
       ],
       "faculty_summary": "Comments"
