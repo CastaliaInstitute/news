@@ -1,106 +1,28 @@
 {
-  "generated_at": "2026-11-30T22:05:23.209091",
+  "generated_at": "2026-11-30T23:05:23.468314",
   "total_items": 10,
   "items": [
     {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview",
-      "description": "Downloads: 820 | Likes: 1",
-      "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview",
-      "source": "Hugging Face",
-      "date": "2026-11-30T22:05:15.000Z",
-      "metadata": {
-        "downloads": 820,
-        "likes": 1,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "metis17",
-          "text-generation",
-          "metis",
-          "preview",
-          "reasoning",
-          "tool-use",
-          "mixture-of-experts",
-          "mamba",
-          "conversational",
-          "custom_code",
-          "base_model:Lernex/Metis-1.7-Logos-Base",
-          "base_model:finetune:Lernex/Metis-1.7-Logos-Base",
-          "license:apache-2.0",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.061318586635727174,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview"
-        }
-      ],
-      "faculty_summary": "Downloads: 820 | Likes: 1"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview-FP8",
-      "description": "Downloads: 58 | Likes: 0",
-      "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview-FP8",
-      "source": "Hugging Face",
-      "date": "2026-11-30T22:05:17.000Z",
-      "metadata": {
-        "downloads": 58,
-        "likes": 0,
-        "tags": [
-          "safetensors",
-          "metis17",
-          "metis",
-          "preview",
-          "fp8",
-          "dromos",
-          "vllm",
-          "sglang",
-          "reasoning",
-          "mixture-of-experts",
-          "mamba",
-          "text-generation",
-          "conversational",
-          "custom_code",
-          "base_model:Lernex/Metis-1.7-Logos-Research-Preview",
-          "base_model:quantized:Lernex/Metis-1.7-Logos-Research-Preview",
-          "license:apache-2.0",
-          "compressed-tensors",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.0570729622477771,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview-FP8",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview-FP8"
-        }
-      ],
-      "faculty_summary": "Downloads: 58 | Likes: 0"
-    },
-    {
       "type": "article",
-      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
       "description": "Comments",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "url": "https://cirg.org/statements/1/?dedupe",
       "source": "Hacker News",
-      "date": "2026-11-30T18:56:37",
+      "date": "2026-11-30T22:55:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
-        "source_excerpt": "Comments"
+        "source_excerpt": "Comments",
+        "matched_keywords": [
+          "assessment"
+        ]
       },
-      "relevance_score": 0.05597536044396029,
+      "relevance_score": 0.06617946953134245,
       "sources": [
         {
-          "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
           "publisher": "Hacker News",
-          "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
+          "url": "https://cirg.org/statements/1/?dedupe"
         }
       ],
       "faculty_summary": "Comments"
@@ -120,7 +42,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0477465789788435,
+      "relevance_score": 0.05438243944308502,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -129,6 +51,28 @@
         }
       ],
       "faculty_summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+    },
+    {
+      "type": "article",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "date": "2026-11-24T00:00:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+      },
+      "relevance_score": 0.032319817263469636,
+      "sources": [
+        {
+          "title": "How Intentful uses dots to make more time for growth",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intentful-dots"
+        }
+      ],
+      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -145,7 +89,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.027049818182528343,
+      "relevance_score": 0.026946821165448828,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -154,50 +98,6 @@
         }
       ],
       "faculty_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "type": "article",
-      "title": "How Intentful uses dots to make more time for growth",
-      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "date": "2026-11-24T00:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-      },
-      "relevance_score": 0.024236840002743967,
-      "sources": [
-        {
-          "title": "How Intentful uses dots to make more time for growth",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intentful-dots"
-        }
-      ],
-      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-    },
-    {
-      "type": "article",
-      "title": "Behringer shuts down its German development center after 37 Years",
-      "description": "Comments",
-      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-      "source": "Hacker News",
-      "date": "2026-11-30T20:35:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Behringer shuts down its German development center after 37 Years",
-          "publisher": "Hacker News",
-          "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -261,6 +161,72 @@
           "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
           "publisher": "Hacker News",
           "url": "https://github.com/QuixiAI/nvdriver"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "description": "Comments",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "source": "Hacker News",
+      "date": "2026-11-30T19:38:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+          "publisher": "Hacker News",
+          "url": "https://scottaaronson.blog/?p=10405"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "description": "Comments",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "date": "2026-11-30T21:26:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Usb2shell: Root on Linux from a USB Plug-In",
+          "publisher": "Hacker News",
+          "url": "https://usb2shell.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "description": "Comments",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "source": "Hacker News",
+      "date": "2026-11-30T20:35:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Behringer shuts down its German development center after 37 Years",
+          "publisher": "Hacker News",
+          "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
         }
       ],
       "faculty_summary": "Comments"
