@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-11-30T06:08:34.696439",
+  "generated_at": "2026-11-30T07:08:21.076256",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Flownium/ASH-Ouro-1.4B-Thinking",
+      "description": "Downloads: 8 | Likes: 0",
+      "url": "https://huggingface.co/Flownium/ASH-Ouro-1.4B-Thinking",
+      "source": "Hugging Face",
+      "date": "2026-11-30T07:06:49.000Z",
+      "metadata": {
+        "downloads": 8,
+        "likes": 0,
+        "tags": [
+          "safetensors",
+          "gguf",
+          "gptq",
+          "quantized",
+          "adaptive-depth",
+          "text-generation",
+          "base_model:ByteDance/Ouro-1.4B-Thinking",
+          "base_model:quantized:ByteDance/Ouro-1.4B-Thinking",
+          "license:apache-2.0",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.10425637595937445,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Flownium/ASH-Ouro-1.4B-Thinking",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Flownium/ASH-Ouro-1.4B-Thinking"
+        }
+      ],
+      "faculty_summary": "Downloads: 8 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -17,7 +50,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.054506702246033274,
+      "relevance_score": 0.05476812744169558,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -39,7 +72,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.031864931902011194,
+      "relevance_score": 0.03201776257629503,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -64,7 +97,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02687225693742461,
+      "relevance_score": 0.02700114173027163,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -142,11 +175,11 @@
     },
     {
       "type": "article",
-      "title": "If you want failover to work well, use it often",
+      "title": "The state of Rust allocators in 2026: stabilised",
       "description": "Comments",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
       "source": "Hacker News",
-      "date": "2026-11-29T17:02:54",
+      "date": "2026-11-28T09:42:09",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -155,9 +188,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "If you want failover to work well, use it often",
+          "title": "The state of Rust allocators in 2026: stabilised",
           "publisher": "Hacker News",
-          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+          "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
         }
       ],
       "faculty_summary": "Comments"
@@ -186,11 +219,11 @@
     },
     {
       "type": "article",
-      "title": "Self-hosted software development factory",
+      "title": "If you want failover to work well, use it often",
       "description": "Comments",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
-      "date": "2026-11-29T23:36:19",
+      "date": "2026-11-29T17:02:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,31 +232,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Self-hosted software development factory",
+          "title": "If you want failover to work well, use it often",
           "publisher": "Hacker News",
-          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "description": "Comments",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "source": "Hacker News",
-      "date": "2026-11-29T23:36:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Cyanobacterium can adapt to simulated Martian conditions",
-          "publisher": "Hacker News",
-          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
         }
       ],
       "faculty_summary": "Comments"
