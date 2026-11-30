@@ -1,7 +1,88 @@
 {
-  "generated_at": "2026-11-30T21:05:01.723343",
+  "generated_at": "2026-11-30T22:05:23.209091",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview",
+      "description": "Downloads: 820 | Likes: 1",
+      "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview",
+      "source": "Hugging Face",
+      "date": "2026-11-30T22:05:15.000Z",
+      "metadata": {
+        "downloads": 820,
+        "likes": 1,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "metis17",
+          "text-generation",
+          "metis",
+          "preview",
+          "reasoning",
+          "tool-use",
+          "mixture-of-experts",
+          "mamba",
+          "conversational",
+          "custom_code",
+          "base_model:Lernex/Metis-1.7-Logos-Base",
+          "base_model:finetune:Lernex/Metis-1.7-Logos-Base",
+          "license:apache-2.0",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.061318586635727174,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview"
+        }
+      ],
+      "faculty_summary": "Downloads: 820 | Likes: 1"
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview-FP8",
+      "description": "Downloads: 58 | Likes: 0",
+      "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview-FP8",
+      "source": "Hugging Face",
+      "date": "2026-11-30T22:05:17.000Z",
+      "metadata": {
+        "downloads": 58,
+        "likes": 0,
+        "tags": [
+          "safetensors",
+          "metis17",
+          "metis",
+          "preview",
+          "fp8",
+          "dromos",
+          "vllm",
+          "sglang",
+          "reasoning",
+          "mixture-of-experts",
+          "mamba",
+          "text-generation",
+          "conversational",
+          "custom_code",
+          "base_model:Lernex/Metis-1.7-Logos-Research-Preview",
+          "base_model:quantized:Lernex/Metis-1.7-Logos-Research-Preview",
+          "license:apache-2.0",
+          "compressed-tensors",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.0570729622477771,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Lernex/Metis-1.7-Logos-Research-Preview-FP8",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview-FP8"
+        }
+      ],
+      "faculty_summary": "Downloads: 58 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
@@ -14,7 +95,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.0558654883636167,
+      "relevance_score": 0.05597536044396029,
       "sources": [
         {
           "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
@@ -39,7 +120,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.054950674281153744,
+      "relevance_score": 0.0477465789788435,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -48,28 +129,6 @@
         }
       ],
       "faculty_summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
-    },
-    {
-      "type": "article",
-      "title": "How Intentful uses dots to make more time for growth",
-      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "date": "2026-11-24T00:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-      },
-      "relevance_score": 0.03256540350047803,
-      "sources": [
-        {
-          "title": "How Intentful uses dots to make more time for growth",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intentful-dots"
-        }
-      ],
-      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -86,7 +145,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.027053203194405052,
+      "relevance_score": 0.027049818182528343,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -98,69 +157,25 @@
     },
     {
       "type": "article",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "description": "Comments",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "source": "Hacker News",
-      "date": "2026-11-30T15:41:36",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "date": "2026-11-24T00:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
+        "feed_url": "https://openai.com/blog/rss.xml",
         "author": "",
-        "source_excerpt": "Comments"
+        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.024236840002743967,
       "sources": [
         {
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+          "title": "How Intentful uses dots to make more time for growth",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intentful-dots"
         }
       ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
-      "description": "Comments",
-      "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
-      "source": "Hacker News",
-      "date": "2026-11-30T19:40:15",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
-          "publisher": "Hacker News",
-          "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "description": "Comments",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "Hacker News",
-      "date": "2026-11-30T12:24:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "publisher": "Hacker News",
-          "url": "https://github.com/QuixiAI/nvdriver"
-        }
-      ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -186,11 +201,11 @@
     },
     {
       "type": "article",
-      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
       "description": "Comments",
-      "url": "https://scottaaronson.blog/?p=10405",
+      "url": "https://www.crowdgpt.net/",
       "source": "Hacker News",
-      "date": "2026-11-30T19:38:04",
+      "date": "2026-11-30T19:48:01",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,20 +214,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+          "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
           "publisher": "Hacker News",
-          "url": "https://scottaaronson.blog/?p=10405"
+          "url": "https://www.crowdgpt.net/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
       "description": "Comments",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "source": "Hacker News",
-      "date": "2026-11-30T18:11:45",
+      "date": "2026-11-30T15:41:36",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +236,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
           "publisher": "Hacker News",
-          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "description": "Comments",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "date": "2026-11-30T12:24:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "publisher": "Hacker News",
+          "url": "https://github.com/QuixiAI/nvdriver"
         }
       ],
       "faculty_summary": "Comments"
