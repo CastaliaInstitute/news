@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:05:38.776431",
+  "generated_at": "2026-11-30T03:05:50.729454",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
       },
-      "relevance_score": 0.031864931902011194,
+      "relevance_score": 0.032046657065877115,
       "sources": [
         {
           "title": "How Intentful uses dots to make more time for growth",
@@ -120,28 +120,6 @@
     },
     {
       "type": "article",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "description": "Comments",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "source": "Hacker News",
-      "date": "2026-11-29T23:36:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Cyanobacterium can adapt to simulated Martian conditions",
-          "publisher": "Hacker News",
-          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "description": "Comments",
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -158,6 +136,28 @@
           "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
           "publisher": "Hacker News",
           "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "description": "Comments",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source": "Hacker News",
+      "date": "2026-11-29T23:36:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cyanobacterium can adapt to simulated Martian conditions",
+          "publisher": "Hacker News",
+          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
         }
       ],
       "faculty_summary": "Comments"
@@ -186,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+      "title": "Banned from Google?",
       "description": "Comments",
-      "url": "https://ache.one/notes/the-us-lock-of-the-web",
+      "url": "https://bannedfromgoogle.com/",
       "source": "Hacker News",
-      "date": "2026-11-29T23:54:57",
+      "date": "2026-11-29T23:02:27",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,9 +199,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+          "title": "Banned from Google?",
           "publisher": "Hacker News",
-          "url": "https://ache.one/notes/the-us-lock-of-the-web"
+          "url": "https://bannedfromgoogle.com/"
         }
       ],
       "faculty_summary": "Comments"
