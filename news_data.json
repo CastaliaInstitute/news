@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:06:47.781568",
+  "generated_at": "2026-11-30T09:06:10.810937",
   "total_items": 10,
   "items": [
     {
@@ -164,28 +164,6 @@
     },
     {
       "type": "article",
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "description": "Comments",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "source": "Hacker News",
-      "date": "2026-11-29T23:42:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-          "publisher": "Hacker News",
-          "url": "https://health.clevelandclinic.org/ozempic-babies"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "If you want failover to work well, use it often",
       "description": "Comments",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
@@ -202,6 +180,28 @@
           "title": "If you want failover to work well, use it often",
           "publisher": "Hacker News",
           "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "description": "Comments",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "source": "Hacker News",
+      "date": "2026-11-29T23:42:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+          "publisher": "Hacker News",
+          "url": "https://health.clevelandclinic.org/ozempic-babies"
         }
       ],
       "faculty_summary": "Comments"
