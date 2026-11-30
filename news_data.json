@@ -1,70 +1,7 @@
 {
-  "generated_at": "2026-11-29T23:04:40.990319",
+  "generated_at": "2026-11-30T00:10:06.961678",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "description": "Comments",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "source": "Hacker News",
-      "date": "2026-11-29T21:48:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.20918766465489544,
-      "sources": [
-        {
-          "title": "The End of Robot Learning and the Last Research Agenda",
-          "publisher": "Hacker News",
-          "url": "https://vedder.io/misc/end_of_robot_learning.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview",
-      "source": "Hugging Face",
-      "date": "2026-11-29T22:58:51.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "gguf",
-          "tablinum",
-          "moon-beam",
-          "moon-beam-2",
-          "moe",
-          "research-preview",
-          "lite-beam",
-          "quantized",
-          "mxfp4",
-          "text-generation",
-          "en",
-          "base_model:tablinum/Moon-Beam-2-8B-A1B-Research-Preview",
-          "base_model:quantized:tablinum/Moon-Beam-2-8B-A1B-Research-Preview",
-          "license:mit",
-          "endpoints_compatible",
-          "region:us",
-          "imatrix",
-          "conversational"
-        ]
-      },
-      "relevance_score": 0.051187917514721834,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -80,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.048722856534799935,
+      "relevance_score": 0.054506702246033274,
       "sources": [
         {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -89,6 +26,28 @@
         }
       ],
       "faculty_summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+    },
+    {
+      "type": "article",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "date": "2026-11-24T00:00:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+      },
+      "relevance_score": 0.031864931902011194,
+      "sources": [
+        {
+          "title": "How Intentful uses dots to make more time for growth",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intentful-dots"
+        }
+      ],
+      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -105,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.027619138199068607,
+      "relevance_score": 0.02687225693742461,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -114,28 +73,6 @@
         }
       ],
       "faculty_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "type": "article",
-      "title": "How Intentful uses dots to make more time for growth",
-      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "date": "2026-11-24T00:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-      },
-      "relevance_score": 0.024270317502629268,
-      "sources": [
-        {
-          "title": "How Intentful uses dots to make more time for growth",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intentful-dots"
-        }
-      ],
-      "faculty_summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "type": "article",
@@ -155,6 +92,28 @@
           "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
           "publisher": "Hacker News",
           "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Banned from Google?",
+      "description": "Comments",
+      "url": "https://bannedfromgoogle.com/",
+      "source": "Hacker News",
+      "date": "2026-11-29T23:02:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Banned from Google?",
+          "publisher": "Hacker News",
+          "url": "https://bannedfromgoogle.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "How the US Economy Works \u2013 an interactive map",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
       "description": "Comments",
-      "url": "https://economy.fogpier.com/",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
       "source": "Hacker News",
-      "date": "2026-11-29T20:16:21",
+      "date": "2026-11-29T23:36:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +155,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "How the US Economy Works \u2013 an interactive map",
+          "title": "Cyanobacterium can adapt to simulated Martian conditions",
           "publisher": "Hacker News",
-          "url": "https://economy.fogpier.com/"
+          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+      "description": "Comments",
+      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+      "source": "Hacker News",
+      "date": "2026-11-29T23:03:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+          "publisher": "Hacker News",
+          "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious"
         }
       ],
       "faculty_summary": "Comments"
@@ -227,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
       "description": "Comments",
-      "url": "https://arxiv.org/abs/2611.27425",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "date": "2026-11-29T17:12:02",
+      "date": "2026-11-29T23:39:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -240,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "title": "Claude and I Found a Dwarf Planet Candidate",
           "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2611.27425"
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
         }
       ],
       "faculty_summary": "Comments"
