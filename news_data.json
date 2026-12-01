@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:07:19.745357",
+  "generated_at": "2026-12-01T14:06:42.682391",
   "total_items": 10,
   "items": [
     {
@@ -42,7 +42,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.046034392032550324,
+      "relevance_score": 0.04537440285758898,
       "sources": [
         {
           "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
@@ -51,28 +51,6 @@
         }
       ],
       "faculty_summary": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counter..."
-    },
-    {
-      "type": "article",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "description": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th...",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "source": "arXiv",
-      "date": "2026-12-01T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Stephen J. Ronan MD",
-        "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
-      },
-      "relevance_score": 0.02712939712175455,
-      "sources": [
-        {
-          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2611.35156"
-        }
-      ],
-      "faculty_summary": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th..."
     },
     {
       "type": "article",
@@ -89,7 +67,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02677211051851995,
+      "relevance_score": 0.026867606594076013,
       "sources": [
         {
           "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
@@ -98,6 +76,28 @@
         }
       ],
       "faculty_summary": "arXiv:2611.35160v1 Announce Type: new \nAbstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in foreca..."
+    },
+    {
+      "type": "article",
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "description": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th...",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv",
+      "date": "2026-12-01T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Stephen J. Ronan MD",
+        "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
+      },
+      "relevance_score": 0.026564822065582177,
+      "sources": [
+        {
+          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35156"
+        }
+      ],
+      "faculty_summary": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th..."
     },
     {
       "type": "article",
@@ -145,6 +145,28 @@
     },
     {
       "type": "article",
+      "title": "Advent of Code 2026",
+      "description": "Comments",
+      "url": "https://adventofcode.com/2026",
+      "source": "Hacker News",
+      "date": "2026-12-01T13:47:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Advent of Code 2026",
+          "publisher": "Hacker News",
+          "url": "https://adventofcode.com/2026"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
       "description": "Comments",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
@@ -167,50 +189,6 @@
     },
     {
       "type": "article",
-      "title": "Bob's Company",
-      "description": "Comments",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "source": "Hacker News",
-      "date": "2026-12-01T08:46:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Bob's Company",
-          "publisher": "Hacker News",
-          "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Baggins End",
-      "description": "Comments",
-      "url": "https://www.bagginsend.net/",
-      "source": "Hacker News",
-      "date": "2026-12-01T11:48:09",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Baggins End",
-          "publisher": "Hacker News",
-          "url": "https://www.bagginsend.net/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "description": "Comments",
       "url": "https://draftmux.raine.dev/",
@@ -227,6 +205,28 @@
           "title": "Show HN: A GUI for polishing the text your coding agent writes",
           "publisher": "Hacker News",
           "url": "https://draftmux.raine.dev/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "description": "Comments",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "source": "Hacker News",
+      "date": "2026-12-01T13:36:15",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "publisher": "Hacker News",
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
         }
       ],
       "faculty_summary": "Comments"
