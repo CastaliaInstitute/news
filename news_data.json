@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:19:30.605061",
+  "generated_at": "2026-12-01T02:07:35.667166",
   "total_items": 10,
   "items": [
     {
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.03135608450455578,
+      "relevance_score": 0.03088016183373916,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -120,28 +120,6 @@
     },
     {
       "type": "article",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "description": "Comments",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "source": "Hacker News",
-      "date": "2026-11-30T15:41:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Usb2shell: Root on Linux from a USB Plug-In",
       "description": "Comments",
       "url": "https://usb2shell.com/",
@@ -158,6 +136,28 @@
           "title": "Usb2shell: Root on Linux from a USB Plug-In",
           "publisher": "Hacker News",
           "url": "https://usb2shell.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "description": "Comments",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "Hacker News",
+      "date": "2026-11-30T15:41:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277"
         }
       ],
       "faculty_summary": "Comments"
@@ -208,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
       "description": "Comments",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "url": "https://bel.belfortlabs.com/",
       "source": "Hacker News",
-      "date": "2026-12-01T00:22:15",
+      "date": "2026-11-30T22:27:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "GPT-6 Astra sabotages AI safety efforts",
+          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
           "publisher": "Hacker News",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+          "url": "https://bel.belfortlabs.com/"
         }
       ],
       "faculty_summary": "Comments"
