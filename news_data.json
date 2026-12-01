@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:07:17.985923",
+  "generated_at": "2026-12-01T09:07:12.181042",
   "total_items": 10,
   "items": [
     {
@@ -17,34 +17,12 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.06961783270951853,
+      "relevance_score": 0.06930027705461332,
       "sources": [
         {
           "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
           "publisher": "Hacker News",
           "url": "https://cirg.org/statements/1/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "description": "Comments",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-      "source": "Hacker News",
-      "date": "2026-11-30T22:58:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.06546085369469012,
-      "sources": [
-        {
-          "title": "Best Buy will officially sell physical media in stores again",
-          "publisher": "Hacker News",
-          "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
         }
       ],
       "faculty_summary": "Comments"
@@ -64,7 +42,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.04096667655299,
+      "relevance_score": 0.04077981064097064,
       "sources": [
         {
           "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
@@ -86,7 +64,7 @@
         "author": "Stephen J. Ronan MD",
         "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
       },
-      "relevance_score": 0.026737192134773782,
+      "relevance_score": 0.026615232771371712,
       "sources": [
         {
           "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
@@ -111,7 +89,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.025254544268976584,
+      "relevance_score": 0.025557773216156928,
       "sources": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -136,7 +114,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023617208953812967,
+      "relevance_score": 0.023509481120807096,
       "sources": [
         {
           "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
@@ -158,7 +136,7 @@
         "author": "Andrew Dougherty, Stefan Edelkamp",
         "source_excerpt": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
       },
-      "relevance_score": 0.023096716877843343,
+      "relevance_score": 0.022991363223918097,
       "sources": [
         {
           "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
@@ -180,7 +158,7 @@
         "author": "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu, Jason Cong, Brucek Khailany",
         "source_excerpt": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further define a progress measure on the proof graph and use it as a dense reward to train a customized model. Across 587 target properties spanning 13 design families, our approach proves 80.5% of targets on average across families, compared with 36.4% for the strongest baseline. It is also the only evaluated method to prove all 104 targets of a 68.4K-line production design. On production targets, helper-strengthened proofs have a median checking time of 7.3 minutes, while the proof engine alone leaves these targets unresolved after 12 hours."
       },
-      "relevance_score": 0.022822444700585403,
+      "relevance_score": 0.022718342115207995,
       "sources": [
         {
           "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
@@ -189,28 +167,6 @@
         }
       ],
       "faculty_summary": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success ..."
-    },
-    {
-      "type": "article",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "description": "Comments",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "source": "Hacker News",
-      "date": "2026-12-01T03:08:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-          "publisher": "Hacker News",
-          "url": "https://blog.cloudflare.com/open-clairic/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -230,6 +186,50 @@
           "title": "Pegasus spyware maker registers as a Canadian lobby",
           "publisher": "Hacker News",
           "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "C++ Needs to Catch Up, and Fast",
+      "description": "Comments",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "source": "Hacker News",
+      "date": "2026-12-01T08:18:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "C++ Needs to Catch Up, and Fast",
+          "publisher": "Hacker News",
+          "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "description": "Comments",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "source": "Hacker News",
+      "date": "2026-11-30T22:58:26",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "publisher": "Hacker News",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
         }
       ],
       "faculty_summary": "Comments"
