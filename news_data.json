@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:07:13.882975",
+  "generated_at": "2026-12-01T17:06:24.035657",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.06889731095720743,
+      "relevance_score": 0.06898756311518384,
       "sources": [
         {
           "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -42,7 +42,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.045281116970749775,
+      "relevance_score": 0.04537440285758898,
       "sources": [
         {
           "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
@@ -51,6 +51,28 @@
         }
       ],
       "faculty_summary": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counter..."
+    },
+    {
+      "type": "article",
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "description": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th...",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv",
+      "date": "2026-12-01T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Stephen J. Ronan MD",
+        "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
+      },
+      "relevance_score": 0.026829287088519446,
+      "sources": [
+        {
+          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35156"
+        }
+      ],
+      "faculty_summary": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th..."
     },
     {
       "type": "article",
@@ -67,7 +89,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026695488848972704,
+      "relevance_score": 0.02677211051851995,
       "sources": [
         {
           "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
@@ -76,28 +98,6 @@
         }
       ],
       "faculty_summary": "arXiv:2611.35160v1 Announce Type: new \nAbstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in foreca..."
-    },
-    {
-      "type": "article",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "description": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th...",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "source": "arXiv",
-      "date": "2026-12-01T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Stephen J. Ronan MD",
-        "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
-      },
-      "relevance_score": 0.02653317922605322,
-      "sources": [
-        {
-          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2611.35156"
-        }
-      ],
-      "faculty_summary": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, th..."
     },
     {
       "type": "article",
@@ -111,7 +111,7 @@
         "author": "Andrew Dougherty, Stefan Edelkamp",
         "source_excerpt": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
       },
-      "relevance_score": 0.022682108155188358,
+      "relevance_score": 0.02275299635986842,
       "sources": [
         {
           "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
@@ -133,7 +133,7 @@
         "author": "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu, Jason Cong, Brucek Khailany",
         "source_excerpt": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further define a progress measure on the proof graph and use it as a dense reward to train a customized model. Across 587 target properties spanning 13 design families, our approach proves 80.5% of targets on average across families, compared with 36.4% for the strongest baseline. It is also the only evaluated method to prove all 104 targets of a 68.4K-line production design. On production targets, helper-strengthened proofs have a median checking time of 7.3 minutes, while the proof engine alone leaves these targets unresolved after 12 hours."
       },
-      "relevance_score": 0.02247676435009211,
+      "relevance_score": 0.02254447292195085,
       "sources": [
         {
           "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
@@ -211,11 +211,11 @@
     },
     {
       "type": "article",
-      "title": "Goals don't work. Rely on your values",
+      "title": "Cryptopocalypse",
       "description": "Comments",
-      "url": "https://adam.ci/train/goals-do-not-work/",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
       "source": "Hacker News",
-      "date": "2026-12-01T11:00:09",
+      "date": "2026-12-01T15:37:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -224,9 +224,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Goals don't work. Rely on your values",
+          "title": "Cryptopocalypse",
           "publisher": "Hacker News",
-          "url": "https://adam.ci/train/goals-do-not-work/"
+          "url": "https://www.argmin.net/p/cryptopocalypse"
         }
       ],
       "faculty_summary": "Comments"
