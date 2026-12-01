@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T05:06:33.108640",
+  "generated_at": "2026-12-01T06:09:34.703751",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "description": "Comments",
-      "url": "https://cirg.org/statements/1/?dedupe",
+      "url": "https://cirg.org/statements/1/",
       "source": "Hacker News",
       "date": "2026-11-30T22:55:32",
       "metadata": {
@@ -17,12 +17,12 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.06453893273221951,
+      "relevance_score": 0.06961783270951853,
       "sources": [
         {
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
           "publisher": "Hacker News",
-          "url": "https://cirg.org/statements/1/?dedupe"
+          "url": "https://cirg.org/statements/1/"
         }
       ],
       "faculty_summary": "Comments"
@@ -86,7 +86,7 @@
         "author": "Stephen J. Ronan MD",
         "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
       },
-      "relevance_score": 0.027309663077641114,
+      "relevance_score": 0.026997637524173276,
       "sources": [
         {
           "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
@@ -158,7 +158,7 @@
         "author": "Andrew Dougherty, Stefan Edelkamp",
         "source_excerpt": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
       },
-      "relevance_score": 0.023134422661670248,
+      "relevance_score": 0.023096716877843343,
       "sources": [
         {
           "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
@@ -192,6 +192,28 @@
     },
     {
       "type": "article",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "description": "Comments",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "source": "Hacker News",
+      "date": "2026-12-01T03:08:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "publisher": "Hacker News",
+          "url": "https://blog.cloudflare.com/open-clairic/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
       "description": "Comments",
       "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
@@ -208,28 +230,6 @@
           "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
           "publisher": "Hacker News",
           "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "description": "Comments",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "source": "Hacker News",
-      "date": "2026-12-01T00:50:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-          "publisher": "Hacker News",
-          "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia"
         }
       ],
       "faculty_summary": "Comments"
