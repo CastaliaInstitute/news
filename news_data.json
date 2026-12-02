@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:05:46.111051",
+  "generated_at": "2026-12-02T16:06:47.445992",
   "total_items": 10,
   "items": [
     {
@@ -26,28 +26,6 @@
     },
     {
       "type": "article",
-      "title": "Objections to \"AI\"",
-      "description": "Comments",
-      "url": "https://eugenrochko.com/robots",
-      "source": "Hacker News",
-      "date": "2026-12-02T14:34:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Objections to \"AI\"",
-          "publisher": "Hacker News",
-          "url": "https://eugenrochko.com/robots"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
       "description": "Comments",
       "url": "https://deepmind.google/models/gemma/cellgemma/",
@@ -64,6 +42,28 @@
           "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
           "publisher": "Hacker News",
           "url": "https://deepmind.google/models/gemma/cellgemma/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "description": "Comments",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "Hacker News",
+      "date": "2026-12-02T14:48:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+          "publisher": "Hacker News",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "The Bitter Lesson Ate Your AI Factory",
+      "title": "Objections to \"AI\"",
       "description": "Comments",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "url": "https://eugenrochko.com/robots",
       "source": "Hacker News",
-      "date": "2026-12-02T11:52:13",
+      "date": "2026-12-02T14:34:39",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Bitter Lesson Ate Your AI Factory",
+          "title": "Objections to \"AI\"",
           "publisher": "Hacker News",
-          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+          "url": "https://eugenrochko.com/robots"
         }
       ],
       "faculty_summary": "Comments"
@@ -152,6 +152,28 @@
           "title": "TinyGo 0.45.0",
           "publisher": "Hacker News",
           "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "description": "Comments",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News",
+      "date": "2026-12-02T01:56:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "publisher": "Hacker News",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "OpenMono: The open-source mono font",
           "publisher": "Hacker News",
           "url": "https://openmono.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "description": "Comments",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Hacker News",
-      "date": "2026-12-02T01:56:11",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Code-driven AI illustrations are more useful than images from image models",
-          "publisher": "Hacker News",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
         }
       ],
       "faculty_summary": "Comments"
