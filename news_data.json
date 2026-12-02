@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:06:16.002217",
+  "generated_at": "2026-12-02T22:06:37.736167",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08059530784578138,
+      "relevance_score": 0.08129049611940652,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "description": "Comments",
+      "url": "https://therightsmonster.org/",
+      "source": "Hacker News",
+      "date": "2026-12-02T20:55:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.06074635668605764,
+      "sources": [
+        {
+          "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+          "publisher": "Hacker News",
+          "url": "https://therightsmonster.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -45,6 +67,28 @@
           "title": "NSA advises immediate transition to post-quantum cryptography",
           "publisher": "Hacker News",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "description": "Comments",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "date": "2026-12-02T21:26:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "publisher": "Hacker News",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -73,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "Apple honors Warren Buffett on their homepage",
+      "title": "Anthropic and OpenAI should release their secret internal models",
       "description": "Comments",
-      "url": "https://www.apple.com",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "source": "Hacker News",
-      "date": "2026-12-02T17:21:17",
+      "date": "2026-12-02T20:28:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +130,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Apple honors Warren Buffett on their homepage",
+          "title": "Anthropic and OpenAI should release their secret internal models",
           "publisher": "Hacker News",
-          "url": "https://www.apple.com"
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "description": "Comments",
+      "url": "https://www.openssh.org/pq.html",
+      "source": "Hacker News",
+      "date": "2026-12-02T19:42:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenSSH Post-Quantum Cryptography",
+          "publisher": "Hacker News",
+          "url": "https://www.openssh.org/pq.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "description": "Comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "date": "2026-12-02T20:28:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "publisher": "Hacker News",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Zig gets improved float parser/formatter",
       "description": "Comments",
       "url": "https://codeberg.org/ziglang/zig/pulls/37793",
@@ -155,50 +199,6 @@
           "title": "Zig gets improved float parser/formatter",
           "publisher": "Hacker News",
           "url": "https://codeberg.org/ziglang/zig/pulls/37793"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "description": "Comments",
-      "url": "https://github.com/finiteloop/truss",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:51:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Truss: A programming language optimized for agent-written software",
-          "publisher": "Hacker News",
-          "url": "https://github.com/finiteloop/truss"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The end of freelance web development",
-      "description": "Comments",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:00:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The end of freelance web development",
-          "publisher": "Hacker News",
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
         }
       ],
       "faculty_summary": "Comments"
