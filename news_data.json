@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-02T19:04:50.767770",
+  "generated_at": "2026-12-02T20:06:37.070516",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "The demand for frontier intelligence",
+      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "date": "2026-12-02T20:00:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.07990460549319131,
+      "sources": [
+        {
+          "title": "The demand for frontier intelligence",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        }
+      ],
+      "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
     {
       "type": "article",
       "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -48,6 +73,50 @@
     },
     {
       "type": "article",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "description": "Comments",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "source": "Hacker News",
+      "date": "2026-12-02T18:38:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+          "publisher": "Hacker News",
+          "url": "https://8e9f.github.io/amber_eye/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Zig gets improved float parser/formatter",
+      "description": "Comments",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "source": "Hacker News",
+      "date": "2026-12-02T18:42:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Zig gets improved float parser/formatter",
+          "publisher": "Hacker News",
+          "url": "https://codeberg.org/ziglang/zig/pulls/37793"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Subminute CI",
       "description": "Comments",
       "url": "https://engineering.moab.com/posts/subminute-ci/",
@@ -64,6 +133,28 @@
           "title": "Subminute CI",
           "publisher": "Hacker News",
           "url": "https://engineering.moab.com/posts/subminute-ci/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "description": "Comments",
+      "url": "https://www.apple.com/?date=20261202",
+      "source": "Hacker News",
+      "date": "2026-12-02T17:21:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Apple honors Warren Buffett on their homepage",
+          "publisher": "Hacker News",
+          "url": "https://www.apple.com/?date=20261202"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,72 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "description": "Comments",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:38:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-          "publisher": "Hacker News",
-          "url": "https://8e9f.github.io/amber_eye/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
-      "description": "Comments",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "source": "Hacker News",
-      "date": "2026-12-02T08:41:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
-          "publisher": "Hacker News",
-          "url": "https://deepmind.google/models/gemma/cellgemma/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "description": "Comments",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Hacker News",
-      "date": "2026-12-02T16:20:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "publisher": "Hacker News",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
       "description": "Comments",
       "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
@@ -180,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Kagi Us-East4 Outage",
+      "title": "Truss: A programming language optimized for agent-written software",
       "description": "Comments",
-      "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "url": "https://github.com/finiteloop/truss",
       "source": "Hacker News",
-      "date": "2026-12-02T18:17:12",
+      "date": "2026-12-02T18:51:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Kagi Us-East4 Outage",
+          "title": "Truss: A programming language optimized for agent-written software",
           "publisher": "Hacker News",
-          "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Don't Trust People Who Talk Like This",
-      "description": "Comments",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "source": "Hacker News",
-      "date": "2026-12-02T12:37:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Don't Trust People Who Talk Like This",
-          "publisher": "Hacker News",
-          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
+          "url": "https://github.com/finiteloop/truss"
         }
       ],
       "faculty_summary": "Comments"
