@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:08:19.716645",
+  "generated_at": "2026-12-02T03:06:59.357686",
   "total_items": 10,
   "items": [
     {
@@ -42,7 +42,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026661355631154484,
+      "relevance_score": 0.026756539816321565,
       "sources": [
         {
           "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
@@ -142,6 +142,28 @@
     },
     {
       "type": "article",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "description": "Comments",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "source": "Hacker News",
+      "date": "2026-12-02T00:52:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+          "publisher": "Hacker News",
+          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Advent of Code 2026",
       "description": "Comments",
       "url": "https://adventofcode.com/",
@@ -202,28 +224,6 @@
           "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
           "publisher": "Hacker News",
           "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "description": "Comments",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "source": "Hacker News",
-      "date": "2026-12-01T16:55:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "publisher": "Hacker News",
-          "url": "https://astral.sh/blog/ty-1.0"
         }
       ],
       "faculty_summary": "Comments"
