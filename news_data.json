@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:06:24.564813",
+  "generated_at": "2026-12-02T14:06:49.853836",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
           "publisher": "Hacker News",
           "url": "https://deepmind.google/models/gemma/cellgemma/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "description": "Comments",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "source": "Hacker News",
-      "date": "2026-12-02T11:52:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Bitter Lesson Ate Your AI Factory",
-          "publisher": "Hacker News",
-          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Don't Trust People Who Talk Like This",
+      "description": "Comments",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "source": "Hacker News",
+      "date": "2026-12-02T12:37:23",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Don't Trust People Who Talk Like This",
+          "publisher": "Hacker News",
+          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "TinyGo 0.45.0",
       "description": "Comments",
       "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
@@ -86,28 +86,6 @@
           "title": "TinyGo 0.45.0",
           "publisher": "Hacker News",
           "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenMono: The open-source mono font",
-      "description": "Comments",
-      "url": "https://openmono.com/",
-      "source": "Hacker News",
-      "date": "2026-12-02T02:50:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenMono: The open-source mono font",
-          "publisher": "Hacker News",
-          "url": "https://openmono.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +114,50 @@
     },
     {
       "type": "article",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "description": "Comments",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "Hacker News",
+      "date": "2026-12-02T11:52:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Bitter Lesson Ate Your AI Factory",
+          "publisher": "Hacker News",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenMono: The open-source mono font",
+      "description": "Comments",
+      "url": "https://openmono.com/",
+      "source": "Hacker News",
+      "date": "2026-12-02T02:50:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenMono: The open-source mono font",
+          "publisher": "Hacker News",
+          "url": "https://openmono.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "description": "Comments",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -158,50 +180,6 @@
     },
     {
       "type": "article",
-      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-      "description": "Comments",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "source": "Hacker News",
-      "date": "2026-12-02T12:00:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-          "publisher": "Hacker News",
-          "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
-      "description": "Comments",
-      "url": "https://joisig.com/code-like-a-viking",
-      "source": "Hacker News",
-      "date": "2026-12-02T10:27:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
-          "publisher": "Hacker News",
-          "url": "https://joisig.com/code-like-a-viking"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
       "description": "Comments",
       "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
@@ -218,6 +196,28 @@
           "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
           "publisher": "Hacker News",
           "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+      "description": "Comments",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "source": "Hacker News",
+      "date": "2026-12-02T12:00:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+          "publisher": "Hacker News",
+          "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244"
         }
       ],
       "faculty_summary": "Comments"
