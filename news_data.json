@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T09:06:41.287036",
+  "generated_at": "2026-12-02T10:06:21.353465",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "DeepMind's Model for Cancer Therapies",
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
       "description": "Comments",
       "url": "https://deepmind.google/models/gemma/cellgemma/",
       "source": "Hacker News",
@@ -17,7 +17,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "DeepMind's Model for Cancer Therapies",
+          "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
           "publisher": "Hacker News",
           "url": "https://deepmind.google/models/gemma/cellgemma/"
         }
@@ -92,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "Paprika Powers This Village in Serbia",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-      "source": "Hacker News",
-      "date": "2026-11-29T17:26:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Paprika Powers This Village in Serbia",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "OpenMono: The open-source mono font",
       "description": "Comments",
       "url": "https://openmono.com/",
@@ -130,6 +108,28 @@
           "title": "OpenMono: The open-source mono font",
           "publisher": "Hacker News",
           "url": "https://openmono.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Paprika Powers This Village in Serbia",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:26:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Paprika Powers This Village in Serbia",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
         }
       ],
       "faculty_summary": "Comments"
