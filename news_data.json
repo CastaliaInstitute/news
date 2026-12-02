@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:07:30.501911",
+  "generated_at": "2026-12-02T07:11:24.553720",
   "total_items": 10,
   "items": [
     {
@@ -42,50 +42,6 @@
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
           "publisher": "Hacker News",
           "url": "https://www.aboutamazon.com/amazon-ergo"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "description": "Comments",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "source": "Hacker News",
-      "date": "2026-12-02T00:52:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-          "publisher": "Hacker News",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "description": "Comments",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "source": "Hacker News",
-      "date": "2026-12-02T02:30:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Repository Is Maintained by the New Official Heretic Community",
-          "publisher": "Hacker News",
-          "url": "https://github.com/Vinay-Umrethe/heretic"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "Advent of Code 2026",
-      "description": "Comments",
-      "url": "https://adventofcode.com/",
-      "source": "Hacker News",
-      "date": "2026-11-30T11:52:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Advent of Code 2026",
-          "publisher": "Hacker News",
-          "url": "https://adventofcode.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "description": "Comments",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -180,6 +114,28 @@
     },
     {
       "type": "article",
+      "title": "Advent of Code 2026",
+      "description": "Comments",
+      "url": "https://adventofcode.com/",
+      "source": "Hacker News",
+      "date": "2026-11-30T11:52:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Advent of Code 2026",
+          "publisher": "Hacker News",
+          "url": "https://adventofcode.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
       "description": "Comments",
       "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
@@ -196,6 +152,50 @@
           "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
           "publisher": "Hacker News",
           "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
+      "description": "Comments",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "source": "Hacker News",
+      "date": "2026-12-01T21:47:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
+          "publisher": "Hacker News",
+          "url": "https://www.microcontroland.org/en/projet.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "description": "Comments",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Hacker News",
+      "date": "2026-12-01T16:55:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "publisher": "Hacker News",
+          "url": "https://astral.sh/blog/ty-1.0"
         }
       ],
       "faculty_summary": "Comments"
