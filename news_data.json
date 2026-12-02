@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:06:37.736167",
+  "generated_at": "2026-12-02T23:06:26.709805",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08129049611940652,
+      "relevance_score": 0.08090323975239762,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,22 +29,22 @@
     },
     {
       "type": "article",
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "description": "Comments",
-      "url": "https://therightsmonster.org/",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News",
-      "date": "2026-12-02T20:55:39",
+      "date": "2026-12-02T21:26:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.06074635668605764,
+      "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
           "publisher": "Hacker News",
-          "url": "https://therightsmonster.org/"
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -73,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "description": "Comments",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Hacker News",
-      "date": "2026-12-02T21:26:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "publisher": "Hacker News",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "What to Make of the NSA Advisory",
       "description": "Comments",
       "url": "https://words.filippo.io/nsa-advisory/",
@@ -117,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Anthropic and OpenAI should release their secret internal models",
+      "title": "The end of freelance web development",
       "description": "Comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "source": "Hacker News",
-      "date": "2026-12-02T20:28:54",
+      "date": "2026-12-02T18:00:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic and OpenAI should release their secret internal models",
+          "title": "The end of freelance web development",
           "publisher": "Hacker News",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "description": "Comments",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "date": "2026-12-02T20:28:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "publisher": "Hacker News",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
       "description": "Comments",
       "url": "https://8e9f.github.io/amber_eye/",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "description": "Comments",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "source": "Hacker News",
+      "date": "2026-12-01T18:52:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+          "publisher": "Hacker News",
+          "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Zig gets improved float parser/formatter",
       "description": "Comments",
       "url": "https://codeberg.org/ziglang/zig/pulls/37793",
@@ -199,28 +221,6 @@
           "title": "Zig gets improved float parser/formatter",
           "publisher": "Hacker News",
           "url": "https://codeberg.org/ziglang/zig/pulls/37793"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "description": "Comments",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "Hacker News",
-      "date": "2026-12-02T15:41:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-          "publisher": "Hacker News",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
         }
       ],
       "faculty_summary": "Comments"
