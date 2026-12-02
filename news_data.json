@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:06:37.070516",
+  "generated_at": "2026-12-02T21:06:16.002217",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.07990460549319131,
+      "relevance_score": 0.08059530784578138,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -51,11 +51,11 @@
     },
     {
       "type": "article",
-      "title": "The end of freelance web development",
+      "title": "What to Make of the NSA Advisory",
       "description": "Comments",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "url": "https://words.filippo.io/nsa-advisory/",
       "source": "Hacker News",
-      "date": "2026-12-02T18:00:41",
+      "date": "2026-12-02T19:24:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,9 +64,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The end of freelance web development",
+          "title": "What to Make of the NSA Advisory",
           "publisher": "Hacker News",
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+          "url": "https://words.filippo.io/nsa-advisory/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "description": "Comments",
+      "url": "https://www.apple.com",
+      "source": "Hacker News",
+      "date": "2026-12-02T17:21:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Apple honors Warren Buffett on their homepage",
+          "publisher": "Hacker News",
+          "url": "https://www.apple.com"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "description": "Comments",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "date": "2026-12-02T20:28:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "publisher": "Hacker News",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Zig gets improved float parser/formatter",
       "description": "Comments",
       "url": "https://codeberg.org/ziglang/zig/pulls/37793",
@@ -117,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Subminute CI",
+      "title": "Truss: A programming language optimized for agent-written software",
       "description": "Comments",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "url": "https://github.com/finiteloop/truss",
       "source": "Hacker News",
-      "date": "2026-12-02T17:54:06",
+      "date": "2026-12-02T18:51:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Subminute CI",
+          "title": "Truss: A programming language optimized for agent-written software",
           "publisher": "Hacker News",
-          "url": "https://engineering.moab.com/posts/subminute-ci/"
+          "url": "https://github.com/finiteloop/truss"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Apple honors Warren Buffett on their homepage",
+      "title": "The end of freelance web development",
       "description": "Comments",
-      "url": "https://www.apple.com/?date=20261202",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "source": "Hacker News",
-      "date": "2026-12-02T17:21:17",
+      "date": "2026-12-02T18:00:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,31 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Apple honors Warren Buffett on their homepage",
+          "title": "The end of freelance web development",
           "publisher": "Hacker News",
-          "url": "https://www.apple.com/?date=20261202"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50716606",
-      "source": "Hacker News",
-      "date": "2026-12-01T16:01:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Who is hiring? (December 2026)",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50716606"
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
           "publisher": "Hacker News",
           "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "description": "Comments",
-      "url": "https://github.com/finiteloop/truss",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:51:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Truss: A programming language optimized for agent-written software",
-          "publisher": "Hacker News",
-          "url": "https://github.com/finiteloop/truss"
         }
       ],
       "faculty_summary": "Comments"
