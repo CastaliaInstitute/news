@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-02T14:06:49.853836",
+  "generated_at": "2026-12-02T15:05:46.111051",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
+      "description": "Comments",
+      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+      "source": "Hacker News",
+      "date": "2026-12-02T13:30:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.11041783897961106,
+      "sources": [
+        {
+          "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
+          "publisher": "Hacker News",
+          "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Objections to \"AI\"",
+      "description": "Comments",
+      "url": "https://eugenrochko.com/robots",
+      "source": "Hacker News",
+      "date": "2026-12-02T14:34:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Objections to \"AI\"",
+          "publisher": "Hacker News",
+          "url": "https://eugenrochko.com/robots"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
@@ -20,6 +64,28 @@
           "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
           "publisher": "Hacker News",
           "url": "https://deepmind.google/models/gemma/cellgemma/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Don't Trust People Who Talk Like This",
+      "description": "Comments",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "source": "Hacker News",
+      "date": "2026-12-02T12:37:23",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Don't Trust People Who Talk Like This",
+          "publisher": "Hacker News",
+          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
         }
       ],
       "faculty_summary": "Comments"
@@ -48,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Don't Trust People Who Talk Like This",
+      "title": "The Bitter Lesson Ate Your AI Factory",
       "description": "Comments",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
       "source": "Hacker News",
-      "date": "2026-12-02T12:37:23",
+      "date": "2026-12-02T11:52:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -61,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Don't Trust People Who Talk Like This",
+          "title": "The Bitter Lesson Ate Your AI Factory",
           "publisher": "Hacker News",
-          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "description": "Comments",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "source": "Hacker News",
-      "date": "2026-12-02T11:52:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Bitter Lesson Ate Your AI Factory",
-          "publisher": "Hacker News",
-          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "OpenMono: The open-source mono font",
       "description": "Comments",
       "url": "https://openmono.com/",
@@ -174,50 +218,6 @@
           "title": "Code-driven AI illustrations are more useful than images from image models",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "description": "Comments",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "source": "Hacker News",
-      "date": "2026-12-01T20:39:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-          "publisher": "Hacker News",
-          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-      "description": "Comments",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "source": "Hacker News",
-      "date": "2026-12-02T12:00:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-          "publisher": "Hacker News",
-          "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244"
         }
       ],
       "faculty_summary": "Comments"
