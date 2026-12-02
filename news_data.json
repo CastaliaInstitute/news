@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-01T23:06:08.223471",
+  "generated_at": "2026-12-02T00:11:05.796867",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "source": "Hacker News",
-      "date": "2026-12-01T17:06:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.062325506464133464,
-      "sources": [
-        {
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
@@ -39,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.045624559158952825,
+      "relevance_score": 0.04541606316206922,
       "sources": [
         {
           "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
@@ -64,7 +42,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.026879373700497124,
+      "relevance_score": 0.026661355631154484,
       "sources": [
         {
           "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
@@ -86,7 +64,7 @@
         "author": "Stephen J. Ronan MD",
         "source_excerpt": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public."
       },
-      "relevance_score": 0.026507842865281066,
+      "relevance_score": 0.02638670680993474,
       "sources": [
         {
           "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
@@ -108,7 +86,7 @@
         "author": "Andrew Dougherty, Stefan Edelkamp",
         "source_excerpt": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
       },
-      "relevance_score": 0.02288367775529002,
+      "relevance_score": 0.022714453413812775,
       "sources": [
         {
           "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
@@ -130,7 +108,7 @@
         "author": "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu, Jason Cong, Brucek Khailany",
         "source_excerpt": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further define a progress measure on the proof graph and use it as a dense reward to train a customized model. Across 587 target properties spanning 13 design families, our approach proves 80.5% of targets on average across families, compared with 36.4% for the strongest baseline. It is also the only evaluated method to prove all 104 targets of a 68.4K-line production design. On production targets, helper-strengthened proofs have a median checking time of 7.3 minutes, while the proof engine alone leaves these targets unresolved after 12 hours."
       },
-      "relevance_score": 0.02255142346227165,
+      "relevance_score": 0.02244836752918242,
       "sources": [
         {
           "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
@@ -139,6 +117,28 @@
         }
       ],
       "faculty_summary": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success ..."
+    },
+    {
+      "type": "article",
+      "title": "Warren Buffett has died",
+      "description": "Comments",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "Hacker News",
+      "date": "2026-12-01T23:04:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Warren Buffett has died",
+          "publisher": "Hacker News",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -186,6 +186,28 @@
     },
     {
       "type": "article",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "description": "Comments",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "source": "Hacker News",
+      "date": "2026-12-01T20:39:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+          "publisher": "Hacker News",
+          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "ATProto's private data protocol is now in beta",
       "description": "Comments",
       "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
@@ -202,28 +224,6 @@
           "title": "ATProto's private data protocol is now in beta",
           "publisher": "Hacker News",
           "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "description": "Comments",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "source": "Hacker News",
-      "date": "2026-12-01T16:55:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "publisher": "Hacker News",
-          "url": "https://astral.sh/blog/ty-1.0"
         }
       ],
       "faculty_summary": "Comments"
