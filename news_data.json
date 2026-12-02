@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-02T08:07:22.507724",
+  "generated_at": "2026-12-02T09:06:41.287036",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "DeepMind's Model for Cancer Therapies",
+      "description": "Comments",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "date": "2026-12-02T08:41:23",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "DeepMind's Model for Cancer Therapies",
+          "publisher": "Hacker News",
+          "url": "https://deepmind.google/models/gemma/cellgemma/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -26,7 +48,7 @@
     },
     {
       "type": "article",
-      "title": "TinyGo 0.45.0 Released",
+      "title": "TinyGo 0.45.0",
       "description": "Comments",
       "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
       "source": "Hacker News",
@@ -39,7 +61,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "TinyGo 0.45.0 Released",
+          "title": "TinyGo 0.45.0",
           "publisher": "Hacker News",
           "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
         }
@@ -64,6 +86,28 @@
           "title": "Code-driven AI illustrations are more useful than images from image models",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Paprika Powers This Village in Serbia",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:26:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Paprika Powers This Village in Serbia",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Paprika Powers This Village in Serbia",
+      "title": "Minimal dark mode styles for Hacker News",
       "description": "Comments",
-      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "url": "https://antonz.org/hn-dark-mode/",
       "source": "Hacker News",
-      "date": "2026-11-29T17:26:28",
+      "date": "2026-12-02T07:16:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +171,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Paprika Powers This Village in Serbia",
+          "title": "Minimal dark mode styles for Hacker News",
           "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
+          "url": "https://antonz.org/hn-dark-mode/"
         }
       ],
       "faculty_summary": "Comments"
@@ -174,50 +218,6 @@
           "title": "Ty 1.0: Fast Python type checker and language server",
           "publisher": "Hacker News",
           "url": "https://astral.sh/blog/ty-1.0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "description": "Comments",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "source": "Hacker News",
-      "date": "2026-12-01T18:05:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-          "publisher": "Hacker News",
-          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "ATProto's private data protocol is now in beta",
-      "description": "Comments",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "source": "Hacker News",
-      "date": "2026-12-01T19:07:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "ATProto's private data protocol is now in beta",
-          "publisher": "Hacker News",
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
         }
       ],
       "faculty_summary": "Comments"
