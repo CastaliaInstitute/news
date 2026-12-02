@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:06:21.353465",
+  "generated_at": "2026-12-02T11:06:49.350931",
   "total_items": 10,
   "items": [
     {
@@ -114,28 +114,6 @@
     },
     {
       "type": "article",
-      "title": "Paprika Powers This Village in Serbia",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-      "source": "Hacker News",
-      "date": "2026-11-29T17:26:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Paprika Powers This Village in Serbia",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Advent of Code 2026",
       "description": "Comments",
       "url": "https://adventofcode.com/",
@@ -158,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "Minimal dark mode styles for Hacker News",
+      "title": "Paprika Powers This Village in Serbia",
       "description": "Comments",
-      "url": "https://antonz.org/hn-dark-mode/",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
       "source": "Hacker News",
-      "date": "2026-12-02T07:16:12",
+      "date": "2026-11-29T17:26:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +149,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Minimal dark mode styles for Hacker News",
+          "title": "Paprika Powers This Village in Serbia",
           "publisher": "Hacker News",
-          "url": "https://antonz.org/hn-dark-mode/"
+          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "Ty 1.0: Fast Python type checker and language server",
           "publisher": "Hacker News",
           "url": "https://astral.sh/blog/ty-1.0"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "description": "Comments",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "source": "Hacker News",
+      "date": "2026-12-01T18:05:55",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+          "publisher": "Hacker News",
+          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
         }
       ],
       "faculty_summary": "Comments"
