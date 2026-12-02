@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:07:23.537015",
+  "generated_at": "2026-12-02T13:06:24.564813",
   "total_items": 10,
   "items": [
     {
@@ -20,6 +20,28 @@
           "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
           "publisher": "Hacker News",
           "url": "https://deepmind.google/models/gemma/cellgemma/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "description": "Comments",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "Hacker News",
+      "date": "2026-12-02T11:52:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Bitter Lesson Ate Your AI Factory",
+          "publisher": "Hacker News",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "description": "Comments",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Hacker News",
-      "date": "2026-12-02T01:56:11",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Code-driven AI illustrations are more useful than images from image models",
-          "publisher": "Hacker News",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "OpenMono: The open-source mono font",
       "description": "Comments",
       "url": "https://openmono.com/",
@@ -108,28 +108,6 @@
           "title": "OpenMono: The open-source mono font",
           "publisher": "Hacker News",
           "url": "https://openmono.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-      "description": "Comments",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "source": "Hacker News",
-      "date": "2026-12-02T12:00:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-          "publisher": "Hacker News",
-          "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "I'm tired of being around smokers \u2013 Xetera",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
       "description": "Comments",
-      "url": "https://xetera.dev/article/tired-of-smokers",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Hacker News",
-      "date": "2026-12-02T10:22:11",
+      "date": "2026-12-02T01:56:11",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +149,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I'm tired of being around smokers \u2013 Xetera",
+          "title": "Code-driven AI illustrations are more useful than images from image models",
           "publisher": "Hacker News",
-          "url": "https://xetera.dev/article/tired-of-smokers"
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Paprika Powers This Village in Serbia",
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
       "description": "Comments",
-      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
       "source": "Hacker News",
-      "date": "2026-11-29T17:26:28",
+      "date": "2026-12-02T12:00:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,9 +171,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Paprika Powers This Village in Serbia",
+          "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
           "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
+          "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
+      "description": "Comments",
+      "url": "https://joisig.com/code-like-a-viking",
+      "source": "Hacker News",
+      "date": "2026-12-02T10:27:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
+          "publisher": "Hacker News",
+          "url": "https://joisig.com/code-like-a-viking"
         }
       ],
       "faculty_summary": "Comments"
