@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-02T07:11:24.553720",
+  "generated_at": "2026-12-02T08:07:22.507724",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Cognitive Surrender \u2013 Addyosmani.com",
-      "description": "Comments",
-      "url": "https://addyosmani.com/blog/cognitive-surrender/",
-      "source": "Hacker News",
-      "date": "2026-12-02T03:58:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.08120199999794568,
-      "sources": [
-        {
-          "title": "Cognitive Surrender \u2013 Addyosmani.com",
-          "publisher": "Hacker News",
-          "url": "https://addyosmani.com/blog/cognitive-surrender/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -70,28 +48,6 @@
     },
     {
       "type": "article",
-      "title": "OpenMono: The open-source mono font",
-      "description": "Comments",
-      "url": "https://openmono.com/",
-      "source": "Hacker News",
-      "date": "2026-12-02T02:50:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenMono: The open-source mono font",
-          "publisher": "Hacker News",
-          "url": "https://openmono.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "description": "Comments",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -108,6 +64,28 @@
           "title": "Code-driven AI illustrations are more useful than images from image models",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenMono: The open-source mono font",
+      "description": "Comments",
+      "url": "https://openmono.com/",
+      "source": "Hacker News",
+      "date": "2026-12-02T02:50:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenMono: The open-source mono font",
+          "publisher": "Hacker News",
+          "url": "https://openmono.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +114,28 @@
     },
     {
       "type": "article",
+      "title": "Paprika Powers This Village in Serbia",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "source": "Hacker News",
+      "date": "2026-11-29T17:26:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Paprika Powers This Village in Serbia",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
       "description": "Comments",
       "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
@@ -152,28 +152,6 @@
           "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
           "publisher": "Hacker News",
           "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
-      "description": "Comments",
-      "url": "https://www.microcontroland.org/en/projet.html",
-      "source": "Hacker News",
-      "date": "2026-12-01T21:47:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
-          "publisher": "Hacker News",
-          "url": "https://www.microcontroland.org/en/projet.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
           "publisher": "Hacker News",
           "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "ATProto's private data protocol is now in beta",
+      "description": "Comments",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "source": "Hacker News",
+      "date": "2026-12-01T19:07:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ATProto's private data protocol is now in beta",
+          "publisher": "Hacker News",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
         }
       ],
       "faculty_summary": "Comments"
