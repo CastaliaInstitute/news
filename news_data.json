@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:06:49.350931",
+  "generated_at": "2026-12-02T12:07:23.537015",
   "total_items": 10,
   "items": [
     {
@@ -114,6 +114,28 @@
     },
     {
       "type": "article",
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+      "description": "Comments",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "source": "Hacker News",
+      "date": "2026-12-02T12:00:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+          "publisher": "Hacker News",
+          "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Advent of Code 2026",
       "description": "Comments",
       "url": "https://adventofcode.com/",
@@ -130,6 +152,28 @@
           "title": "Advent of Code 2026",
           "publisher": "Hacker News",
           "url": "https://adventofcode.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I'm tired of being around smokers \u2013 Xetera",
+      "description": "Comments",
+      "url": "https://xetera.dev/article/tired-of-smokers",
+      "source": "Hacker News",
+      "date": "2026-12-02T10:22:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I'm tired of being around smokers \u2013 Xetera",
+          "publisher": "Hacker News",
+          "url": "https://xetera.dev/article/tired-of-smokers"
         }
       ],
       "faculty_summary": "Comments"
@@ -174,50 +218,6 @@
           "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
           "publisher": "Hacker News",
           "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "description": "Comments",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "source": "Hacker News",
-      "date": "2026-12-01T16:55:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "publisher": "Hacker News",
-          "url": "https://astral.sh/blog/ty-1.0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "description": "Comments",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "source": "Hacker News",
-      "date": "2026-12-01T18:05:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-          "publisher": "Hacker News",
-          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
         }
       ],
       "faculty_summary": "Comments"
