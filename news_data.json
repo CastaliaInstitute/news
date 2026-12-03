@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:07:22.340381",
+  "generated_at": "2026-12-03T04:06:38.829234",
   "total_items": 10,
   "items": [
     {
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "The end of freelance web development",
-      "description": "Comments",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:00:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The end of freelance web development",
-          "publisher": "Hacker News",
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The E-ink Computing Challenge",
       "description": "Comments",
       "url": "https://riddle.press/the-e-ink-computing-challenge/",
@@ -133,6 +111,28 @@
           "title": "The E-ink Computing Challenge",
           "publisher": "Hacker News",
           "url": "https://riddle.press/the-e-ink-computing-challenge/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The end of freelance web development",
+      "description": "Comments",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "source": "Hacker News",
+      "date": "2026-12-02T18:00:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The end of freelance web development",
+          "publisher": "Hacker News",
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
         }
       ],
       "faculty_summary": "Comments"
