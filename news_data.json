@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:07:37.260429",
+  "generated_at": "2026-12-03T11:07:35.295833",
   "total_items": 10,
   "items": [
     {
@@ -29,28 +29,6 @@
     },
     {
       "type": "article",
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "description": "Comments",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "source": "Hacker News",
-      "date": "2026-12-02T15:52:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "publisher": "Hacker News",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Anatomy of an AI Kill Chain",
       "description": "Comments",
       "url": "https://ai-killchain.airwars.org",
@@ -67,6 +45,28 @@
           "title": "Anatomy of an AI Kill Chain",
           "publisher": "Hacker News",
           "url": "https://ai-killchain.airwars.org"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "description": "Comments",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News",
+      "date": "2026-12-02T15:52:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "publisher": "Hacker News",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "description": "Comments",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "source": "Hacker News",
+      "date": "2026-12-03T08:07:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+          "publisher": "Hacker News",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "What to Make of the NSA Advisory",
       "description": "Comments",
       "url": "https://words.filippo.io/nsa-advisory/",
@@ -117,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "description": "Comments",
+      "url": "https://data.yappman.com/shelf-price-index/",
+      "source": "Hacker News",
+      "date": "2026-12-03T10:23:15",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+          "publisher": "Hacker News",
+          "url": "https://data.yappman.com/shelf-price-index/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Agent harnesses need their eBPF",
       "description": "Comments",
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -133,28 +177,6 @@
           "title": "Agent harnesses need their eBPF",
           "publisher": "Hacker News",
           "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "description": "Comments",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "source": "Hacker News",
-      "date": "2026-12-03T08:07:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-          "publisher": "Hacker News",
-          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "The end of freelance web development",
           "publisher": "Hacker News",
           "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
-      "description": "Comments",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "source": "Hacker News",
-      "date": "2026-12-01T07:17:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "HTML esoterica \u2013 en-GB vs. en_GB",
-          "publisher": "Hacker News",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
         }
       ],
       "faculty_summary": "Comments"
