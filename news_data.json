@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:12:58.065577",
+  "generated_at": "2026-12-03T08:07:49.848522",
   "total_items": 10,
   "items": [
     {
@@ -117,50 +117,6 @@
     },
     {
       "type": "article",
-      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
-      "description": "Comments",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "source": "Hacker News",
-      "date": "2026-12-01T07:17:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "HTML esoterica \u2013 en-GB vs. en_GB",
-          "publisher": "Hacker News",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-      "description": "Comments",
-      "url": "https://jiga.io/about-us/",
-      "source": "Hacker News",
-      "date": "2026-12-03T07:00:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-          "publisher": "Hacker News",
-          "url": "https://jiga.io/about-us/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The E-ink Computing Challenge",
       "description": "Comments",
       "url": "https://riddle.press/the-e-ink-computing-challenge/",
@@ -205,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "title": "Joint statement on transition to post-quantum cryptography",
       "description": "Comments",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
       "source": "Hacker News",
-      "date": "2026-12-02T15:41:51",
+      "date": "2026-12-03T03:58:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +174,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "title": "Joint statement on transition to post-quantum cryptography",
           "publisher": "Hacker News",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "description": "Comments",
+      "url": "https://jiga.io/about-us/",
+      "source": "Hacker News",
+      "date": "2026-12-03T07:00:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+          "publisher": "Hacker News",
+          "url": "https://jiga.io/about-us/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
+      "description": "Comments",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "source": "Hacker News",
+      "date": "2026-12-01T07:17:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "HTML esoterica \u2013 en-GB vs. en_GB",
+          "publisher": "Hacker News",
+          "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
         }
       ],
       "faculty_summary": "Comments"
