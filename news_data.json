@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:12:20.615618",
+  "generated_at": "2026-12-03T01:19:28.795630",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08090323975239762,
+      "relevance_score": 0.08106069527188468,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "description": "Comments",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "date": "2026-12-02T20:28:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "publisher": "Hacker News",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
       "description": "Comments",
       "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
@@ -155,28 +133,6 @@
           "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
           "publisher": "Hacker News",
           "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "description": "Comments",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:38:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-          "publisher": "Hacker News",
-          "url": "https://8e9f.github.io/amber_eye/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Zig gets improved float parser/formatter",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
       "description": "Comments",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
       "source": "Hacker News",
-      "date": "2026-12-02T18:42:21",
+      "date": "2026-12-02T21:52:43",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +174,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Zig gets improved float parser/formatter",
+          "title": "After a year of tinkering, my factory is finally running smoothly",
           "publisher": "Hacker News",
-          "url": "https://codeberg.org/ziglang/zig/pulls/37793"
+          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "description": "Comments",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "source": "Hacker News",
+      "date": "2026-12-02T18:38:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+          "publisher": "Hacker News",
+          "url": "https://8e9f.github.io/amber_eye/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "description": "Comments",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "date": "2026-12-02T20:28:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "publisher": "Hacker News",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
         }
       ],
       "faculty_summary": "Comments"
