@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:06:26.709805",
+  "generated_at": "2026-12-03T00:12:20.615618",
   "total_items": 10,
   "items": [
     {
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "description": "Comments",
-      "url": "https://www.openssh.org/pq.html",
-      "source": "Hacker News",
-      "date": "2026-12-02T19:42:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenSSH Post-Quantum Cryptography",
-          "publisher": "Hacker News",
-          "url": "https://www.openssh.org/pq.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Anthropic and OpenAI should release their secret internal models",
       "description": "Comments",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -155,6 +133,28 @@
           "title": "Anthropic and OpenAI should release their secret internal models",
           "publisher": "Hacker News",
           "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "description": "Comments",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "source": "Hacker News",
+      "date": "2026-12-01T18:52:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+          "publisher": "Hacker News",
+          "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "description": "Comments",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "source": "Hacker News",
-      "date": "2026-12-01T18:52:27",
+      "date": "2026-12-02T15:41:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
           "publisher": "Hacker News",
-          "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
         }
       ],
       "faculty_summary": "Comments"
