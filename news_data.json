@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:06:58.783196",
+  "generated_at": "2026-12-03T14:07:45.160842",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0809597668043989,
+      "relevance_score": 0.08692196154503883,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,113 +29,94 @@
     },
     {
       "type": "article",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "description": "Comments",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Hacker News",
-      "date": "2026-12-03T12:26:38",
+      "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+      "description": "arXiv:2612.02464v1 Announce Type: new \nAbstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire. A conventional approach in this setting is to apply dimensionality reductio...",
+      "url": "https://arxiv.org/abs/2612.02464",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Cheng Wang, Ayush Bansal, Ehsan Farahbakhsh, Rohitash Chandra",
+        "source_excerpt": "arXiv:2612.02464v1 Announce Type: new \nAbstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire. A conventional approach in this setting is to apply dimensionality reduction followed by a separate clustering step. The Self-Organising Map (SOM) provides an alternative by learning a topology-preserving representation and grouping spectrally similar observations within a single unsupervised framework. In this paper, we present a comparative representation learning framework for hyperspectral mineral exploration, comparing SOMs with selected dimensionality reduction methods combined with $k$-means clustering. The dimensionality reduction methods include principal component analysis (PCA), canonical autoencoders (CAE), and stacked autoencoders (SAE). We utilise EnMAP hyperspectral imagery covering approximately 900~km$^2$ of the Tibooburra gold district in northwestern New South Wales, Australia. Our objective is to discriminate metamorphic Kanimblan basement from surrounding sedimentary cover, where known alluvial gold workings are concentrated around basement margins. The results show that overall accuracy favours the dimentionality reduction with $k$-means approaches (0.879--0.897), largely reflecting the dominance of the Cenozoic cover. In contrast, the SOM achieves the highest balanced accuracy (0.563) and Kanimblan basement recall (0.766), compared with the dimensionality-reduction approaches. These findings demonstrate the importance of exploration-oriented evaluation for unsupervised hyperspectral mapping and highlight the potential of topology-preserving representation learning for reconnaissance mineral exploration."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.08334812743067696,
       "sources": [
         {
-          "title": "Cloudflare will be fully post-quantum in 2027",
-          "publisher": "Hacker News",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+          "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02464"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.02464v1 Announce Type: new \nAbstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire. A conventional approach in this setting is to apply dimensionality reductio..."
     },
     {
       "type": "article",
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "description": "Comments",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "source": "Hacker News",
-      "date": "2026-12-02T15:52:27",
+      "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+      "description": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning mo...",
+      "url": "https://arxiv.org/abs/2612.02472",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Shayan Bijad, M. Amin Khalilpour, Maryam Lotfi Shahreza, Iyad Sultan",
+        "source_excerpt": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning model capable of predicting sepsis within the first 30 minutes of patient arrival using only routine vital signs and triage chief complaints.\n  Methods: We developed a tri-modal meta-ensemble called SEER (Sepsis Early Ensemble Risk). SEER was trained on a leak-free cohort from MIMIC-IV-ED ($N = 412,258$; 1.76% sepsis prevalence, excluding patients with clinician suspicion or sepsis onset within the first 4 hours of arrival) using a strict patient-level split across Train-Base ($N = 280,898$), Train-Meta ($N = 49,570$), and Blind Internal Validation ($N = 81,790$; 1.74% prevalence). Dual external validation was performed across the Stanford MC-MED emergency department database ($N = 105,784$; 0.45% prevalence) and the multi-center eICU Collaborative Research Database ($N = 139,282$; 2.97% prevalence). SEER combines a CatBoost classifier on engineered physiological ratios, a TriageCLIP semantic expert aligning GatorTron (345M) triage-note embeddings with physiological representations via a Tabular ResNet and LightGBM, and a velocity-aware GRU-D network via derivative-free Nelder-Mead simplex optimization ($w_1 = 0.308, w_2 = 0.343, w_3 = 0.349$) and PAVA isotonic calibration.\n  Findings: On blind MIMIC-IV validation, SEER outperformed every individual expert, achieving 0.909 AUROC and 0.263 AUPRC (15.1x precision lift; Brier score 0.0146). On external validation, SEER achieved 0.697 AUROC on Stanford MC-MED (outperforming NEWS2 [0.628], SIRS [0.589], and qSOFA [0.548]) and 0.700 AUROC (0.071 AUPRC) on eICU-CRD."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.041382484468228065,
       "sources": [
         {
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "publisher": "Hacker News",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02472"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning mo..."
     },
     {
       "type": "article",
-      "title": "Anatomy of an AI Kill Chain",
-      "description": "Comments",
-      "url": "https://ai-killchain.airwars.org",
-      "source": "Hacker News",
-      "date": "2026-12-03T08:18:38",
+      "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+      "description": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update...",
+      "url": "https://arxiv.org/abs/2612.02462",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Weijun Zhang, Chenyu Zeng, Jitong Zhu, Daniel Zhengyu Huang, Pengzhan Jin",
+        "source_excerpt": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update either the coordinate or the momentum variable using the gradient of a scalar potential. Originally designed for finite-dimensional Hamiltonian ODEs, G-SympNet performs poorly in our experiments when applied to spatial discretizations of Hamiltonian PDEs. To accommodate mappings between infinite-dimensional function spaces, we extend the G-SympNet construction into an operator setting by replacing the finite-dimensional gradient module in each symplectic shear map with an FNO-style functional gradient module, and refer to the resulting symplecticity-preserving neural operator architecture as SympNO. We further prove that SympNO can approximate the fixed-time flow maps of autonomous Hamiltonian PDEs to arbitrary accuracy under certain assumptions. The numerical experiments on Hamiltonian PDEs, including the wave equation, the Klein--Gordon equation, and the Schr\\\"odinger equation, show that SympNO outperforms G-SympNet, FNO, and another recent symplectic neural operator (SNO) in terms of both one-step and long-time prediction accuracy."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.035120204577772554,
       "sources": [
         {
-          "title": "Anatomy of an AI Kill Chain",
-          "publisher": "Hacker News",
-          "url": "https://ai-killchain.airwars.org"
+          "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02462"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update..."
     },
     {
       "type": "article",
-      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
-      "description": "Comments",
-      "url": "https://data.yappman.com/shelf-price-index/",
-      "source": "Hacker News",
-      "date": "2026-12-03T10:23:15",
+      "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+      "description": "arXiv:2612.02461v1 Announce Type: new \nAbstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, thi...",
+      "url": "https://arxiv.org/abs/2612.02461",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Wentao Zhou, Yan Deng",
+        "source_excerpt": "arXiv:2612.02461v1 Announce Type: new \nAbstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, this study proposes a novel fusion framework integrating Convolutional Neural Networks (CNN) with IRT. This framework innovatively couples the powerful feature extraction capability of CNN with the psychometric theoretical advantages of IRT.",
+        "matched_keywords": [
+          "assessment"
+        ]
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.023507699418340328,
       "sources": [
         {
-          "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
-          "publisher": "Hacker News",
-          "url": "https://data.yappman.com/shelf-price-index/"
+          "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02461"
         }
       ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "description": "Comments",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "source": "Hacker News",
-      "date": "2026-12-03T08:07:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-          "publisher": "Hacker News",
-          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
-        }
-      ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.02461v1 Announce Type: new \nAbstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, thi..."
     },
     {
       "type": "article",
@@ -161,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "title": "Cloudflare will be fully post-quantum in 2027",
       "description": "Comments",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "source": "Hacker News",
-      "date": "2026-12-02T21:26:00",
+      "date": "2026-12-03T12:26:38",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +155,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "title": "Cloudflare will be fully post-quantum in 2027",
           "publisher": "Hacker News",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+      "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
       "description": "Comments",
-      "url": "https://github.com/someben/dungeon-bang",
+      "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
       "source": "Hacker News",
-      "date": "2026-11-30T21:42:26",
+      "date": "2026-12-03T13:15:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +177,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+          "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
           "publisher": "Hacker News",
-          "url": "https://github.com/someben/dungeon-bang"
+          "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "What to Make of the NSA Advisory",
+      "title": "All Software Sucks",
       "description": "Comments",
-      "url": "https://words.filippo.io/nsa-advisory/",
+      "url": "https://harmful.cat-v.org/software/",
       "source": "Hacker News",
-      "date": "2026-12-02T19:24:41",
+      "date": "2026-12-03T13:16:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +199,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What to Make of the NSA Advisory",
+          "title": "All Software Sucks",
           "publisher": "Hacker News",
-          "url": "https://words.filippo.io/nsa-advisory/"
+          "url": "https://harmful.cat-v.org/software/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "description": "Comments",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News",
+      "date": "2026-12-02T15:52:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "publisher": "Hacker News",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
         }
       ],
       "faculty_summary": "Comments"
