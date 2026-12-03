@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:06:44.025098",
+  "generated_at": "2026-12-03T10:07:37.260429",
   "total_items": 10,
   "items": [
     {
@@ -51,6 +51,28 @@
     },
     {
       "type": "article",
+      "title": "Anatomy of an AI Kill Chain",
+      "description": "Comments",
+      "url": "https://ai-killchain.airwars.org",
+      "source": "Hacker News",
+      "date": "2026-12-03T08:18:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anatomy of an AI Kill Chain",
+          "publisher": "Hacker News",
+          "url": "https://ai-killchain.airwars.org"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "description": "Comments",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -95,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Task Force Realizing AI's Promise for All Americans",
-      "description": "Comments",
-      "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
-      "source": "Hacker News",
-      "date": "2026-12-03T08:58:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Task Force Realizing AI's Promise for All Americans",
-          "publisher": "Hacker News",
-          "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Agent harnesses need their eBPF",
       "description": "Comments",
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -133,6 +133,28 @@
           "title": "Agent harnesses need their eBPF",
           "publisher": "Hacker News",
           "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "description": "Comments",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "source": "Hacker News",
+      "date": "2026-12-03T08:07:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+          "publisher": "Hacker News",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Joint statement on transition to post-quantum cryptography",
+      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
       "description": "Comments",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
       "source": "Hacker News",
-      "date": "2026-12-03T03:58:00",
+      "date": "2026-12-01T07:17:42",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Joint statement on transition to post-quantum cryptography",
+          "title": "HTML esoterica \u2013 en-GB vs. en_GB",
           "publisher": "Hacker News",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "description": "Comments",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "Hacker News",
-      "date": "2026-12-02T15:41:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvidia partners with SpaceX to launch datacenters into space",
-          "publisher": "Hacker News",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+          "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
         }
       ],
       "faculty_summary": "Comments"
