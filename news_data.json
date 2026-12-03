@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:10:01.220618",
+  "generated_at": "2026-12-03T07:12:58.065577",
   "total_items": 10,
   "items": [
     {
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "What to Make of the NSA Advisory",
+      "description": "Comments",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News",
+      "date": "2026-12-02T19:24:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What to Make of the NSA Advisory",
+          "publisher": "Hacker News",
+          "url": "https://words.filippo.io/nsa-advisory/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Agent harnesses need their eBPF",
       "description": "Comments",
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -95,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "What to Make of the NSA Advisory",
+      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
       "description": "Comments",
-      "url": "https://words.filippo.io/nsa-advisory/",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
       "source": "Hacker News",
-      "date": "2026-12-02T19:24:41",
+      "date": "2026-12-01T07:17:42",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +130,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What to Make of the NSA Advisory",
+          "title": "HTML esoterica \u2013 en-GB vs. en_GB",
           "publisher": "Hacker News",
-          "url": "https://words.filippo.io/nsa-advisory/"
+          "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "description": "Comments",
+      "url": "https://jiga.io/about-us/",
+      "source": "Hacker News",
+      "date": "2026-12-03T07:00:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+          "publisher": "Hacker News",
+          "url": "https://jiga.io/about-us/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Jeff Dean's startup raises $1.2B Seed Round",
-      "description": "Comments",
-      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-      "source": "Hacker News",
-      "date": "2026-12-03T04:29:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Jeff Dean's startup raises $1.2B Seed Round",
-          "publisher": "Hacker News",
-          "url": "https://www.discoveryloop.com/blog/our-seed-round/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The end of freelance web development",
       "description": "Comments",
       "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Joint statement on transition to post-quantum cryptography",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "description": "Comments",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "source": "Hacker News",
-      "date": "2026-12-03T03:58:00",
+      "date": "2026-12-02T15:41:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Joint statement on transition to post-quantum cryptography",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
           "publisher": "Hacker News",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
-      "description": "Comments",
-      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
-      "source": "Hacker News",
-      "date": "2026-12-02T17:05:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
-          "publisher": "Hacker News",
-          "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector"
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
         }
       ],
       "faculty_summary": "Comments"
