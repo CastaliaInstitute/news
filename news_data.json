@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:05:01.760343",
+  "generated_at": "2026-12-03T20:07:18.866351",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08782069607604297,
+      "relevance_score": 0.08768179700454388,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -83,7 +83,7 @@
         "author": "Weijun Zhang, Chenyu Zeng, Jitong Zhu, Daniel Zhengyu Huang, Pengzhan Jin",
         "source_excerpt": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update either the coordinate or the momentum variable using the gradient of a scalar potential. Originally designed for finite-dimensional Hamiltonian ODEs, G-SympNet performs poorly in our experiments when applied to spatial discretizations of Hamiltonian PDEs. To accommodate mappings between infinite-dimensional function spaces, we extend the G-SympNet construction into an operator setting by replacing the finite-dimensional gradient module in each symplectic shear map with an FNO-style functional gradient module, and refer to the resulting symplecticity-preserving neural operator architecture as SympNO. We further prove that SympNO can approximate the fixed-time flow maps of autonomous Hamiltonian PDEs to arbitrary accuracy under certain assumptions. The numerical experiments on Hamiltonian PDEs, including the wave equation, the Klein--Gordon equation, and the Schr\\\"odinger equation, show that SympNO outperforms G-SympNet, FNO, and another recent symplectic neural operator (SNO) in terms of both one-step and long-time prediction accuracy."
       },
-      "relevance_score": 0.036550590373926876,
+      "relevance_score": 0.03689566906518244,
       "sources": [
         {
           "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
@@ -108,7 +108,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.024134207201049977,
+      "relevance_score": 0.024350092199074014,
       "sources": [
         {
           "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
@@ -142,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "Laravel for COBOL",
+      "title": "NixOS 26.11 Released",
       "description": "Comments",
-      "url": "https://github.com/pihedy/laravel-cobol",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "source": "Hacker News",
-      "date": "2026-12-03T16:37:44",
+      "date": "2026-12-03T19:24:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -155,9 +155,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Laravel for COBOL",
+          "title": "NixOS 26.11 Released",
           "publisher": "Hacker News",
-          "url": "https://github.com/pihedy/laravel-cobol"
+          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
         }
       ],
       "faculty_summary": "Comments"
@@ -186,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "Introducing MiniMax M4",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
       "description": "Comments",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
-      "date": "2026-12-03T15:52:34",
+      "date": "2026-12-03T18:29:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,20 +199,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Introducing MiniMax M4",
+          "title": "Post-quantum key exchange in Tailscale v1.106",
           "publisher": "Hacker News",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+          "url": "https://tailscale.com/blog/pqc-key-exchange"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Cloudflare will be fully post-quantum in 2027",
+      "title": "Rex is now available to everyone",
       "description": "Comments",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
-      "date": "2026-12-03T12:26:38",
+      "date": "2026-12-03T17:20:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cloudflare will be fully post-quantum in 2027",
+          "title": "Rex is now available to everyone",
           "publisher": "Hacker News",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
         }
       ],
       "faculty_summary": "Comments"
