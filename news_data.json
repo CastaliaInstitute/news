@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:06:29.049617",
+  "generated_at": "2026-12-03T16:06:38.776177",
   "total_items": 10,
   "items": [
     {
@@ -83,7 +83,7 @@
         "author": "Weijun Zhang, Chenyu Zeng, Jitong Zhu, Daniel Zhengyu Huang, Pengzhan Jin",
         "source_excerpt": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update either the coordinate or the momentum variable using the gradient of a scalar potential. Originally designed for finite-dimensional Hamiltonian ODEs, G-SympNet performs poorly in our experiments when applied to spatial discretizations of Hamiltonian PDEs. To accommodate mappings between infinite-dimensional function spaces, we extend the G-SympNet construction into an operator setting by replacing the finite-dimensional gradient module in each symplectic shear map with an FNO-style functional gradient module, and refer to the resulting symplecticity-preserving neural operator architecture as SympNO. We further prove that SympNO can approximate the fixed-time flow maps of autonomous Hamiltonian PDEs to arbitrary accuracy under certain assumptions. The numerical experiments on Hamiltonian PDEs, including the wave equation, the Klein--Gordon equation, and the Schr\\\"odinger equation, show that SympNO outperforms G-SympNet, FNO, and another recent symplectic neural operator (SNO) in terms of both one-step and long-time prediction accuracy."
       },
-      "relevance_score": 0.035120204577772554,
+      "relevance_score": 0.03544615304899906,
       "sources": [
         {
           "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
@@ -108,7 +108,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.023507699418340328,
+      "relevance_score": 0.023718218459371485,
       "sources": [
         {
           "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
@@ -120,11 +120,11 @@
     },
     {
       "type": "article",
-      "title": "Stop It. Just Stop It",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
       "description": "Comments",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "url": "https://www.grilled.media/feed-a-bee/",
       "source": "Hacker News",
-      "date": "2026-12-03T12:40:15",
+      "date": "2026-12-03T14:43:06",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,9 +133,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Stop It. Just Stop It",
+          "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
           "publisher": "Hacker News",
-          "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
+          "url": "https://www.grilled.media/feed-a-bee/"
         }
       ],
       "faculty_summary": "Comments"
@@ -164,11 +164,11 @@
     },
     {
       "type": "article",
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
       "description": "Comments",
-      "url": "https://www.grilled.media/feed-a-bee/",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
       "source": "Hacker News",
-      "date": "2026-12-03T14:43:06",
+      "date": "2026-12-03T12:40:15",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -177,31 +177,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+          "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
           "publisher": "Hacker News",
-          "url": "https://www.grilled.media/feed-a-bee/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
-      "description": "Comments",
-      "url": "https://github.com/hyscaler/HyScribe",
-      "source": "Hacker News",
-      "date": "2026-12-03T12:28:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
-          "publisher": "Hacker News",
-          "url": "https://github.com/hyscaler/HyScribe"
+          "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
         }
       ],
       "faculty_summary": "Comments"
@@ -224,6 +202,28 @@
           "title": "NSA advises immediate transition to post-quantum cryptography",
           "publisher": "Hacker News",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
+      "description": "Comments",
+      "url": "https://playground.archlang.uk/",
+      "source": "Hacker News",
+      "date": "2026-11-30T21:08:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
+          "publisher": "Hacker News",
+          "url": "https://playground.archlang.uk/"
         }
       ],
       "faculty_summary": "Comments"
