@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:07:35.295833",
+  "generated_at": "2026-12-03T12:09:30.379947",
   "total_items": 10,
   "items": [
     {
@@ -73,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "description": "Comments",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Hacker News",
-      "date": "2026-12-02T21:26:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "publisher": "Hacker News",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
       "description": "Comments",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
@@ -111,28 +89,6 @@
           "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
           "publisher": "Hacker News",
           "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What to Make of the NSA Advisory",
-      "description": "Comments",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "source": "Hacker News",
-      "date": "2026-12-02T19:24:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What to Make of the NSA Advisory",
-          "publisher": "Hacker News",
-          "url": "https://words.filippo.io/nsa-advisory/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +117,50 @@
     },
     {
       "type": "article",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "description": "Comments",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "date": "2026-12-02T21:26:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "publisher": "Hacker News",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What to Make of the NSA Advisory",
+      "description": "Comments",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News",
+      "date": "2026-12-02T19:24:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What to Make of the NSA Advisory",
+          "publisher": "Hacker News",
+          "url": "https://words.filippo.io/nsa-advisory/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Agent harnesses need their eBPF",
       "description": "Comments",
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -183,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "The E-ink Computing Challenge",
-      "description": "Comments",
-      "url": "https://riddle.press/the-e-ink-computing-challenge/",
-      "source": "Hacker News",
-      "date": "2026-11-30T20:30:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The E-ink Computing Challenge",
-          "publisher": "Hacker News",
-          "url": "https://riddle.press/the-e-ink-computing-challenge/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The end of freelance web development",
       "description": "Comments",
       "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
@@ -221,6 +199,28 @@
           "title": "The end of freelance web development",
           "publisher": "Hacker News",
           "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The E-ink Computing Challenge",
+      "description": "Comments",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "source": "Hacker News",
+      "date": "2026-11-30T20:30:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The E-ink Computing Challenge",
+          "publisher": "Hacker News",
+          "url": "https://riddle.press/the-e-ink-computing-challenge/"
         }
       ],
       "faculty_summary": "Comments"
