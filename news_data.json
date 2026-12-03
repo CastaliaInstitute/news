@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:07:49.848522",
+  "generated_at": "2026-12-03T09:06:44.025098",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Task Force Realizing AI's Promise for All Americans",
+      "description": "Comments",
+      "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+      "source": "Hacker News",
+      "date": "2026-12-03T08:58:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Task Force Realizing AI's Promise for All Americans",
+          "publisher": "Hacker News",
+          "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Agent harnesses need their eBPF",
       "description": "Comments",
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "description": "Comments",
-      "url": "https://jiga.io/about-us/",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "source": "Hacker News",
-      "date": "2026-12-03T07:00:05",
+      "date": "2026-12-02T15:41:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
           "publisher": "Hacker News",
-          "url": "https://jiga.io/about-us/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
-      "description": "Comments",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "source": "Hacker News",
-      "date": "2026-12-01T07:17:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "HTML esoterica \u2013 en-GB vs. en_GB",
-          "publisher": "Hacker News",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/1/"
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
         }
       ],
       "faculty_summary": "Comments"
