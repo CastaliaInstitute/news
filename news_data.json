@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:07:18.866351",
+  "generated_at": "2026-12-03T21:06:12.914859",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08768179700454388,
+      "relevance_score": 0.09328405894314357,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -61,7 +61,7 @@
         "author": "Shayan Bijad, M. Amin Khalilpour, Maryam Lotfi Shahreza, Iyad Sultan",
         "source_excerpt": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning model capable of predicting sepsis within the first 30 minutes of patient arrival using only routine vital signs and triage chief complaints.\n  Methods: We developed a tri-modal meta-ensemble called SEER (Sepsis Early Ensemble Risk). SEER was trained on a leak-free cohort from MIMIC-IV-ED ($N = 412,258$; 1.76% sepsis prevalence, excluding patients with clinician suspicion or sepsis onset within the first 4 hours of arrival) using a strict patient-level split across Train-Base ($N = 280,898$), Train-Meta ($N = 49,570$), and Blind Internal Validation ($N = 81,790$; 1.74% prevalence). Dual external validation was performed across the Stanford MC-MED emergency department database ($N = 105,784$; 0.45% prevalence) and the multi-center eICU Collaborative Research Database ($N = 139,282$; 2.97% prevalence). SEER combines a CatBoost classifier on engineered physiological ratios, a TriageCLIP semantic expert aligning GatorTron (345M) triage-note embeddings with physiological representations via a Tabular ResNet and LightGBM, and a velocity-aware GRU-D network via derivative-free Nelder-Mead simplex optimization ($w_1 = 0.308, w_2 = 0.343, w_3 = 0.349$) and PAVA isotonic calibration.\n  Findings: On blind MIMIC-IV validation, SEER outperformed every individual expert, achieving 0.909 AUROC and 0.263 AUPRC (15.1x precision lift; Brier score 0.0146). On external validation, SEER achieved 0.697 AUROC on Stanford MC-MED (outperforming NEWS2 [0.628], SIRS [0.589], and qSOFA [0.548]) and 0.700 AUROC (0.071 AUPRC) on eICU-CRD."
       },
-      "relevance_score": 0.04269777735924658,
+      "relevance_score": 0.04348673778181417,
       "sources": [
         {
           "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
@@ -83,7 +83,7 @@
         "author": "Weijun Zhang, Chenyu Zeng, Jitong Zhu, Daniel Zhengyu Huang, Pengzhan Jin",
         "source_excerpt": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update either the coordinate or the momentum variable using the gradient of a scalar potential. Originally designed for finite-dimensional Hamiltonian ODEs, G-SympNet performs poorly in our experiments when applied to spatial discretizations of Hamiltonian PDEs. To accommodate mappings between infinite-dimensional function spaces, we extend the G-SympNet construction into an operator setting by replacing the finite-dimensional gradient module in each symplectic shear map with an FNO-style functional gradient module, and refer to the resulting symplecticity-preserving neural operator architecture as SympNO. We further prove that SympNO can approximate the fixed-time flow maps of autonomous Hamiltonian PDEs to arbitrary accuracy under certain assumptions. The numerical experiments on Hamiltonian PDEs, including the wave equation, the Klein--Gordon equation, and the Schr\\\"odinger equation, show that SympNO outperforms G-SympNet, FNO, and another recent symplectic neural operator (SNO) in terms of both one-step and long-time prediction accuracy."
       },
-      "relevance_score": 0.03689566906518244,
+      "relevance_score": 0.036550590373926876,
       "sources": [
         {
           "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
@@ -142,7 +142,7 @@
     },
     {
       "type": "article",
-      "title": "NixOS 26.11 Released",
+      "title": "NixOS 26.11",
       "description": "Comments",
       "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "source": "Hacker News",
@@ -155,7 +155,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "NixOS 26.11 Released",
+          "title": "NixOS 26.11",
           "publisher": "Hacker News",
           "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
         }
@@ -186,28 +186,6 @@
     },
     {
       "type": "article",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "description": "Comments",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "date": "2026-12-03T18:29:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Post-quantum key exchange in Tailscale v1.106",
-          "publisher": "Hacker News",
-          "url": "https://tailscale.com/blog/pqc-key-exchange"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Rex is now available to everyone",
       "description": "Comments",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
@@ -224,6 +202,28 @@
           "title": "Rex is now available to everyone",
           "publisher": "Hacker News",
           "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "description": "Comments",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News",
+      "date": "2026-12-03T18:29:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "publisher": "Hacker News",
+          "url": "https://tailscale.com/blog/pqc-key-exchange"
         }
       ],
       "faculty_summary": "Comments"
