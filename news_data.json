@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:07:45.160842",
+  "generated_at": "2026-12-03T15:06:29.049617",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08692196154503883,
+      "relevance_score": 0.08848987465860715,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -164,11 +164,11 @@
     },
     {
       "type": "article",
-      "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
       "description": "Comments",
-      "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
+      "url": "https://www.grilled.media/feed-a-bee/",
       "source": "Hacker News",
-      "date": "2026-12-03T13:15:34",
+      "date": "2026-12-03T14:43:06",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -177,20 +177,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
+          "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
           "publisher": "Hacker News",
-          "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/"
+          "url": "https://www.grilled.media/feed-a-bee/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "All Software Sucks",
+      "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
       "description": "Comments",
-      "url": "https://harmful.cat-v.org/software/",
+      "url": "https://github.com/hyscaler/HyScribe",
       "source": "Hacker News",
-      "date": "2026-12-03T13:16:56",
+      "date": "2026-12-03T12:28:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,9 +199,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "All Software Sucks",
+          "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
           "publisher": "Hacker News",
-          "url": "https://harmful.cat-v.org/software/"
+          "url": "https://github.com/hyscaler/HyScribe"
         }
       ],
       "faculty_summary": "Comments"
