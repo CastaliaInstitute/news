@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:06:38.829234",
+  "generated_at": "2026-12-03T05:07:27.304641",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08084860411552834,
+      "relevance_score": 0.0809597668043989,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Agent Harnesses Need Their eBPF",
+      "description": "Comments",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "Hacker News",
+      "date": "2026-12-03T03:55:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Agent Harnesses Need Their eBPF",
+          "publisher": "Hacker News",
+          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The E-ink Computing Challenge",
       "description": "Comments",
       "url": "https://riddle.press/the-e-ink-computing-challenge/",
@@ -161,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Comments",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source": "Hacker News",
+      "date": "2026-12-03T03:58:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "publisher": "Hacker News",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
       "description": "Comments",
       "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
@@ -177,50 +221,6 @@
           "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
           "publisher": "Hacker News",
           "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "description": "Comments",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "source": "Hacker News",
-      "date": "2026-12-02T21:52:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "After a year of tinkering, my factory is finally running smoothly",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "description": "Comments",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "source": "Hacker News",
-      "date": "2026-12-02T18:38:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-          "publisher": "Hacker News",
-          "url": "https://8e9f.github.io/amber_eye/"
         }
       ],
       "faculty_summary": "Comments"
