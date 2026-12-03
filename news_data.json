@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:06:12.914859",
+  "generated_at": "2026-12-03T22:04:52.792719",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.09328405894314357,
+      "relevance_score": 0.10327134675250702,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -39,7 +39,7 @@
         "author": "Cheng Wang, Ayush Bansal, Ehsan Farahbakhsh, Rohitash Chandra",
         "source_excerpt": "arXiv:2612.02464v1 Announce Type: new \nAbstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire. A conventional approach in this setting is to apply dimensionality reduction followed by a separate clustering step. The Self-Organising Map (SOM) provides an alternative by learning a topology-preserving representation and grouping spectrally similar observations within a single unsupervised framework. In this paper, we present a comparative representation learning framework for hyperspectral mineral exploration, comparing SOMs with selected dimensionality reduction methods combined with $k$-means clustering. The dimensionality reduction methods include principal component analysis (PCA), canonical autoencoders (CAE), and stacked autoencoders (SAE). We utilise EnMAP hyperspectral imagery covering approximately 900~km$^2$ of the Tibooburra gold district in northwestern New South Wales, Australia. Our objective is to discriminate metamorphic Kanimblan basement from surrounding sedimentary cover, where known alluvial gold workings are concentrated around basement margins. The results show that overall accuracy favours the dimentionality reduction with $k$-means approaches (0.879--0.897), largely reflecting the dominance of the Cenozoic cover. In contrast, the SOM achieves the highest balanced accuracy (0.563) and Kanimblan basement recall (0.766), compared with the dimensionality-reduction approaches. These findings demonstrate the importance of exploration-oriented evaluation for unsupervised hyperspectral mapping and highlight the potential of topology-preserving representation learning for reconnaissance mineral exploration."
       },
-      "relevance_score": 0.0872838860927701,
+      "relevance_score": 0.10095340503485128,
       "sources": [
         {
           "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
@@ -48,6 +48,50 @@
         }
       ],
       "faculty_summary": "arXiv:2612.02464v1 Announce Type: new \nAbstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire. A conventional approach in this setting is to apply dimensionality reductio..."
+    },
+    {
+      "type": "article",
+      "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+      "description": "arXiv:2612.02712v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ...",
+      "url": "https://arxiv.org/abs/2612.02712",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Yipeng Sun, Andreas Maier",
+        "source_excerpt": "arXiv:2612.02712v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ones, still train their encoders jointly with one specific LLM, forcing retraining whenever a new language backbone arrives and breaking down for data-scarce modalities. Projecting frozen off-the-shelf encoders into unseen LLMs also falls short, because semantic and modality-specific information remain entangled. We study how to train perceptual encoders that arbitrary unseen LLMs can read directly, without compressing perception into words; we call the resulting representations Language-Native. To our knowledge, this is the first framework to optimize the language-shared variance fraction $\\eta$ during training rather than diagnose it afterward. By orthogonally splitting each feature into a language-shared subspace and a private complement, each modality aligns once to one frozen reference LLM in one to two GPU-hours, or under three hours from scratch for 3D fMRI. Any unseen frozen LLM, including Transformers, state-space models, and linear-attention hybrids, then connects in under a minute from plain text alone, with zero target-LLM multimodal pairs or weight updates. Across vision, audio, video, and 3D fMRI, one frozen encoder per modality transfers across six LLM families, reaching 96.0% COCO groundedness on Qwen3-8B, 93.7% on Olmo3-7B, and 90.0% on Mamba-2 hybrid Nemotron-3-4B with near-parity ImageNet classification and pixel reconstruction. Independently aligned encoders also compose audio and video without paired audio-video data and generalize zero-shot to unseen languages and held-out object categories. Language-Native representations provide a simpler, reusable foundation for modular multimodal intelligence. Code coming soon."
+      },
+      "relevance_score": 0.0853059649335585,
+      "sources": [
+        {
+          "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02712"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.02712v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ..."
+    },
+    {
+      "type": "article",
+      "title": "A possible path towards intelligence",
+      "description": "arXiv:2612.02533v1 Announce Type: new \nAbstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural pha...",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Carlo A. Trugenberger, Tobias Hartung, M. Cristina Diamantini, Karl Jansen",
+        "source_excerpt": "arXiv:2612.02533v1 Announce Type: new \nAbstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a random tiling of computational units of a characteristic scale, consisting of loop-rich regions combined with integrating long connections to distant regions. In this critical region, the spectral dimension of the network is in the range 2-2.22, corre- sponding to the measured diffusion dimension of the human connectome. We show that criticality leads to an optimal learning of both details and long-scale features and to a L\\'evy jump distribution between conceptually distant attractors in thinking, a feature we identify with the creativity of intelligent systems."
+      },
+      "relevance_score": 0.051418798037423455,
+      "sources": [
+        {
+          "title": "A possible path towards intelligence",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02533"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.02533v1 Announce Type: new \nAbstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural pha..."
     },
     {
       "type": "article",
@@ -61,7 +105,7 @@
         "author": "Shayan Bijad, M. Amin Khalilpour, Maryam Lotfi Shahreza, Iyad Sultan",
         "source_excerpt": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning model capable of predicting sepsis within the first 30 minutes of patient arrival using only routine vital signs and triage chief complaints.\n  Methods: We developed a tri-modal meta-ensemble called SEER (Sepsis Early Ensemble Risk). SEER was trained on a leak-free cohort from MIMIC-IV-ED ($N = 412,258$; 1.76% sepsis prevalence, excluding patients with clinician suspicion or sepsis onset within the first 4 hours of arrival) using a strict patient-level split across Train-Base ($N = 280,898$), Train-Meta ($N = 49,570$), and Blind Internal Validation ($N = 81,790$; 1.74% prevalence). Dual external validation was performed across the Stanford MC-MED emergency department database ($N = 105,784$; 0.45% prevalence) and the multi-center eICU Collaborative Research Database ($N = 139,282$; 2.97% prevalence). SEER combines a CatBoost classifier on engineered physiological ratios, a TriageCLIP semantic expert aligning GatorTron (345M) triage-note embeddings with physiological representations via a Tabular ResNet and LightGBM, and a velocity-aware GRU-D network via derivative-free Nelder-Mead simplex optimization ($w_1 = 0.308, w_2 = 0.343, w_3 = 0.349$) and PAVA isotonic calibration.\n  Findings: On blind MIMIC-IV validation, SEER outperformed every individual expert, achieving 0.909 AUROC and 0.263 AUPRC (15.1x precision lift; Brier score 0.0146). On external validation, SEER achieved 0.697 AUROC on Stanford MC-MED (outperforming NEWS2 [0.628], SIRS [0.589], and qSOFA [0.548]) and 0.700 AUROC (0.071 AUPRC) on eICU-CRD."
       },
-      "relevance_score": 0.04348673778181417,
+      "relevance_score": 0.04941416242143873,
       "sources": [
         {
           "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
@@ -70,6 +114,50 @@
         }
       ],
       "faculty_summary": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning mo..."
+    },
+    {
+      "type": "article",
+      "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+      "description": "arXiv:2612.02720v1 Announce Type: new \nAbstract: Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert informati...",
+      "url": "https://arxiv.org/abs/2612.02720",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Milan Ganai, Brett Barkley, Katie Luo, Dragomir Anguelov, Mingxing Tan, Payam Nikdel, Kaylee Burns",
+        "source_excerpt": "arXiv:2612.02720v1 Announce Type: new \nAbstract: Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged self-distillation framework that uses critiques of a model's failures as privileged supervision for trajectory-producing VLAs. After pretraining a driving VLA, we mine poor trajectory predictions and generate textual critiques with a VLM critic that diagnose each error using the ground-truth trajectory. We use the failed trajectory and critique as privileged context for a teacher, then distill its behavior into a student that receives only deployment-time inputs. To prevent the teacher from over-relying on information unavailable to the student, we introduce a privileged information bottleneck that regularizes it toward the original unprivileged VLA. We find that the most accurate privileged teacher is not the best distillation target, revealing a trade-off between exploiting corrective feedback and preserving distillability. Compared with continued supervised training, standard self-distillation, and variants without informative feedback, our method substantially improves downstream driving metrics. On the WOD-E2E benchmark, CritiqueWheel achieves state-of-the-art rater feedback score; on NAVSIM benchmarks, it improves pseudo-closed-loop planning across multiple VLA backbones and continues to improve over repeated cycles of failure mining. Our results demonstrate that self-distilling corrective critiques can turn privileged information available only during training into improved deployment-time policies, while showing that controlling teacher reliance on this information is important for effective transfer."
+      },
+      "relevance_score": 0.04528527800214639,
+      "sources": [
+        {
+          "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02720"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.02720v1 Announce Type: new \nAbstract: Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert informati..."
+    },
+    {
+      "type": "article",
+      "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+      "description": "arXiv:2612.02741v1 Announce Type: new \nAbstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose de...",
+      "url": "https://arxiv.org/abs/2612.02741",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Arnav Gupta",
+        "source_excerpt": "arXiv:2612.02741v1 Announce Type: new \nAbstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose design draws on how people solve problems. People often look at a problem in several ways (logically, creatively, or emotionally) and draw on memories of similar problems. CogArch therefore runs one model (Qwen2.5-1.5B-Instruct) as four persona-prompted specialists and a coordinator that learns which of their answers to submit, with an episodic memory of past problems. The team is retrained on whether its answers were correct after every 100 practice problems. In 21 preregistered runs, we remove one component at a time and compare the team on eight benchmarks with majority voting, multi-agent debate, and mixture-of-agents. We find that the specialists together often hold a correct answer that a single specialist misses, and the coordinator learns to select it more often than majority voting. Without memory, the range of problems that at least one specialist solves does not narrow during training, and the trained team improves over its untrained version on all eight benchmarks. It also has a higher average than the multi-call baselines, a lead that comes from code. Personas add little to the range of answers and lower the accuracy of most specialists. Contrary to our expectation, episodic memory lowers accuracy on questions where a similar past problem is recalled, while other questions are unaffected. Overall, our findings suggest that learning to select among several answers helps a language model improve from its own outcomes, while recalling raw past problems can lower its accuracy."
+      },
+      "relevance_score": 0.03991954576629362,
+      "sources": [
+        {
+          "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02741"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.02741v1 Announce Type: new \nAbstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose de..."
     },
     {
       "type": "article",
@@ -83,7 +171,7 @@
         "author": "Weijun Zhang, Chenyu Zeng, Jitong Zhu, Daniel Zhengyu Huang, Pengzhan Jin",
         "source_excerpt": "arXiv:2612.02462v1 Announce Type: new \nAbstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update either the coordinate or the momentum variable using the gradient of a scalar potential. Originally designed for finite-dimensional Hamiltonian ODEs, G-SympNet performs poorly in our experiments when applied to spatial discretizations of Hamiltonian PDEs. To accommodate mappings between infinite-dimensional function spaces, we extend the G-SympNet construction into an operator setting by replacing the finite-dimensional gradient module in each symplectic shear map with an FNO-style functional gradient module, and refer to the resulting symplecticity-preserving neural operator architecture as SympNO. We further prove that SympNO can approximate the fixed-time flow maps of autonomous Hamiltonian PDEs to arbitrary accuracy under certain assumptions. The numerical experiments on Hamiltonian PDEs, including the wave equation, the Klein--Gordon equation, and the Schr\\\"odinger equation, show that SympNO outperforms G-SympNet, FNO, and another recent symplectic neural operator (SNO) in terms of both one-step and long-time prediction accuracy."
       },
-      "relevance_score": 0.036550590373926876,
+      "relevance_score": 0.0391621437829666,
       "sources": [
         {
           "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
@@ -108,7 +196,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.024350092199074014,
+      "relevance_score": 0.03188447722594326,
       "sources": [
         {
           "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
@@ -120,113 +208,28 @@
     },
     {
       "type": "article",
-      "title": "Prelude 9B open European model",
-      "description": "Comments",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "source": "Hacker News",
-      "date": "2026-12-03T17:32:51",
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "description": "arXiv:2612.02543v1 Announce Type: new \nAbstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never per...",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "source": "arXiv",
+      "date": "2026-12-03T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Santiago Rivadeneira Quintero, Denys Pushkin, Emmanuel Abbe",
+        "source_excerpt": "arXiv:2612.02543v1 Announce Type: new \nAbstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible to answer-only guessing and retains only those for which it is hard to guess the answer without completing the full proof. Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems. We adopt the relative verification gap as the headline metric: the per-problem answer-only accuracy minus solution-correctness accuracy (the mean of three judges >6.5/7 and the answer being correct), normalized by answer-only accuracy and averaged per model. On 8 held-out comparable-tier models, the relative gap on Numina-HARD-guess is 21.4% (bootstrap 95% CI [18.2%, 24.6%]), roughly half the 41.74% AIME 1983-2024 baseline; the two independent runs yield 20.8% and 21.0%, with all 8 models well below the AIME baseline. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). We release Numina-HARD-guess, the per-stage easy-to-guess pools as transparency artifacts, and the full reproducible filtering pipeline, at a total compute cost of roughly $1,100.",
+        "matched_keywords": [
+          "reasoning"
+        ]
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.024372467976495296,
       "sources": [
         {
-          "title": "Prelude 9B open European model",
-          "publisher": "Hacker News",
-          "url": "https://openeurollm.eu/blog/prelude-announcement"
+          "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02543"
         }
       ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "NixOS 26.11",
-      "description": "Comments",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "source": "Hacker News",
-      "date": "2026-12-03T19:24:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NixOS 26.11",
-          "publisher": "Hacker News",
-          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "description": "Comments",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "source": "Hacker News",
-      "date": "2026-12-03T16:22:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How Far Behind Are Open-Weight Models?",
-          "publisher": "Hacker News",
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Rex is now available to everyone",
-      "description": "Comments",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News",
-      "date": "2026-12-03T17:20:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Rex is now available to everyone",
-          "publisher": "Hacker News",
-          "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "description": "Comments",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "date": "2026-12-03T18:29:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Post-quantum key exchange in Tailscale v1.106",
-          "publisher": "Hacker News",
-          "url": "https://tailscale.com/blog/pqc-key-exchange"
-        }
-      ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.02543v1 Announce Type: new \nAbstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never per..."
     }
   ]
 }
