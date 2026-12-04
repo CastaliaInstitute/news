@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-04T07:06:25.012471",
+  "generated_at": "2026-12-04T08:06:01.353569",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Blackfrost-Research/GLM-5.3-DERISKED-RED-FP8",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/Blackfrost-Research/GLM-5.3-DERISKED-RED-FP8",
+      "source": "Hugging Face",
+      "date": "2026-12-04T08:04:56.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_moe_dsa",
+          "text-generation",
+          "glm",
+          "glm-5.3",
+          "mixture-of-experts",
+          "moe",
+          "fp8",
+          "quantized",
+          "de-risked",
+          "cybersecurity",
+          "red-teaming",
+          "security-research",
+          "tool-use",
+          "enterprise",
+          "conversational",
+          "en",
+          "zh",
+          "base_model:Blackfrost-Research/GLM-5.3-DERISKED-RED-BF16",
+          "base_model:quantized:Blackfrost-Research/GLM-5.3-DERISKED-RED-BF16",
+          "license:other",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.07772967771931855,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Blackfrost-Research/GLM-5.3-DERISKED-RED-FP8",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Blackfrost-Research/GLM-5.3-DERISKED-RED-FP8"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -17,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08028651764051964,
+      "relevance_score": 0.07409106786071396,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -117,28 +164,6 @@
     },
     {
       "type": "article",
-      "title": "Qwen4-35B-A3B",
-      "description": "Comments",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hacker News",
-      "date": "2026-12-04T02:12:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Qwen4-35B-A3B",
-          "publisher": "Hacker News",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "description": "Comments",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
@@ -183,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Cloudflare will be fully post-quantum in 2027",
+      "title": "Qwen4-35B-A3B",
       "description": "Comments",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hacker News",
-      "date": "2026-12-03T12:26:38",
+      "date": "2026-12-04T02:12:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +221,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cloudflare will be fully post-quantum in 2027",
+          "title": "Qwen4-35B-A3B",
           "publisher": "Hacker News",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "title": "Intellectual Debt After Generative AI",
       "description": "Comments",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News",
-      "date": "2026-12-03T18:29:02",
+      "date": "2026-12-04T07:24:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +243,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "title": "Intellectual Debt After Generative AI",
           "publisher": "Hacker News",
-          "url": "https://tailscale.com/blog/pqc-key-exchange"
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
         }
       ],
       "faculty_summary": "Comments"
