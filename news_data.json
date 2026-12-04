@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:07:07.526234",
+  "generated_at": "2026-12-04T07:06:25.012471",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08015726502502496,
+      "relevance_score": 0.08028651764051964,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "description": "Comments",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "Hacker News",
+      "date": "2026-12-04T05:16:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -73,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Qwen4-35B-A3B",
-      "description": "Comments",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hacker News",
-      "date": "2026-12-04T02:12:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Qwen4-35B-A3B",
-          "publisher": "Hacker News",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "How far behind are open-weight models?",
       "description": "Comments",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -111,6 +111,28 @@
           "title": "How far behind are open-weight models?",
           "publisher": "Hacker News",
           "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Qwen4-35B-A3B",
+      "description": "Comments",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hacker News",
+      "date": "2026-12-04T02:12:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Qwen4-35B-A3B",
+          "publisher": "Hacker News",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "description": "Comments",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "date": "2026-12-03T18:29:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Post-quantum key exchange in Tailscale v1.106",
-          "publisher": "Hacker News",
-          "url": "https://tailscale.com/blog/pqc-key-exchange"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Cloudflare will be fully post-quantum in 2027",
       "description": "Comments",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
       "description": "Comments",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
-      "date": "2026-12-03T15:52:34",
+      "date": "2026-12-03T18:29:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "title": "Post-quantum key exchange in Tailscale v1.106",
           "publisher": "Hacker News",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+          "url": "https://tailscale.com/blog/pqc-key-exchange"
         }
       ],
       "faculty_summary": "Comments"
