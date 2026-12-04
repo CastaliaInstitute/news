@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:05:23.354558",
+  "generated_at": "2026-12-04T06:07:07.526234",
   "total_items": 10,
   "items": [
     {
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "description": "Comments",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "source": "Hacker News",
-      "date": "2026-12-03T20:30:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "publisher": "Hacker News",
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "How far behind are open-weight models?",
       "description": "Comments",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -139,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "description": "Comments",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News",
+      "date": "2026-12-03T20:30:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "publisher": "Hacker News",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Rex is now available to everyone",
       "description": "Comments",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
@@ -155,28 +155,6 @@
           "title": "Rex is now available to everyone",
           "publisher": "Hacker News",
           "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Qwen4 35B A3B \u2013 Artificial Analysis",
-      "description": "Comments",
-      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-      "source": "Hacker News",
-      "date": "2026-12-04T02:55:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Qwen4 35B A3B \u2013 Artificial Analysis",
-          "publisher": "Hacker News",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +199,28 @@
           "title": "Cloudflare will be fully post-quantum in 2027",
           "publisher": "Hacker News",
           "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "description": "Comments",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News",
+      "date": "2026-12-03T15:52:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "publisher": "Hacker News",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
         }
       ],
       "faculty_summary": "Comments"
