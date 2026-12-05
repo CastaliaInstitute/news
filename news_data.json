@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:04:04.076875",
+  "generated_at": "2026-12-05T18:05:19.751680",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0817723779408295,
+      "relevance_score": 0.08188057240936736,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -73,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News",
-      "date": "2026-12-05T06:44:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Google Play Integrity locks out alternative operating systems",
-          "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "description": "Comments",
       "url": "https://mistral.ai/products/vibe/",
@@ -117,6 +95,50 @@
     },
     {
       "type": "article",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "description": "Comments",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "date": "2026-12-05T06:44:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "publisher": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "Comments",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "date": "2026-12-05T17:22:31",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "publisher": "Hacker News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenEMR Electronic Health Record Platform Under Siege",
       "description": "Comments",
       "url": "https://www.vulncheck.com/blog/openemr-under-siege",
@@ -133,6 +155,28 @@
           "title": "OpenEMR Electronic Health Record Platform Under Siege",
           "publisher": "Hacker News",
           "url": "https://www.vulncheck.com/blog/openemr-under-siege"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "description": "Comments",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "date": "2026-12-05T14:23:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "publisher": "Hacker News",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
           "publisher": "Hacker News",
           "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "description": "Comments",
-      "url": "https://github.com/microtun/microtun-boot",
-      "source": "Hacker News",
-      "date": "2026-12-05T12:50:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-          "publisher": "Hacker News",
-          "url": "https://github.com/microtun/microtun-boot"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Your Attention Costs $100k",
-      "description": "Comments",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "source": "Hacker News",
-      "date": "2026-12-05T10:41:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Your Attention Costs $100k",
-          "publisher": "Hacker News",
-          "url": "https://tornikeo.com/your-attention-costs-100k/"
         }
       ],
       "faculty_summary": "Comments"
