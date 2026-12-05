@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:04:04.007072",
+  "generated_at": "2026-12-05T20:05:14.634640",
   "total_items": 10,
   "items": [
     {
@@ -14,34 +14,12 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.12968649173124214,
+      "relevance_score": 0.1512117378428627,
       "sources": [
         {
           "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
           "publisher": "Hacker News",
           "url": "https://rlvrbook.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-      "description": "Comments",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "source": "Hacker News",
-      "date": "2026-12-05T13:36:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.10239764827240856,
-      "sources": [
-        {
-          "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-          "publisher": "Hacker News",
-          "url": "https://kidger.site/thoughts/just-know-stuff/"
         }
       ],
       "faculty_summary": "Comments"
@@ -61,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0828782847015224,
+      "relevance_score": 0.0817723779408295,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -89,6 +67,28 @@
           "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "publisher": "Hacker News",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "description": "Comments",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "source": "Hacker News",
+      "date": "2026-12-05T19:12:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+          "publisher": "Hacker News",
+          "url": "https://dreamstation.systems/personal/dkimdebian.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Yes, P-256 is probably cooked",
+      "description": "Comments",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "Hacker News",
+      "date": "2026-12-05T17:37:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Yes, P-256 is probably cooked",
+          "publisher": "Hacker News",
+          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Why not rewrite ESLint in Rust?",
       "description": "Comments",
       "url": "https://github.com/eslint/eslint/discussions/21626",
@@ -177,28 +199,6 @@
           "title": "Why not rewrite ESLint in Rust?",
           "publisher": "Hacker News",
           "url": "https://github.com/eslint/eslint/discussions/21626"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "description": "Comments",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "source": "Hacker News",
-      "date": "2026-12-05T12:37:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenEMR Electronic Health Record Platform Under Siege",
-          "publisher": "Hacker News",
-          "url": "https://www.vulncheck.com/blog/openemr-under-siege"
         }
       ],
       "faculty_summary": "Comments"
