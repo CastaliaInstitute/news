@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:05:30.729160",
+  "generated_at": "2026-12-05T16:05:51.366995",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08028651764051965,
+      "relevance_score": 0.08039274614121407,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -73,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News",
-      "date": "2026-12-05T06:44:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Google Play Integrity locks out alternative operating systems",
-          "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "California to require businesses to provide customers with human support",
       "description": "Comments",
       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
@@ -117,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "My OpenAI Dot made a discovery without me asking",
+      "title": "Google Play Integrity locks out alternative operating systems",
       "description": "Comments",
-      "url": "https://echo.ls/dots-cwc/",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "source": "Hacker News",
-      "date": "2026-12-05T00:32:42",
+      "date": "2026-12-05T06:44:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "My OpenAI Dot made a discovery without me asking",
+          "title": "Google Play Integrity locks out alternative operating systems",
           "publisher": "Hacker News",
-          "url": "https://echo.ls/dots-cwc/"
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "description": "Comments",
-      "url": "https://github.com/microtun/microtun-boot",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
-      "date": "2026-12-05T12:50:49",
+      "date": "2026-12-05T00:32:42",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +152,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+          "title": "My OpenAI Dot made a discovery without me asking",
           "publisher": "Hacker News",
-          "url": "https://github.com/microtun/microtun-boot"
+          "url": "https://echo.ls/dots-cwc/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Why not rewrite ESLint in Rust?",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
       "description": "Comments",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "url": "https://github.com/openai/mcpfs",
       "source": "Hacker News",
-      "date": "2026-12-05T13:19:55",
+      "date": "2026-12-05T13:06:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why not rewrite ESLint in Rust?",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
           "publisher": "Hacker News",
-          "url": "https://github.com/eslint/eslint/discussions/21626"
+          "url": "https://github.com/openai/mcpfs"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "title": "Pond \u2013 A Linux Operating System",
       "description": "Comments",
-      "url": "https://bspicesim.com/",
+      "url": "https://www.butterfly.so/pond",
       "source": "Hacker News",
-      "date": "2026-12-05T04:52:49",
+      "date": "2026-12-05T15:08:20",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "title": "Pond \u2013 A Linux Operating System",
           "publisher": "Hacker News",
-          "url": "https://bspicesim.com/"
+          "url": "https://www.butterfly.so/pond"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "SSA from Bytecode: Imperative Pearl",
+      "description": "Comments",
+      "url": "https://bernsteinbear.com/blog/ssa-bytecode/",
+      "source": "Hacker News",
+      "date": "2026-12-02T15:40:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "SSA from Bytecode: Imperative Pearl",
+          "publisher": "Hacker News",
+          "url": "https://bernsteinbear.com/blog/ssa-bytecode/"
         }
       ],
       "faculty_summary": "Comments"
