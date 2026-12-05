@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:05:19.751680",
+  "generated_at": "2026-12-05T19:04:04.007072",
   "total_items": 10,
   "items": [
     {
@@ -14,12 +14,34 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.1512117378428627,
+      "relevance_score": 0.12968649173124214,
       "sources": [
         {
           "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
           "publisher": "Hacker News",
           "url": "https://rlvrbook.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "description": "Comments",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "date": "2026-12-05T13:36:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.10239764827240856,
+      "sources": [
+        {
+          "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "publisher": "Hacker News",
+          "url": "https://kidger.site/thoughts/just-know-stuff/"
         }
       ],
       "faculty_summary": "Comments"
@@ -39,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08188057240936736,
+      "relevance_score": 0.0828782847015224,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -48,6 +70,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "Comments",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "date": "2026-12-05T17:22:31",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "publisher": "Hacker News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -117,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "Why not rewrite ESLint in Rust?",
       "description": "Comments",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
       "source": "Hacker News",
-      "date": "2026-12-05T17:22:31",
+      "date": "2026-12-05T13:19:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "title": "Why not rewrite ESLint in Rust?",
           "publisher": "Hacker News",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          "url": "https://github.com/eslint/eslint/discussions/21626"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
           "publisher": "Hacker News",
           "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "description": "Comments",
-      "url": "https://github.com/openai/mcpfs",
-      "source": "Hacker News",
-      "date": "2026-12-05T13:06:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenAI mcpfs: MCP Filesystem Tools",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/mcpfs"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "description": "Comments",
-      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-      "source": "Hacker News",
-      "date": "2026-12-05T14:00:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-          "publisher": "Hacker News",
-          "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/"
         }
       ],
       "faculty_summary": "Comments"
