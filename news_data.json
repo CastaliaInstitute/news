@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:06:38.308984",
+  "generated_at": "2026-12-05T13:05:25.373864",
   "total_items": 10,
   "items": [
     {
@@ -183,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Making cement in seconds just needs a big microwave",
-      "description": "Comments",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "source": "Hacker News",
-      "date": "2026-12-02T00:13:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Making cement in seconds just needs a big microwave",
-          "publisher": "Hacker News",
-          "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "NSA, NIST, and post-quantum cryptography",
       "description": "Comments",
       "url": "https://blog.cr.yp.to/20220805-nsa.html",
@@ -221,6 +199,28 @@
           "title": "NSA, NIST, and post-quantum cryptography",
           "publisher": "Hacker News",
           "url": "https://blog.cr.yp.to/20220805-nsa.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "FreeHand",
+      "description": "Comments",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "Hacker News",
+      "date": "2026-12-05T05:29:40",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "FreeHand",
+          "publisher": "Hacker News",
+          "url": "https://microsoft.github.io/FreeHand/"
         }
       ],
       "faculty_summary": "Comments"
