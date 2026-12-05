@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:06:15.851190",
+  "generated_at": "2026-12-05T12:06:38.308984",
   "total_items": 10,
   "items": [
     {
@@ -29,6 +29,28 @@
     },
     {
       "type": "article",
+      "title": "Attention Costs $100k",
+      "description": "Comments",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "date": "2026-12-05T10:41:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Attention Costs $100k",
+          "publisher": "Hacker News",
+          "url": "https://tornikeo.com/your-attention-costs-100k/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Google Play Integrity locks out alternative operating systems",
       "description": "Comments",
       "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
@@ -51,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "description": "Comments",
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "date": "2026-12-05T00:32:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "publisher": "Hacker News",
-          "url": "https://echo.ls/dots-cwc/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "California to require businesses to provide customers with human support",
       "description": "Comments",
       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
@@ -89,6 +89,28 @@
           "title": "California to require businesses to provide customers with human support",
           "publisher": "Hacker News",
           "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "description": "Comments",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "date": "2026-12-05T00:32:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "publisher": "Hacker News",
+          "url": "https://echo.ls/dots-cwc/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "Making cement in seconds just needs a big microwave",
-      "description": "Comments",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "source": "Hacker News",
-      "date": "2026-12-02T00:13:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Making cement in seconds just needs a big microwave",
-          "publisher": "Hacker News",
-          "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "description": "Comments",
       "url": "https://an.dywa.ng/ecc.html",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Making cement in seconds just needs a big microwave",
+      "description": "Comments",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "Hacker News",
+      "date": "2026-12-02T00:13:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Making cement in seconds just needs a big microwave",
+          "publisher": "Hacker News",
+          "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "NSA, NIST, and post-quantum cryptography",
       "description": "Comments",
       "url": "https://blog.cr.yp.to/20220805-nsa.html",
@@ -199,28 +221,6 @@
           "title": "NSA, NIST, and post-quantum cryptography",
           "publisher": "Hacker News",
           "url": "https://blog.cr.yp.to/20220805-nsa.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "description": "Comments",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:02:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "publisher": "Hacker News",
-          "url": "https://andonlabs.com/evals/mmm-bench"
         }
       ],
       "faculty_summary": "Comments"
