@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:06:10.530263",
+  "generated_at": "2026-12-05T09:05:29.030290",
   "total_items": 10,
   "items": [
     {
@@ -73,11 +73,11 @@
     },
     {
       "type": "article",
-      "title": "What broke when I enabled PQC for Git and SSH",
+      "title": "Google Play Integrity locks out alternative operating systems",
       "description": "Comments",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "source": "Hacker News",
-      "date": "2026-12-05T04:34:53",
+      "date": "2026-12-05T06:44:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +86,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What broke when I enabled PQC for Git and SSH",
+          "title": "Google Play Integrity locks out alternative operating systems",
           "publisher": "Hacker News",
-          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +117,50 @@
     },
     {
       "type": "article",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "description": "Comments",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "date": "2026-12-05T04:34:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What broke when I enabled PQC for Git and SSH",
+          "publisher": "Hacker News",
+          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "description": "Comments",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "source": "Hacker News",
+      "date": "2026-12-05T06:29:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NSA, NIST, and post-quantum cryptography",
+          "publisher": "Hacker News",
+          "url": "https://blog.cr.yp.to/20220805-nsa.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "description": "Comments",
       "url": "https://an.dywa.ng/ecc.html",
@@ -133,50 +177,6 @@
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
           "publisher": "Hacker News",
           "url": "https://an.dywa.ng/ecc.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:56:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-      "description": "Comments",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "source": "Hacker News",
-      "date": "2026-12-04T22:28:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-          "publisher": "Hacker News",
-          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Tinybrowser: A browser running directly in the browser",
+      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
       "description": "Comments",
-      "url": "https://tinybrowser.ericc.ch/",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "Hacker News",
-      "date": "2026-12-05T01:48:41",
+      "date": "2026-12-04T22:28:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tinybrowser: A browser running directly in the browser",
+          "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
           "publisher": "Hacker News",
-          "url": "https://tinybrowser.ericc.ch/"
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
         }
       ],
       "faculty_summary": "Comments"
