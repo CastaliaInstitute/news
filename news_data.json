@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-05T16:05:51.366995",
+  "generated_at": "2026-12-05T17:04:04.076875",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "description": "Comments",
+      "url": "https://rlvrbook.com/",
+      "source": "Hacker News",
+      "date": "2026-12-05T14:18:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.1512117378428627,
+      "sources": [
+        {
+          "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+          "publisher": "Hacker News",
+          "url": "https://rlvrbook.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -17,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08039274614121407,
+      "relevance_score": 0.0817723779408295,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,28 +48,6 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "type": "article",
-      "title": "Attention Costs $100k",
-      "description": "Comments",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "source": "Hacker News",
-      "date": "2026-12-05T10:41:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Attention Costs $100k",
-          "publisher": "Hacker News",
-          "url": "https://tornikeo.com/your-attention-costs-100k/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -67,28 +67,6 @@
           "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
           "publisher": "Hacker News",
           "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "California to require businesses to provide customers with human support",
-      "description": "Comments",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "source": "Hacker News",
-      "date": "2026-12-05T08:00:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "California to require businesses to provide customers with human support",
-          "publisher": "Hacker News",
-          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "description": "Comments",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "date": "2026-12-05T15:38:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "publisher": "Hacker News",
+          "url": "https://mistral.ai/products/vibe/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenEMR Electronic Health Record Platform Under Siege",
       "description": "Comments",
       "url": "https://www.vulncheck.com/blog/openemr-under-siege",
@@ -133,28 +133,6 @@
           "title": "OpenEMR Electronic Health Record Platform Under Siege",
           "publisher": "Hacker News",
           "url": "https://www.vulncheck.com/blog/openemr-under-siege"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "description": "Comments",
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "date": "2026-12-05T00:32:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "publisher": "Hacker News",
-          "url": "https://echo.ls/dots-cwc/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Pond \u2013 A Linux Operating System",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
       "description": "Comments",
-      "url": "https://www.butterfly.so/pond",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
       "source": "Hacker News",
-      "date": "2026-12-05T15:08:20",
+      "date": "2026-12-05T14:00:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Pond \u2013 A Linux Operating System",
+          "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
           "publisher": "Hacker News",
-          "url": "https://www.butterfly.so/pond"
+          "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "SSA from Bytecode: Imperative Pearl",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
       "description": "Comments",
-      "url": "https://bernsteinbear.com/blog/ssa-bytecode/",
+      "url": "https://github.com/microtun/microtun-boot",
       "source": "Hacker News",
-      "date": "2026-12-02T15:40:08",
+      "date": "2026-12-05T12:50:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "SSA from Bytecode: Imperative Pearl",
+          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
           "publisher": "Hacker News",
-          "url": "https://bernsteinbear.com/blog/ssa-bytecode/"
+          "url": "https://github.com/microtun/microtun-boot"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Your Attention Costs $100k",
+      "description": "Comments",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "date": "2026-12-05T10:41:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Your Attention Costs $100k",
+          "publisher": "Hacker News",
+          "url": "https://tornikeo.com/your-attention-costs-100k/"
         }
       ],
       "faculty_summary": "Comments"
