@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:05:40.440382",
+  "generated_at": "2026-12-05T11:06:15.851190",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.06654324958869375,
+      "relevance_score": 0.08028651764051965,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,117 +26,6 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-MLX-4bit",
-      "description": "Downloads: 22 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-MLX-4bit",
-      "source": "Hugging Face",
-      "date": "2026-12-05T10:03:29.000Z",
-      "metadata": {
-        "downloads": 22,
-        "likes": 0,
-        "tags": [
-          "mlx",
-          "safetensors",
-          "phi3",
-          "quantized",
-          "text-generation",
-          "conversational",
-          "base_model:microsoft/Phi-4-reasoning",
-          "base_model:quantized:microsoft/Phi-4-reasoning",
-          "license:mit",
-          "4-bit",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.0641162537045727,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-MLX-4bit",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-MLX-4bit"
-        }
-      ],
-      "faculty_summary": "Downloads: 22 | Likes: 0"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-MLX-8bit",
-      "description": "Downloads: 23 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-MLX-8bit",
-      "source": "Hugging Face",
-      "date": "2026-12-05T10:04:00.000Z",
-      "metadata": {
-        "downloads": 23,
-        "likes": 0,
-        "tags": [
-          "mlx",
-          "safetensors",
-          "phi3",
-          "quantized",
-          "text-generation",
-          "conversational",
-          "base_model:microsoft/Phi-4-reasoning",
-          "base_model:quantized:microsoft/Phi-4-reasoning",
-          "license:mit",
-          "8-bit",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.06308889343857274,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-MLX-8bit",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-MLX-8bit"
-        }
-      ],
-      "faculty_summary": "Downloads: 23 | Likes: 0"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-plus-MLX-4bit",
-      "description": "Downloads: 28 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-plus-MLX-4bit",
-      "source": "Hugging Face",
-      "date": "2026-12-05T10:04:31.000Z",
-      "metadata": {
-        "downloads": 28,
-        "likes": 0,
-        "tags": [
-          "mlx",
-          "safetensors",
-          "phi3",
-          "quantized",
-          "text-generation",
-          "conversational",
-          "base_model:microsoft/Phi-4-reasoning-plus",
-          "base_model:quantized:microsoft/Phi-4-reasoning-plus",
-          "license:mit",
-          "4-bit",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.059493957983394845,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-plus-MLX-4bit",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-plus-MLX-4bit"
-        }
-      ],
-      "faculty_summary": "Downloads: 28 | Likes: 0"
     },
     {
       "type": "article",
@@ -178,6 +67,28 @@
           "title": "My OpenAI Dot made a discovery without me asking",
           "publisher": "Hacker News",
           "url": "https://echo.ls/dots-cwc/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "California to require businesses to provide customers with human support",
+      "description": "Comments",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "Hacker News",
+      "date": "2026-12-05T08:00:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "publisher": "Hacker News",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
         }
       ],
       "faculty_summary": "Comments"
@@ -250,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "description": "Comments",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "date": "2026-12-04T16:00:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "publisher": "Hacker News",
+          "url": "https://an.dywa.ng/ecc.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "NSA, NIST, and post-quantum cryptography",
       "description": "Comments",
       "url": "https://blog.cr.yp.to/20220805-nsa.html",
@@ -266,6 +199,28 @@
           "title": "NSA, NIST, and post-quantum cryptography",
           "publisher": "Hacker News",
           "url": "https://blog.cr.yp.to/20220805-nsa.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "description": "Comments",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "date": "2026-12-05T01:02:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "publisher": "Hacker News",
+          "url": "https://andonlabs.com/evals/mmm-bench"
         }
       ],
       "faculty_summary": "Comments"
