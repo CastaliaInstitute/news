@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:05:14.634640",
+  "generated_at": "2026-12-05T21:04:43.512733",
   "total_items": 10,
   "items": [
     {
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Google Play Integrity locks out alternative operating systems",
+      "title": "Anthropic is not living up to its ideals",
       "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "Hacker News",
-      "date": "2026-12-05T06:44:19",
+      "date": "2026-12-05T20:43:01",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google Play Integrity locks out alternative operating systems",
+          "title": "Anthropic is not living up to its ideals",
           "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "description": "Comments",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "date": "2026-12-05T06:44:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "publisher": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Why not rewrite ESLint in Rust?",
       "description": "Comments",
       "url": "https://github.com/eslint/eslint/discussions/21626",
@@ -199,28 +221,6 @@
           "title": "Why not rewrite ESLint in Rust?",
           "publisher": "Hacker News",
           "url": "https://github.com/eslint/eslint/discussions/21626"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "description": "Comments",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "date": "2026-12-05T14:23:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-          "publisher": "Hacker News",
-          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
         }
       ],
       "faculty_summary": "Comments"
