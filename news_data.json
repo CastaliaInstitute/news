@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:05:25.373864",
+  "generated_at": "2026-12-05T14:06:00.238500",
   "total_items": 10,
   "items": [
     {
@@ -45,6 +45,28 @@
           "title": "Attention Costs $100k",
           "publisher": "Hacker News",
           "url": "https://tornikeo.com/your-attention-costs-100k/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Why not rewrite ESLint in Rust?",
+      "description": "Comments",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News",
+      "date": "2026-12-05T13:19:55",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why not rewrite ESLint in Rust?",
+          "publisher": "Hacker News",
+          "url": "https://github.com/eslint/eslint/discussions/21626"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "What broke when I enabled PQC for Git and SSH",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
       "description": "Comments",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "url": "https://github.com/microtun/microtun-boot",
       "source": "Hacker News",
-      "date": "2026-12-05T04:34:53",
+      "date": "2026-12-05T12:50:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What broke when I enabled PQC for Git and SSH",
+          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
           "publisher": "Hacker News",
-          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+          "url": "https://github.com/microtun/microtun-boot"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "NSA, NIST, and post-quantum cryptography",
+      "title": "What broke when I enabled PQC for Git and SSH",
       "description": "Comments",
-      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
       "source": "Hacker News",
-      "date": "2026-12-05T06:29:36",
+      "date": "2026-12-05T04:34:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "NSA, NIST, and post-quantum cryptography",
+          "title": "What broke when I enabled PQC for Git and SSH",
           "publisher": "Hacker News",
-          "url": "https://blog.cr.yp.to/20220805-nsa.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "FreeHand",
-      "description": "Comments",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "source": "Hacker News",
-      "date": "2026-12-05T05:29:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "FreeHand",
-          "publisher": "Hacker News",
-          "url": "https://microsoft.github.io/FreeHand/"
+          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
         }
       ],
       "faculty_summary": "Comments"
