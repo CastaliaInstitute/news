@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:07:37.278364",
+  "generated_at": "2026-12-05T07:05:23.729875",
   "total_items": 10,
   "items": [
     {
@@ -73,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:56:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "What broke when I enabled PQC for Git and SSH",
       "description": "Comments",
       "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
@@ -117,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
       "description": "Comments",
-      "url": "https://an.dywa.ng/ecc.html",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
-      "date": "2026-12-04T16:00:11",
+      "date": "2026-12-05T01:56:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,53 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
           "publisher": "Hacker News",
-          "url": "https://an.dywa.ng/ecc.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "description": "Comments",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:02:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "publisher": "Hacker News",
-          "url": "https://andonlabs.com/evals/mmm-bench"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "description": "Comments",
-      "url": "https://tinybrowser.ericc.ch/",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:48:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tinybrowser: A browser running directly in the browser",
-          "publisher": "Hacker News",
-          "url": "https://tinybrowser.ericc.ch/"
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "description": "Comments",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "date": "2026-12-04T16:00:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "publisher": "Hacker News",
+          "url": "https://an.dywa.ng/ecc.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
       "description": "Comments",
       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
@@ -221,6 +177,50 @@
           "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
           "publisher": "Hacker News",
           "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "description": "Comments",
+      "url": "https://tinybrowser.ericc.ch/",
+      "source": "Hacker News",
+      "date": "2026-12-05T01:48:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tinybrowser: A browser running directly in the browser",
+          "publisher": "Hacker News",
+          "url": "https://tinybrowser.ericc.ch/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "description": "Comments",
+      "url": "https://cleanyour.tv",
+      "source": "Hacker News",
+      "date": "2026-12-04T15:44:29",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "publisher": "Hacker News",
+          "url": "https://cleanyour.tv"
         }
       ],
       "faculty_summary": "Comments"
