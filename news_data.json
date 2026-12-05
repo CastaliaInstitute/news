@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:06:00.238500",
+  "generated_at": "2026-12-05T15:05:30.729160",
   "total_items": 10,
   "items": [
     {
@@ -51,11 +51,11 @@
     },
     {
       "type": "article",
-      "title": "Why not rewrite ESLint in Rust?",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "description": "Comments",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "source": "Hacker News",
-      "date": "2026-12-05T13:19:55",
+      "date": "2026-12-05T12:51:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,9 +64,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why not rewrite ESLint in Rust?",
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
           "publisher": "Hacker News",
-          "url": "https://github.com/eslint/eslint/discussions/21626"
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
       "description": "Comments",
-      "url": "https://bspicesim.com/",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
       "source": "Hacker News",
-      "date": "2026-12-05T04:52:49",
+      "date": "2026-12-05T12:37:21",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "title": "OpenEMR Electronic Health Record Platform Under Siege",
           "publisher": "Hacker News",
-          "url": "https://bspicesim.com/"
+          "url": "https://www.vulncheck.com/blog/openemr-under-siege"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "Why not rewrite ESLint in Rust?",
       "description": "Comments",
-      "url": "https://an.dywa.ng/ecc.html",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
       "source": "Hacker News",
-      "date": "2026-12-04T16:00:11",
+      "date": "2026-12-05T13:19:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title": "Why not rewrite ESLint in Rust?",
           "publisher": "Hacker News",
-          "url": "https://an.dywa.ng/ecc.html"
+          "url": "https://github.com/eslint/eslint/discussions/21626"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "What broke when I enabled PQC for Git and SSH",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
       "description": "Comments",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "url": "https://bspicesim.com/",
       "source": "Hacker News",
-      "date": "2026-12-05T04:34:53",
+      "date": "2026-12-05T04:52:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What broke when I enabled PQC for Git and SSH",
+          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
           "publisher": "Hacker News",
-          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+          "url": "https://bspicesim.com/"
         }
       ],
       "faculty_summary": "Comments"
