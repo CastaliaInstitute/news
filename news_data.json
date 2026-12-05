@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:05:23.729875",
+  "generated_at": "2026-12-05T08:06:10.530263",
   "total_items": 10,
   "items": [
     {
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:56:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
       "description": "Comments",
       "url": "https://bspicesim.com/",
@@ -161,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "description": "Comments",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-05T01:56:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+          "publisher": "Hacker News",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
       "description": "Comments",
       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "description": "Comments",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "date": "2026-12-05T01:02:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "publisher": "Hacker News",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Tinybrowser: A browser running directly in the browser",
       "description": "Comments",
       "url": "https://tinybrowser.ericc.ch/",
@@ -199,28 +221,6 @@
           "title": "Tinybrowser: A browser running directly in the browser",
           "publisher": "Hacker News",
           "url": "https://tinybrowser.ericc.ch/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "description": "Comments",
-      "url": "https://cleanyour.tv",
-      "source": "Hacker News",
-      "date": "2026-12-04T15:44:29",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-          "publisher": "Hacker News",
-          "url": "https://cleanyour.tv"
         }
       ],
       "faculty_summary": "Comments"
