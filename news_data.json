@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-05T21:04:43.512733",
+  "generated_at": "2026-12-05T22:04:28.535441",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "title": "Science Fiction for People Who Hate Science Fiction",
       "description": "Comments",
-      "url": "https://rlvrbook.com/",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
       "source": "Hacker News",
-      "date": "2026-12-05T14:18:04",
+      "date": "2026-12-05T21:10:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.1512117378428627,
+      "relevance_score": 0.10931596232786646,
       "sources": [
         {
-          "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+          "title": "Science Fiction for People Who Hate Science Fiction",
           "publisher": "Hacker News",
-          "url": "https://rlvrbook.com/"
+          "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/"
         }
       ],
       "faculty_summary": "Comments"
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0817723779408295,
+      "relevance_score": 0.08065037804954267,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -73,6 +73,50 @@
     },
     {
       "type": "article",
+      "title": "RSS Still Works",
+      "description": "Comments",
+      "url": "https://toolbox.rss.here.now/",
+      "source": "Hacker News",
+      "date": "2026-12-05T21:37:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "RSS Still Works",
+          "publisher": "Hacker News",
+          "url": "https://toolbox.rss.here.now/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "description": "Comments",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "date": "2026-12-05T21:20:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "publisher": "Hacker News",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
       "description": "Comments",
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
@@ -89,28 +133,6 @@
           "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
           "publisher": "Hacker News",
           "url": "https://dreamstation.systems/personal/dkimdebian.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "description": "Comments",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News",
-      "date": "2026-12-05T12:51:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Anthropic is not living up to its ideals",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "source": "Hacker News",
-      "date": "2026-12-05T20:43:01",
+      "date": "2026-12-05T12:51:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +174,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic is not living up to its ideals",
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
           "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I'm Archiving the GTK Bindings",
+      "description": "Comments",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "source": "Hacker News",
+      "date": "2026-12-05T21:14:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I'm Archiving the GTK Bindings",
+          "publisher": "Hacker News",
+          "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "Yes, P-256 is probably cooked",
           "publisher": "Hacker News",
           "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News",
-      "date": "2026-12-05T06:44:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Google Play Integrity locks out alternative operating systems",
-          "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why not rewrite ESLint in Rust?",
-      "description": "Comments",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "source": "Hacker News",
-      "date": "2026-12-05T13:19:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why not rewrite ESLint in Rust?",
-          "publisher": "Hacker News",
-          "url": "https://github.com/eslint/eslint/discussions/21626"
         }
       ],
       "faculty_summary": "Comments"
