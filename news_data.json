@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:05:04.511710",
+  "generated_at": "2026-12-06T21:04:59.582872",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.07012334852352659,
+      "relevance_score": 0.07452909690843602,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -39,34 +39,12 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.043761439980982635,
+      "relevance_score": 0.050455462565101916,
       "sources": [
         {
           "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
           "publisher": "Hacker News",
           "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-      "description": "Comments",
-      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "source": "Hacker News",
-      "date": "2026-12-06T18:38:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.040686021553438846,
-      "sources": [
-        {
-          "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-          "publisher": "Hacker News",
-          "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "description": "Comments",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News",
+      "date": "2026-12-06T20:21:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "publisher": "Hacker News",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "description": "Comments",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
@@ -155,28 +155,6 @@
           "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
           "publisher": "Hacker News",
           "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Hacker News",
-      "date": "2026-12-06T17:08:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mid-conversation system instructions in the Gemini API",
-          "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +199,28 @@
           "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
           "publisher": "Hacker News",
           "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "description": "Comments",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News",
+      "date": "2026-12-06T17:08:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mid-conversation system instructions in the Gemini API",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
         }
       ],
       "faculty_summary": "Comments"
