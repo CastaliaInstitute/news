@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:07:29.123700",
+  "generated_at": "2026-12-06T07:05:05.025499",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08273669013099554,
+      "relevance_score": 0.08222871207336704,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -45,6 +45,28 @@
           "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
           "publisher": "Hacker News",
           "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "description": "Comments",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "date": "2026-12-06T05:37:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "publisher": "Hacker News",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Open Music Theory",
-      "description": "Comments",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "source": "Hacker News",
-      "date": "2026-12-06T02:03:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Open Music Theory",
-          "publisher": "Hacker News",
-          "url": "https://viva.pressbooks.pub/openmusictheory/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I gave Claude a $100 drone and some instructions",
       "description": "Comments",
       "url": "https://oleksgorpynich.com/blog/claude-drone",
@@ -161,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "title": "Open Music Theory",
       "description": "Comments",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
       "source": "Hacker News",
-      "date": "2026-12-06T02:30:00",
+      "date": "2026-12-06T02:03:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title": "Open Music Theory",
           "publisher": "Hacker News",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+          "url": "https://viva.pressbooks.pub/openmusictheory/"
         }
       ],
       "faculty_summary": "Comments"
