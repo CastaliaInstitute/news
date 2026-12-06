@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:06:33.022607",
+  "generated_at": "2026-12-06T06:07:29.123700",
   "total_items": 10,
   "items": [
     {
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "description": "Comments",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "date": "2026-12-06T02:14:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "publisher": "Hacker News",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The bitter lesson for agent memory",
       "description": "Comments",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -117,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "description": "Comments",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "source": "Hacker News",
-      "date": "2026-12-06T02:14:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "publisher": "Hacker News",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I gave Claude a $100 drone and some instructions",
       "description": "Comments",
       "url": "https://oleksgorpynich.com/blog/claude-drone",
@@ -161,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "description": "Comments",
-      "url": "https://github.com/ActionRetro/nugget-linux",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
-      "date": "2026-12-06T00:37:45",
+      "date": "2026-12-06T02:30:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "publisher": "Hacker News",
-          "url": "https://github.com/ActionRetro/nugget-linux"
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "title": "Two-Photon Mesoscope",
       "description": "Comments",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
       "source": "Hacker News",
-      "date": "2026-12-06T02:30:00",
+      "date": "2026-12-02T10:05:16",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title": "Two-Photon Mesoscope",
           "publisher": "Hacker News",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+          "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
         }
       ],
       "faculty_summary": "Comments"
