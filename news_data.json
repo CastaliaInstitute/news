@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:05:05.025499",
+  "generated_at": "2026-12-06T08:07:19.897974",
   "total_items": 10,
   "items": [
     {
@@ -29,28 +29,6 @@
     },
     {
       "type": "article",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "description": "Comments",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "Hacker News",
-      "date": "2026-12-06T04:03:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "publisher": "Hacker News",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "description": "Comments",
       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
@@ -67,6 +45,28 @@
           "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
           "publisher": "Hacker News",
           "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "description": "Comments",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "date": "2026-12-06T04:03:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "publisher": "Hacker News",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "The bitter lesson for agent memory",
+      "description": "Comments",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "date": "2026-12-06T00:06:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The bitter lesson for agent memory",
+          "publisher": "Hacker News",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "description": "Comments",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
@@ -117,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "The bitter lesson for agent memory",
+      "title": "Minisign 2 Is Here",
       "description": "Comments",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "url": "https://00f.net/2026/12/04/minisign2/",
       "source": "Hacker News",
-      "date": "2026-12-06T00:06:28",
+      "date": "2026-12-06T06:49:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The bitter lesson for agent memory",
+          "title": "Minisign 2 Is Here",
           "publisher": "Hacker News",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+          "url": "https://00f.net/2026/12/04/minisign2/"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "OpenBridge, a modern standard for industrial UIs",
           "publisher": "Hacker News",
           "url": "https://www.openbridge.no"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Two-Photon Mesoscope",
-      "description": "Comments",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "source": "Hacker News",
-      "date": "2026-12-02T10:05:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Two-Photon Mesoscope",
-          "publisher": "Hacker News",
-          "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
         }
       ],
       "faculty_summary": "Comments"
