@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:05:07.485104",
+  "generated_at": "2026-12-06T02:05:53.982491",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,50 @@
     },
     {
       "type": "article",
+      "title": "Owls in Towels",
+      "description": "Comments",
+      "url": "https://owlsintowels.org/",
+      "source": "Hacker News",
+      "date": "2026-12-04T14:55:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Owls in Towels",
+          "publisher": "Hacker News",
+          "url": "https://owlsintowels.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "description": "Comments",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "date": "2026-12-06T00:37:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "publisher": "Hacker News",
+          "url": "https://github.com/ActionRetro/nugget-linux"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Your Attention Costs $100k",
       "description": "Comments",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
@@ -177,50 +221,6 @@
           "title": "Mistral Vibe: The coding agent for chonky codebases",
           "publisher": "Hacker News",
           "url": "https://mistral.ai/products/vibe/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Cryptography rumors are getting more specific",
-      "description": "Comments",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "source": "Hacker News",
-      "date": "2026-12-05T20:59:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Cryptography rumors are getting more specific",
-          "publisher": "Hacker News",
-          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "RSS Still Works",
-      "description": "Comments",
-      "url": "https://toolbox.rss.here.now/",
-      "source": "Hacker News",
-      "date": "2026-12-05T21:37:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "RSS Still Works",
-          "publisher": "Hacker News",
-          "url": "https://toolbox.rss.here.now/"
         }
       ],
       "faculty_summary": "Comments"
