@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:05:53.982491",
+  "generated_at": "2026-12-06T03:05:38.111246",
   "total_items": 10,
   "items": [
     {
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Owls in Towels",
+      "description": "Comments",
+      "url": "https://owlsintowels.org/",
+      "source": "Hacker News",
+      "date": "2026-12-04T14:55:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Owls in Towels",
+          "publisher": "Hacker News",
+          "url": "https://owlsintowels.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -73,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "description": "Comments",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "date": "2026-12-06T00:37:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "publisher": "Hacker News",
+          "url": "https://github.com/ActionRetro/nugget-linux"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenBridge, a modern standard for industrial UIs",
       "description": "Comments",
       "url": "https://www.openbridge.no",
@@ -95,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Owls in Towels",
+      "title": "I gave Claude a $100 drone and some instructions",
       "description": "Comments",
-      "url": "https://owlsintowels.org/",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
       "source": "Hacker News",
-      "date": "2026-12-04T14:55:21",
+      "date": "2026-12-05T23:13:03",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,20 +152,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Owls in Towels",
+          "title": "I gave Claude a $100 drone and some instructions",
           "publisher": "Hacker News",
-          "url": "https://owlsintowels.org/"
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "title": "Open Music Theory",
       "description": "Comments",
-      "url": "https://github.com/ActionRetro/nugget-linux",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
       "source": "Hacker News",
-      "date": "2026-12-06T00:37:45",
+      "date": "2026-12-06T02:03:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "title": "Open Music Theory",
           "publisher": "Hacker News",
-          "url": "https://github.com/ActionRetro/nugget-linux"
+          "url": "https://viva.pressbooks.pub/openmusictheory/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "title": "Show HN: Bebox \u2013 back end in a box, inside a single process",
       "description": "Comments",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "url": "https://bebox.run",
       "source": "Hacker News",
-      "date": "2026-12-05T19:12:56",
+      "date": "2026-12-06T02:25:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+          "title": "Show HN: Bebox \u2013 back end in a box, inside a single process",
           "publisher": "Hacker News",
-          "url": "https://dreamstation.systems/personal/dkimdebian.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "description": "Comments",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News",
-      "date": "2026-12-05T12:51:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "description": "Comments",
-      "url": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News",
-      "date": "2026-12-05T15:38:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "publisher": "Hacker News",
-          "url": "https://mistral.ai/products/vibe/"
+          "url": "https://bebox.run"
         }
       ],
       "faculty_summary": "Comments"
