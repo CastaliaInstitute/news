@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:05:38.111246",
+  "generated_at": "2026-12-06T04:05:32.219029",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Open Music Theory",
+      "description": "Comments",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News",
+      "date": "2026-12-06T02:03:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Open Music Theory",
+          "publisher": "Hacker News",
+          "url": "https://viva.pressbooks.pub/openmusictheory/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
       "description": "Comments",
       "url": "https://github.com/ActionRetro/nugget-linux",
@@ -117,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "OpenBridge, a modern standard for industrial UIs",
+      "title": "NSF \u2013 Accelerated Bachelor's to PhD (AccelPhD)",
       "description": "Comments",
-      "url": "https://www.openbridge.no",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
       "source": "Hacker News",
-      "date": "2026-12-05T21:31:51",
+      "date": "2026-12-06T02:29:31",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenBridge, a modern standard for industrial UIs",
+          "title": "NSF \u2013 Accelerated Bachelor's to PhD (AccelPhD)",
           "publisher": "Hacker News",
-          "url": "https://www.openbridge.no"
+          "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Open Music Theory",
+      "title": "OpenBridge, a modern standard for industrial UIs",
       "description": "Comments",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "url": "https://www.openbridge.no",
       "source": "Hacker News",
-      "date": "2026-12-06T02:03:12",
+      "date": "2026-12-05T21:31:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Open Music Theory",
+          "title": "OpenBridge, a modern standard for industrial UIs",
           "publisher": "Hacker News",
-          "url": "https://viva.pressbooks.pub/openmusictheory/"
+          "url": "https://www.openbridge.no"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Your Attention Costs $100k",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "description": "Comments",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "Hacker News",
-      "date": "2026-12-05T10:41:53",
+      "date": "2026-12-06T02:14:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Your Attention Costs $100k",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "publisher": "Hacker News",
-          "url": "https://tornikeo.com/your-attention-costs-100k/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Bebox \u2013 back end in a box, inside a single process",
-      "description": "Comments",
-      "url": "https://bebox.run",
-      "source": "Hacker News",
-      "date": "2026-12-06T02:25:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Bebox \u2013 back end in a box, inside a single process",
-          "publisher": "Hacker News",
-          "url": "https://bebox.run"
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
         }
       ],
       "faculty_summary": "Comments"
