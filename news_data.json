@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:05:32.219029",
+  "generated_at": "2026-12-06T05:06:33.022607",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08028651764051965,
+      "relevance_score": 0.08273669013099554,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,11 +29,11 @@
     },
     {
       "type": "article",
-      "title": "Owls in Towels",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "description": "Comments",
-      "url": "https://owlsintowels.org/",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "source": "Hacker News",
-      "date": "2026-12-04T14:55:21",
+      "date": "2026-12-06T04:03:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -42,9 +42,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Owls in Towels",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
           "publisher": "Hacker News",
-          "url": "https://owlsintowels.org/"
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "description": "Comments",
-      "url": "https://github.com/ActionRetro/nugget-linux",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "Hacker News",
-      "date": "2026-12-06T00:37:45",
+      "date": "2026-12-06T02:14:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,31 +130,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "publisher": "Hacker News",
-          "url": "https://github.com/ActionRetro/nugget-linux"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "NSF \u2013 Accelerated Bachelor's to PhD (AccelPhD)",
-      "description": "Comments",
-      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "source": "Hacker News",
-      "date": "2026-12-06T02:29:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NSF \u2013 Accelerated Bachelor's to PhD (AccelPhD)",
-          "publisher": "Hacker News",
-          "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd"
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "description": "Comments",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "date": "2026-12-06T00:37:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "publisher": "Hacker News",
+          "url": "https://github.com/ActionRetro/nugget-linux"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenBridge, a modern standard for industrial UIs",
       "description": "Comments",
       "url": "https://www.openbridge.no",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "description": "Comments",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
-      "date": "2026-12-06T02:14:12",
+      "date": "2026-12-06T02:30:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "publisher": "Hacker News",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
         }
       ],
       "faculty_summary": "Comments"
