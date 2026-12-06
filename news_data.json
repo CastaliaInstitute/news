@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:09:20.614109",
+  "generated_at": "2026-12-06T12:05:22.353170",
   "total_items": 10,
   "items": [
     {
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "description": "Comments",
-      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "source": "Hacker News",
-      "date": "2026-12-02T13:18:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-          "publisher": "Hacker News",
-          "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "description": "Comments",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -161,6 +139,50 @@
     },
     {
       "type": "article",
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "description": "Comments",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "source": "Hacker News",
+      "date": "2026-12-02T13:18:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+          "publisher": "Hacker News",
+          "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "description": "Comments",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "source": "Hacker News",
+      "date": "2026-12-01T22:32:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+          "publisher": "Hacker News",
+          "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "description": "Comments",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
@@ -199,28 +221,6 @@
           "title": "The bitter lesson for agent memory",
           "publisher": "Hacker News",
           "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "description": "Comments",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "source": "Hacker News",
-      "date": "2026-12-01T22:32:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-          "publisher": "Hacker News",
-          "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
         }
       ],
       "faculty_summary": "Comments"
