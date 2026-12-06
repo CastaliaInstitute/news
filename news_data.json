@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:05:11.419071",
+  "generated_at": "2026-12-06T10:05:07.293041",
   "total_items": 10,
   "items": [
     {
@@ -45,6 +45,28 @@
           "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
           "publisher": "Hacker News",
           "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+      "description": "Comments",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News",
+      "date": "2026-12-06T07:53:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+          "publisher": "Hacker News",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "description": "Comments",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "source": "Hacker News",
-      "date": "2026-12-06T02:14:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "publisher": "Hacker News",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The bitter lesson for agent memory",
       "description": "Comments",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -161,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Open Music Theory",
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
       "description": "Comments",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
       "source": "Hacker News",
-      "date": "2026-12-06T02:03:12",
+      "date": "2026-12-02T13:18:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Open Music Theory",
+          "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
           "publisher": "Hacker News",
-          "url": "https://viva.pressbooks.pub/openmusictheory/"
+          "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "I gave Claude a $100 drone and some instructions",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "description": "Comments",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "Hacker News",
-      "date": "2026-12-05T23:13:03",
+      "date": "2026-12-06T02:14:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I gave Claude a $100 drone and some instructions",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "publisher": "Hacker News",
-          "url": "https://oleksgorpynich.com/blog/claude-drone"
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "OpenBridge, a modern standard for industrial UIs",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "description": "Comments",
-      "url": "https://www.openbridge.no",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
       "source": "Hacker News",
-      "date": "2026-12-05T21:31:51",
+      "date": "2026-12-01T22:32:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenBridge, a modern standard for industrial UIs",
+          "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
           "publisher": "Hacker News",
-          "url": "https://www.openbridge.no"
+          "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
         }
       ],
       "faculty_summary": "Comments"
