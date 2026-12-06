@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:05:02.428254",
+  "generated_at": "2026-12-06T16:04:48.440112",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "description": "Comments",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "date": "2026-12-06T13:36:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "LLM UI Smells and How to Avoid Them",
+          "publisher": "Hacker News",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "description": "Comments",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -111,28 +133,6 @@
           "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "publisher": "Hacker News",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "description": "Comments",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "Hacker News",
-      "date": "2026-12-06T04:03:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "publisher": "Hacker News",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "LLM UI Smells and How to Avoid Them",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "description": "Comments",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "source": "Hacker News",
-      "date": "2026-12-06T13:36:11",
+      "date": "2026-12-06T04:03:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "LLM UI Smells and How to Avoid Them",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
           "publisher": "Hacker News",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Minisign 2 Is Here",
+      "title": "Making It Easier to Build and Ship Games on Xbox",
       "description": "Comments",
-      "url": "https://00f.net/2026/12/04/minisign2/",
+      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
       "source": "Hacker News",
-      "date": "2026-12-06T06:49:14",
+      "date": "2026-12-02T22:04:52",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Minisign 2 Is Here",
+          "title": "Making It Easier to Build and Ship Games on Xbox",
           "publisher": "Hacker News",
-          "url": "https://00f.net/2026/12/04/minisign2/"
+          "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "title": "An Antikythera Field Trip",
       "description": "Comments",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
       "source": "Hacker News",
-      "date": "2026-12-06T07:53:47",
+      "date": "2026-12-06T12:57:20",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+          "title": "An Antikythera Field Trip",
           "publisher": "Hacker News",
-          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+          "url": "https://analogue.press/p/an-antikythera-field-trip"
         }
       ],
       "faculty_summary": "Comments"
