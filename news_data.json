@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:04:11.388972",
+  "generated_at": "2026-12-06T20:05:04.511710",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.07452909690843602,
+      "relevance_score": 0.07012334852352659,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -39,12 +39,34 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.050455462565101916,
+      "relevance_score": 0.043761439980982635,
       "sources": [
         {
           "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
           "publisher": "Hacker News",
           "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "description": "Comments",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "source": "Hacker News",
+      "date": "2026-12-06T18:38:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.040686021553438846,
+      "sources": [
+        {
+          "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+          "publisher": "Hacker News",
+          "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "description": "Comments",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News",
+      "date": "2026-12-06T17:08:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mid-conversation system instructions in the Gemini API",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "LLM UI Smells and How to Avoid Them",
       "description": "Comments",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -177,50 +221,6 @@
           "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
           "publisher": "Hacker News",
           "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Hacker News",
-      "date": "2026-12-06T17:08:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mid-conversation system instructions in the Gemini API",
-          "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How Hot Are Mitochondria?",
-      "description": "Comments",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "source": "Hacker News",
-      "date": "2026-12-01T15:58:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How Hot Are Mitochondria?",
-          "publisher": "Hacker News",
-          "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
         }
       ],
       "faculty_summary": "Comments"
