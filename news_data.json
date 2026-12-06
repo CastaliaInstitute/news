@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:07:19.897974",
+  "generated_at": "2026-12-06T09:05:11.419071",
   "total_items": 10,
   "items": [
     {
@@ -95,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "The bitter lesson for agent memory",
+      "title": "Minisign 2 Is Here",
       "description": "Comments",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "url": "https://00f.net/2026/12/04/minisign2/",
       "source": "Hacker News",
-      "date": "2026-12-06T00:06:28",
+      "date": "2026-12-06T06:49:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The bitter lesson for agent memory",
+          "title": "Minisign 2 Is Here",
           "publisher": "Hacker News",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+          "url": "https://00f.net/2026/12/04/minisign2/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Minisign 2 Is Here",
+      "title": "The bitter lesson for agent memory",
       "description": "Comments",
-      "url": "https://00f.net/2026/12/04/minisign2/",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "Hacker News",
-      "date": "2026-12-06T06:49:14",
+      "date": "2026-12-06T00:06:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,31 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Minisign 2 Is Here",
+          "title": "The bitter lesson for agent memory",
           "publisher": "Hacker News",
-          "url": "https://00f.net/2026/12/04/minisign2/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "description": "Comments",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "source": "Hacker News",
-      "date": "2026-12-05T23:13:03",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I gave Claude a $100 drone and some instructions",
-          "publisher": "Hacker News",
-          "url": "https://oleksgorpynich.com/blog/claude-drone"
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,6 +177,28 @@
           "title": "Open Music Theory",
           "publisher": "Hacker News",
           "url": "https://viva.pressbooks.pub/openmusictheory/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "description": "Comments",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "date": "2026-12-05T23:13:03",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I gave Claude a $100 drone and some instructions",
+          "publisher": "Hacker News",
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
         }
       ],
       "faculty_summary": "Comments"
