@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-05T23:04:24.563437",
+  "generated_at": "2026-12-06T00:09:40.253803",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Science Fiction for People Who Hate Science Fiction",
-      "description": "Comments",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "source": "Hacker News",
-      "date": "2026-12-05T21:10:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.10931596232786646,
-      "sources": [
-        {
-          "title": "Science Fiction for People Who Hate Science Fiction",
-          "publisher": "Hacker News",
-          "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -39,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08065037804954267,
+      "relevance_score": 0.08028651764051965,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -48,28 +26,6 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "type": "article",
-      "title": "RSS Still Works",
-      "description": "Comments",
-      "url": "https://toolbox.rss.here.now/",
-      "source": "Hacker News",
-      "date": "2026-12-05T21:37:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "RSS Still Works",
-          "publisher": "Hacker News",
-          "url": "https://toolbox.rss.here.now/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -89,28 +45,6 @@
           "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "publisher": "Hacker News",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "description": "Comments",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "source": "Hacker News",
-      "date": "2026-12-05T21:20:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "publisher": "Hacker News",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +95,50 @@
     },
     {
       "type": "article",
+      "title": "Your Attention Costs $100k",
+      "description": "Comments",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "date": "2026-12-05T10:41:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Your Attention Costs $100k",
+          "publisher": "Hacker News",
+          "url": "https://tornikeo.com/your-attention-costs-100k/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cryptography rumors are getting more specific",
+      "description": "Comments",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "source": "Hacker News",
+      "date": "2026-12-05T20:59:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cryptography rumors are getting more specific",
+          "publisher": "Hacker News",
+          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "I'm Archiving the GTK Bindings",
       "description": "Comments",
       "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
@@ -205,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "title": "RSS Still Works",
       "description": "Comments",
-      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "url": "https://toolbox.rss.here.now/",
       "source": "Hacker News",
-      "date": "2026-12-05T21:37:08",
+      "date": "2026-12-05T21:37:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Royal Society Publishing Photography Competition Finalists 2026",
+          "title": "RSS Still Works",
           "publisher": "Hacker News",
-          "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/"
+          "url": "https://toolbox.rss.here.now/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "description": "Comments",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "date": "2026-12-05T15:38:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "publisher": "Hacker News",
+          "url": "https://mistral.ai/products/vibe/"
         }
       ],
       "faculty_summary": "Comments"
