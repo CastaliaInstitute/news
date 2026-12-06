@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:04:59.582872",
+  "generated_at": "2026-12-06T22:04:47.782349",
   "total_items": 10,
   "items": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "type": "article",
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "title": "Making open-source models reliable research assistants for mathematicians",
       "description": "Comments",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
@@ -42,7 +42,7 @@
       "relevance_score": 0.050455462565101916,
       "sources": [
         {
-          "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+          "title": "Making open-source models reliable research assistants for mathematicians",
           "publisher": "Hacker News",
           "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
         }
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "I Randomly Started Caring About Coconut Water",
-      "description": "Comments",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "source": "Hacker News",
-      "date": "2026-12-01T16:14:11",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I Randomly Started Caring About Coconut Water",
-          "publisher": "Hacker News",
-          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "description": "Comments",
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -139,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "title": "I Randomly Started Caring About Coconut Water",
       "description": "Comments",
-      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
       "source": "Hacker News",
-      "date": "2026-12-06T14:28:54",
+      "date": "2026-12-01T16:14:11",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +130,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+          "title": "I Randomly Started Caring About Coconut Water",
           "publisher": "Hacker News",
-          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "description": "Comments",
+      "url": "https://raemond.com/enigma/",
+      "source": "Hacker News",
+      "date": "2026-12-06T21:36:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: German Enigma Machine Walkthrough",
+          "publisher": "Hacker News",
+          "url": "https://raemond.com/enigma/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
       "description": "Comments",
-      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "url": "https://arxiv.org/abs/2612.00568",
       "source": "Hacker News",
-      "date": "2026-12-06T16:38:31",
+      "date": "2026-12-02T21:29:11",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+          "title": "Quantization Everywhere with Rotated Fourier Surrogate",
           "publisher": "Hacker News",
-          "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
+          "url": "https://arxiv.org/abs/2612.00568"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Mid-conversation system instructions in the Gemini API",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
       "source": "Hacker News",
-      "date": "2026-12-06T17:08:35",
+      "date": "2026-12-06T14:28:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mid-conversation system instructions in the Gemini API",
+          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
           "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
         }
       ],
       "faculty_summary": "Comments"
