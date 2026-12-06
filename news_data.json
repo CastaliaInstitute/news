@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:04:48.440112",
+  "generated_at": "2026-12-06T17:04:19.402251",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08273669013099554,
+      "relevance_score": 0.08106633840127782,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,11 +29,11 @@
     },
     {
       "type": "article",
-      "title": "Local models are good enough now",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
       "description": "Comments",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
-      "date": "2026-12-06T12:32:50",
+      "date": "2026-12-06T16:04:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -42,9 +42,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Local models are good enough now",
+          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
           "publisher": "Hacker News",
-          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "description": "Comments",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News",
+      "date": "2026-12-06T16:20:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+          "publisher": "Hacker News",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "description": "Comments",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "source": "Hacker News",
+      "date": "2026-12-06T14:28:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+          "publisher": "Hacker News",
+          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
         }
       ],
       "faculty_summary": "Comments"
@@ -67,6 +111,28 @@
           "title": "How Hot Are Mitochondria?",
           "publisher": "Hacker News",
           "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Local models are good enough now",
+      "description": "Comments",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News",
+      "date": "2026-12-06T12:32:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Local models are good enough now",
+          "publisher": "Hacker News",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "description": "Comments",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "date": "2026-12-05T17:22:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "publisher": "Hacker News",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
       "description": "Comments",
       "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
@@ -161,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
       "description": "Comments",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
       "source": "Hacker News",
-      "date": "2026-12-06T04:03:56",
+      "date": "2026-12-06T14:46:23",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
           "publisher": "Hacker News",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Making It Easier to Build and Ship Games on Xbox",
-      "description": "Comments",
-      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
-      "source": "Hacker News",
-      "date": "2026-12-02T22:04:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Making It Easier to Build and Ship Games on Xbox",
-          "publisher": "Hacker News",
-          "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "An Antikythera Field Trip",
-      "description": "Comments",
-      "url": "https://analogue.press/p/an-antikythera-field-trip",
-      "source": "Hacker News",
-      "date": "2026-12-06T12:57:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "An Antikythera Field Trip",
-          "publisher": "Hacker News",
-          "url": "https://analogue.press/p/an-antikythera-field-trip"
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268"
         }
       ],
       "faculty_summary": "Comments"
