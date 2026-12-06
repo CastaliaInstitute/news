@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:05:29.245617",
+  "generated_at": "2026-12-06T19:04:11.388972",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08062759493854714,
+      "relevance_score": 0.07452909690843602,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,7 +29,7 @@
     },
     {
       "type": "article",
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
       "description": "Comments",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
@@ -39,10 +39,10 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.050455462565101916,
       "sources": [
         {
-          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
           "publisher": "Hacker News",
           "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
         }
@@ -67,6 +67,50 @@
           "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
           "publisher": "Hacker News",
           "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "How fast can you break an elliptic curve?",
+      "description": "Comments",
+      "url": "https://ecdlp.live/",
+      "source": "Hacker News",
+      "date": "2026-12-06T17:44:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "How fast can you break an elliptic curve?",
+          "publisher": "Hacker News",
+          "url": "https://ecdlp.live/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I Randomly Started Caring About Coconut Water",
+      "description": "Comments",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "source": "Hacker News",
+      "date": "2026-12-01T16:14:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I Randomly Started Caring About Coconut Water",
+          "publisher": "Hacker News",
+          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "How fast can *you* break an elliptic curve?",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "description": "Comments",
-      "url": "https://ecdlp.live/",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
       "source": "Hacker News",
-      "date": "2026-12-06T17:44:04",
+      "date": "2026-12-06T16:38:31",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "How fast can *you* break an elliptic curve?",
+          "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
           "publisher": "Hacker News",
-          "url": "https://ecdlp.live/"
+          "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "I Randomly Started Caring About Coconut Water",
+      "title": "Mid-conversation system instructions in the Gemini API",
       "description": "Comments",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Hacker News",
-      "date": "2026-12-01T16:14:11",
+      "date": "2026-12-06T17:08:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I Randomly Started Caring About Coconut Water",
+          "title": "Mid-conversation system instructions in the Gemini API",
           "publisher": "Hacker News",
-          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "How Hot Are Mitochondria?",
           "publisher": "Hacker News",
           "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "description": "Comments",
-      "url": "https://artie.com/careers",
-      "source": "Hacker News",
-      "date": "2026-12-06T17:04:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-          "publisher": "Hacker News",
-          "url": "https://artie.com/careers"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-      "description": "Comments",
-      "url": "https://cactuscompute.com/blog/mirage",
-      "source": "Hacker News",
-      "date": "2026-12-06T16:35:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-          "publisher": "Hacker News",
-          "url": "https://cactuscompute.com/blog/mirage"
         }
       ],
       "faculty_summary": "Comments"
