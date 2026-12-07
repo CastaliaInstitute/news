@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:04:55.788620",
+  "generated_at": "2026-12-07T22:05:32.382815",
   "total_items": 10,
   "items": [
     {
@@ -117,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "description": "Comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News",
+      "date": "2026-12-07T21:06:26",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "publisher": "Hacker News",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Thank You HN: Six Years of Mathematics",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50798828",
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Disruption with GitHub Actions",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
       "description": "Comments",
-      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "source": "Hacker News",
-      "date": "2026-12-07T19:30:37",
+      "date": "2026-12-07T21:20:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Disruption with GitHub Actions",
+          "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
           "publisher": "Hacker News",
-          "url": "https://www.githubstatus.com/incidents/53t083fsgv4t"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "description": "Comments",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "source": "Hacker News",
-      "date": "2026-12-07T16:44:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Small acts of kindness matter more than you think (2023)",
-          "publisher": "Hacker News",
-          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap"
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
         }
       ],
       "faculty_summary": "Comments"
