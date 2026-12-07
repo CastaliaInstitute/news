@@ -1,44 +1,7 @@
 {
-  "generated_at": "2026-12-07T07:08:32.356103",
+  "generated_at": "2026-12-07T08:07:05.379170",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-MLX-4bit",
-      "description": "Downloads: 56 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-MLX-4bit",
-      "source": "Hugging Face",
-      "date": "2026-12-07T07:05:28.000Z",
-      "metadata": {
-        "downloads": 56,
-        "likes": 0,
-        "tags": [
-          "mlx",
-          "safetensors",
-          "phi3",
-          "quantized",
-          "text-generation",
-          "conversational",
-          "base_model:microsoft/Phi-4-reasoning",
-          "base_model:quantized:microsoft/Phi-4-reasoning",
-          "license:mit",
-          "4-bit",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.06961340888690283,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-MLX-4bit",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-MLX-4bit"
-        }
-      ],
-      "faculty_summary": "Downloads: 56 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -54,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.06388291383720583,
+      "relevance_score": 0.07452909690843602,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -63,46 +26,6 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: unamed12/reasoning-pdpo_sftl6cs1.6k__plus__mc_cbase_lr7.5e-7_beta0.05_hf",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/unamed12/reasoning-pdpo_sftl6cs1.6k__plus__mc_cbase_lr7.5e-7_beta0.05_hf",
-      "source": "Hugging Face",
-      "date": "2026-12-07T07:04:48.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3",
-          "text-generation",
-          "llama-factory",
-          "full",
-          "generated_from_trainer",
-          "conversational",
-          "base_model:Qwen/Qwen3-8B",
-          "base_model:finetune:Qwen/Qwen3-8B",
-          "license:other",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.06264815576521454,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: unamed12/reasoning-pdpo_sftl6cs1.6k__plus__mc_cbase_lr7.5e-7_beta0.05_hf",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/unamed12/reasoning-pdpo_sftl6cs1.6k__plus__mc_cbase_lr7.5e-7_beta0.05_hf"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
     },
     {
       "type": "article",
@@ -116,7 +39,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.05070821149376276,
+      "relevance_score": 0.050455462565101916,
       "sources": [
         {
           "title": "Making open-source models reliable research assistants for mathematicians",
@@ -144,6 +67,28 @@
           "title": "Anonymous Lean proof of resolution of singularities",
           "publisher": "Hacker News",
           "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Hardware design rules you should never break",
+      "description": "Comments",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "source": "Hacker News",
+      "date": "2026-12-03T23:23:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Hardware design rules you should never break",
+          "publisher": "Hacker News",
+          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
         }
       ],
       "faculty_summary": "Comments"
@@ -194,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Hardware design rules you should never break",
-      "description": "Comments",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "source": "Hacker News",
-      "date": "2026-12-03T23:23:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Hardware design rules you should never break",
-          "publisher": "Hacker News",
-          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "FreeCAD 26.3 released, moving to three releases a year",
       "description": "Comments",
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
@@ -238,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "title": "The software industry was built on a capability gap that no longer exists",
       "description": "Comments",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
       "source": "Hacker News",
-      "date": "2026-12-07T03:10:45",
+      "date": "2026-12-03T18:14:30",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -251,9 +174,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "title": "The software industry was built on a capability gap that no longer exists",
           "publisher": "Hacker News",
-          "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+          "url": "https://blog.con.rs/2026/12/02/capability-gap.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "description": "Comments",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "date": "2026-12-06T20:29:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "publisher": "Hacker News",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "description": "Comments",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News",
+      "date": "2026-12-06T16:20:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+          "publisher": "Hacker News",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
         }
       ],
       "faculty_summary": "Comments"
