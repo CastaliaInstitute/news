@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:07:05.379170",
+  "generated_at": "2026-12-07T09:06:12.973360",
   "total_items": 10,
   "items": [
     {
@@ -51,28 +51,6 @@
     },
     {
       "type": "article",
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "description": "Comments",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "source": "Hacker News",
-      "date": "2026-12-07T01:58:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anonymous Lean proof of resolution of singularities",
-          "publisher": "Hacker News",
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Hardware design rules you should never break",
       "description": "Comments",
       "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
@@ -89,6 +67,28 @@
           "title": "Hardware design rules you should never break",
           "publisher": "Hacker News",
           "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "description": "Comments",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Hacker News",
+      "date": "2026-12-07T01:58:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anonymous Lean proof of resolution of singularities",
+          "publisher": "Hacker News",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "The software industry was built on a capability gap that no longer exists",
+      "title": "Visited Links Are Purple",
       "description": "Comments",
-      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
       "source": "Hacker News",
-      "date": "2026-12-03T18:14:30",
+      "date": "2026-12-04T13:40:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The software industry was built on a capability gap that no longer exists",
+          "title": "Visited Links Are Purple",
           "publisher": "Hacker News",
-          "url": "https://blog.con.rs/2026/12/02/capability-gap.html"
+          "url": "https://dbushell.com/2026/11/16/visited-links/"
         }
       ],
       "faculty_summary": "Comments"
