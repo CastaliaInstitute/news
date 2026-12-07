@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:06:30.101113",
+  "generated_at": "2026-12-07T06:09:45.897036",
   "total_items": 10,
   "items": [
     {
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "description": "Comments",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "source": "Hacker News",
-      "date": "2026-12-07T03:10:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-          "publisher": "Hacker News",
-          "url": "https://www.cnas.org/publications/reports/sovereign-agents"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "FreeCAD 26.3 released, moving to three releases a year",
       "description": "Comments",
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
@@ -199,6 +177,28 @@
           "title": "NSA weighing restrictions on AI-powered cryptography work",
           "publisher": "Hacker News",
           "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "description": "Comments",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "source": "Hacker News",
+      "date": "2026-12-06T16:20:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+          "publisher": "Hacker News",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
         }
       ],
       "faculty_summary": "Comments"
