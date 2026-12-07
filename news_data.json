@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:06:52.009854",
+  "generated_at": "2026-12-07T12:08:56.289008",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.07452909690843602,
+      "relevance_score": 0.08015726502502496,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,22 +29,66 @@
     },
     {
       "type": "article",
-      "title": "Making open-source models reliable research assistants for mathematicians",
+      "title": "RCE Exploit in TeamViewer",
       "description": "Comments",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "source": "Hacker News",
-      "date": "2026-12-06T16:04:41",
+      "date": "2026-12-07T11:35:17",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.050455462565101916,
+      "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Making open-source models reliable research assistants for mathematicians",
+          "title": "RCE Exploit in TeamViewer",
           "publisher": "Hacker News",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "No Internet, No Problem: LoRA for an Off-Grid Alpine Hut",
+      "description": "Comments",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "Hacker News",
+      "date": "2026-12-07T10:46:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "No Internet, No Problem: LoRA for an Off-Grid Alpine Hut",
+          "publisher": "Hacker News",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The smooth 4D Poincar\u00e9 conjecture is apparently false",
+      "description": "Comments",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "source": "Hacker News",
+      "date": "2026-12-07T11:53:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The smooth 4D Poincar\u00e9 conjecture is apparently false",
+          "publisher": "Hacker News",
+          "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Chess Openings",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
       "description": "Comments",
-      "url": "https://chess-visualization.joshuadam.com/",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
       "source": "Hacker News",
-      "date": "2026-12-03T11:34:14",
+      "date": "2026-12-04T14:40:18",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +152,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Chess Openings",
+          "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
           "publisher": "Hacker News",
-          "url": "https://chess-visualization.joshuadam.com/"
+          "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "description": "Comments",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+      "source": "Hacker News",
+      "date": "2026-12-02T02:10:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "When your kids cut snowflakes this December, teach them prime factorization",
+          "publisher": "Hacker News",
+          "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,28 +205,6 @@
     },
     {
       "type": "article",
-      "title": "Visited Links Are Purple",
-      "description": "Comments",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "source": "Hacker News",
-      "date": "2026-12-04T13:40:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Visited Links Are Purple",
-          "publisher": "Hacker News",
-          "url": "https://dbushell.com/2026/11/16/visited-links/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "description": "Comments",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
@@ -177,50 +221,6 @@
           "title": "NSA weighing restrictions on AI-powered cryptography work",
           "publisher": "Hacker News",
           "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "description": "Comments",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "source": "Hacker News",
-      "date": "2026-12-07T03:41:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "publisher": "Hacker News",
-          "url": "https://chetaslua.github.io/pelican-ride/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "description": "Comments",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "source": "Hacker News",
-      "date": "2026-12-07T01:58:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anonymous Lean proof of resolution of singularities",
-          "publisher": "Hacker News",
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         }
       ],
       "faculty_summary": "Comments"
