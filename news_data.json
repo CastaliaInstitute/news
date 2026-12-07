@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:06:07.110501",
+  "generated_at": "2026-12-07T19:04:50.372263",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Zhizhang Yuan, Gaorui Zhang, Jiajun Li, Hanwen Cao, Yang Yang",
         "source_excerpt": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI."
       },
-      "relevance_score": 0.12419079927318866,
+      "relevance_score": 0.1234207771850065,
       "sources": [
         {
           "title": "OwnPI: Your Own Principal Investigator",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08101152447958967,
+      "relevance_score": 0.07944967324356712,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -48,6 +48,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "description": "Comments",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "Hacker News",
+      "date": "2026-12-07T11:35:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0774769002647978,
+      "sources": [
+        {
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "publisher": "Hacker News",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -61,7 +83,7 @@
         "author": "Guang Yang, Fengchen Liu",
         "source_excerpt": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, a looped MoE, and block discrete diffusion. First, functional transfer is stronger for physical than for social forecasts and stronger for Behavior than for value dilemmas. Second, erasing rank-4 affordance subspaces impairs target decisions more than object recognition or control plans in all three decoders. Third, explicit decisions mediate 73.5-95.0% of the total forecast shift. Patching locates a sharp mid-layer transition in causal control. Cross-domain steering shifts forecasts in opposite directions under opposite rules. Holding the decision fixed nearly eliminates that shift. Fourth, on tasks matched for difficulty before scrambling, all four architectures retain progressively less accuracy from Recognition to Prediction when text order is disrupted."
       },
-      "relevance_score": 0.05631488484952087,
+      "relevance_score": 0.055229169291472695,
       "sources": [
         {
           "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
@@ -83,7 +105,7 @@
         "author": "Paolo Ceravolo, Samira Maghool, Sylvio Barbon Jr",
         "source_excerpt": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respects language inclusion, penalises overgeneralisation, and remains invariant under model-language equivalence. Under a geometric prior, LMP enables efficient exact computation for regular model languages. Evaluation on three heterogeneous real event logs shows that model rankings are largely stable under trace-prior variations and robust to log subsampling."
       },
-      "relevance_score": 0.02281148985350469,
+      "relevance_score": 0.02237169867747037,
       "sources": [
         {
           "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
@@ -117,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Little Snitch 7 is available",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
       "description": "Comments",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
       "source": "Hacker News",
-      "date": "2026-12-07T16:35:15",
+      "date": "2026-12-07T18:47:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,31 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Little Snitch 7 is available",
+          "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
           "publisher": "Hacker News",
-          "url": "https://www.obdev.at/products/littlesnitch/index.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.07426",
-      "source": "Hacker News",
-      "date": "2026-12-07T16:26:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.07426"
+          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "RCE Exploit in TeamViewer",
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
       "description": "Comments",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "url": "https://arxiv.org/abs/2612.07426",
       "source": "Hacker News",
-      "date": "2026-12-07T11:35:17",
+      "date": "2026-12-07T16:26:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "RCE Exploit in TeamViewer",
+          "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
           "publisher": "Hacker News",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+          "url": "https://arxiv.org/abs/2612.07426"
         }
       ],
       "faculty_summary": "Comments"
