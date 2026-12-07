@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:05:17.737855",
+  "generated_at": "2026-12-07T02:05:46.307113",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "description": "Comments",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "date": "2026-12-06T20:29:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "publisher": "Hacker News",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: German Enigma Machine Walkthrough",
       "description": "Comments",
       "url": "https://raemond.com/enigma/",
@@ -161,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
       "description": "Comments",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
       "source": "Hacker News",
-      "date": "2026-12-06T20:29:13",
+      "date": "2026-12-06T22:59:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
           "publisher": "Hacker News",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          "url": "https://unseen-japan.com/karte-data-leak-japan-banks/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Style in body is now valid HTML",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "description": "Comments",
-      "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
       "source": "Hacker News",
-      "date": "2026-12-04T20:50:07",
+      "date": "2026-12-06T20:21:36",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Style in body is now valid HTML",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
           "publisher": "Hacker News",
-          "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "source": "Hacker News",
-      "date": "2026-12-02T21:29:11",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.00568"
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
         }
       ],
       "faculty_summary": "Comments"
