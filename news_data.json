@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:05:46.307113",
+  "generated_at": "2026-12-07T03:05:44.909814",
   "total_items": 10,
   "items": [
     {
@@ -45,6 +45,28 @@
           "title": "Making open-source models reliable research assistants for mathematicians",
           "publisher": "Hacker News",
           "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "description": "Comments",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Hacker News",
+      "date": "2026-12-07T01:58:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anonymous Lean proof of resolution of singularities",
+          "publisher": "Hacker News",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "description": "Comments",
-      "url": "https://raemond.com/enigma/",
-      "source": "Hacker News",
-      "date": "2026-12-06T21:36:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: German Enigma Machine Walkthrough",
-          "publisher": "Hacker News",
-          "url": "https://raemond.com/enigma/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I randomly started caring about coconut water",
       "description": "Comments",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "description": "Comments",
+      "url": "https://raemond.com/enigma/",
+      "source": "Hacker News",
+      "date": "2026-12-06T21:36:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: German Enigma Machine Walkthrough",
+          "publisher": "Hacker News",
+          "url": "https://raemond.com/enigma/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
       "description": "Comments",
       "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
@@ -199,28 +221,6 @@
           "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
           "publisher": "Hacker News",
           "url": "https://unseen-japan.com/karte-data-leak-japan-banks/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "description": "Comments",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News",
-      "date": "2026-12-06T20:21:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-          "publisher": "Hacker News",
-          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
         }
       ],
       "faculty_summary": "Comments"
