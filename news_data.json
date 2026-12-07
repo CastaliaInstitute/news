@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:05:14.452385",
+  "generated_at": "2026-12-07T14:05:42.465082",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Zhizhang Yuan, Gaorui Zhang, Jiajun Li, Hanwen Cao, Yang Yang",
         "source_excerpt": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI."
       },
-      "relevance_score": 0.13297463290136788,
+      "relevance_score": 0.1279246913546423,
       "sources": [
         {
           "title": "OwnPI: Your Own Principal Investigator",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08504539409719578,
+      "relevance_score": 0.08602103113535814,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -61,7 +61,7 @@
         "author": "Guang Yang, Fengchen Liu",
         "source_excerpt": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, a looped MoE, and block discrete diffusion. First, functional transfer is stronger for physical than for social forecasts and stronger for Behavior than for value dilemmas. Second, erasing rank-4 affordance subspaces impairs target decisions more than object recognition or control plans in all three decoders. Third, explicit decisions mediate 73.5-95.0% of the total forecast shift. Patching locates a sharp mid-layer transition in causal control. Cross-domain steering shifts forecasts in opposite directions under opposite rules. Holding the decision fixed nearly eliminates that shift. Fourth, on tasks matched for difficulty before scrambling, all four architectures retain progressively less accuracy from Recognition to Prediction when text order is disrupted."
       },
-      "relevance_score": 0.059263311678054174,
+      "relevance_score": 0.05627632956855828,
       "sources": [
         {
           "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
@@ -83,7 +83,7 @@
         "author": "Paolo Ceravolo, Samira Maghool, Sylvio Barbon Jr",
         "source_excerpt": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respects language inclusion, penalises overgeneralisation, and remains invariant under model-language equivalence. Under a geometric prior, LMP enables efficient exact computation for regular model languages. Evaluation on three heterogeneous real event logs shows that model rankings are largely stable under trace-prior variations and robust to log subsampling."
       },
-      "relevance_score": 0.024508752160563377,
+      "relevance_score": 0.023273465063761108,
       "sources": [
         {
           "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "The smooth 4D Poincar\u00e9 conjecture is false",
-      "description": "Comments",
-      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-      "source": "Hacker News",
-      "date": "2026-12-07T11:53:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The smooth 4D Poincar\u00e9 conjecture is false",
-          "publisher": "Hacker News",
-          "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
       "description": "Comments",
       "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
@@ -161,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "So all software is free as in money now?",
+      "title": "The smooth 4D Poincar\u00e9 conjecture is false",
       "description": "Comments",
-      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
       "source": "Hacker News",
-      "date": "2026-12-07T08:43:46",
+      "date": "2026-12-07T11:53:21",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +152,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "So all software is free as in money now?",
+          "title": "The smooth 4D Poincar\u00e9 conjecture is false",
           "publisher": "Hacker News",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+          "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "description": "Comments",
+      "url": "https://wasmdroid.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-07T09:06:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "publisher": "Hacker News",
+          "url": "https://wasmdroid.dev/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "title": "Z86_PC \u2013 Full PC Platform and FPGA SoC for Z86",
       "description": "Comments",
-      "url": "https://wasmdroid.dev/",
+      "url": "https://github.com/nand2mario/z86_pc",
       "source": "Hacker News",
-      "date": "2026-12-07T09:06:27",
+      "date": "2026-12-02T00:41:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "title": "Z86_PC \u2013 Full PC Platform and FPGA SoC for Z86",
           "publisher": "Hacker News",
-          "url": "https://wasmdroid.dev/"
+          "url": "https://github.com/nand2mario/z86_pc"
         }
       ],
       "faculty_summary": "Comments"
