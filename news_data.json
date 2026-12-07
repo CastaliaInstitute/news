@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-07T12:08:56.289008",
+  "generated_at": "2026-12-07T13:05:14.452385",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "description": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from...",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv",
+      "date": "2026-12-07T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Zhizhang Yuan, Gaorui Zhang, Jiajun Li, Hanwen Cao, Yang Yang",
+        "source_excerpt": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI."
+      },
+      "relevance_score": 0.13297463290136788,
+      "sources": [
+        {
+          "title": "OwnPI: Your Own Principal Investigator",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06341"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from..."
+    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -17,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08015726502502496,
+      "relevance_score": 0.08504539409719578,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,6 +48,50 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "description": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it d...",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv",
+      "date": "2026-12-07T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Guang Yang, Fengchen Liu",
+        "source_excerpt": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, a looped MoE, and block discrete diffusion. First, functional transfer is stronger for physical than for social forecasts and stronger for Behavior than for value dilemmas. Second, erasing rank-4 affordance subspaces impairs target decisions more than object recognition or control plans in all three decoders. Third, explicit decisions mediate 73.5-95.0% of the total forecast shift. Patching locates a sharp mid-layer transition in causal control. Cross-domain steering shifts forecasts in opposite directions under opposite rules. Holding the decision fixed nearly eliminates that shift. Fourth, on tasks matched for difficulty before scrambling, all four architectures retain progressively less accuracy from Recognition to Prediction when text order is disrupted."
+      },
+      "relevance_score": 0.059263311678054174,
+      "sources": [
+        {
+          "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06379"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it d..."
+    },
+    {
+      "type": "article",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "description": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of o...",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv",
+      "date": "2026-12-07T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Paolo Ceravolo, Samira Maghool, Sylvio Barbon Jr",
+        "source_excerpt": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respects language inclusion, penalises overgeneralisation, and remains invariant under model-language equivalence. Under a geometric prior, LMP enables efficient exact computation for regular model languages. Evaluation on three heterogeneous real event logs shows that model rankings are largely stable under trace-prior variations and robust to log subsampling."
+      },
+      "relevance_score": 0.024508752160563377,
+      "sources": [
+        {
+          "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06345"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of o..."
     },
     {
       "type": "article",
@@ -51,29 +117,7 @@
     },
     {
       "type": "article",
-      "title": "No Internet, No Problem: LoRA for an Off-Grid Alpine Hut",
-      "description": "Comments",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "source": "Hacker News",
-      "date": "2026-12-07T10:46:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "No Internet, No Problem: LoRA for an Off-Grid Alpine Hut",
-          "publisher": "Hacker News",
-          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The smooth 4D Poincar\u00e9 conjecture is apparently false",
+      "title": "The smooth 4D Poincar\u00e9 conjecture is false",
       "description": "Comments",
       "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
       "source": "Hacker News",
@@ -86,9 +130,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The smooth 4D Poincar\u00e9 conjecture is apparently false",
+          "title": "The smooth 4D Poincar\u00e9 conjecture is false",
           "publisher": "Hacker News",
           "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "description": "Comments",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "Hacker News",
+      "date": "2026-12-07T10:46:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "publisher": "Hacker News",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "So all software is free as in money now?",
+      "description": "Comments",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "source": "Hacker News",
+      "date": "2026-12-07T08:43:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "So all software is free as in money now?",
+          "publisher": "Hacker News",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
       "description": "Comments",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "url": "https://wasmdroid.dev/",
       "source": "Hacker News",
-      "date": "2026-12-07T03:31:52",
+      "date": "2026-12-07T09:06:27",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,97 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "FreeCAD 26.3 released, moving to three releases a year",
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
           "publisher": "Hacker News",
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-      "description": "Comments",
-      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-      "source": "Hacker News",
-      "date": "2026-12-04T14:40:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-          "publisher": "Hacker News",
-          "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "When your kids cut snowflakes this December, teach them prime factorization",
-      "description": "Comments",
-      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
-      "source": "Hacker News",
-      "date": "2026-12-02T02:10:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "When your kids cut snowflakes this December, teach them prime factorization",
-          "publisher": "Hacker News",
-          "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "source": "Hacker News",
-      "date": "2026-12-07T03:19:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "description": "Comments",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "Hacker News",
-      "date": "2026-12-06T20:29:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NSA weighing restrictions on AI-powered cryptography work",
-          "publisher": "Hacker News",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          "url": "https://wasmdroid.dev/"
         }
       ],
       "faculty_summary": "Comments"
