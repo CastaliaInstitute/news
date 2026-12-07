@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:07:03.062658",
+  "generated_at": "2026-12-07T11:06:52.009854",
   "total_items": 10,
   "items": [
     {
@@ -95,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Visited Links Are Purple",
+      "title": "Chess Openings",
       "description": "Comments",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "url": "https://chess-visualization.joshuadam.com/",
       "source": "Hacker News",
-      "date": "2026-12-04T13:40:08",
+      "date": "2026-12-03T11:34:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Visited Links Are Purple",
+          "title": "Chess Openings",
           "publisher": "Hacker News",
-          "url": "https://dbushell.com/2026/11/16/visited-links/"
+          "url": "https://chess-visualization.joshuadam.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Anonymous Lean proof of resolution of singularities",
+      "title": "Visited Links Are Purple",
       "description": "Comments",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
       "source": "Hacker News",
-      "date": "2026-12-07T01:58:58",
+      "date": "2026-12-04T13:40:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,31 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anonymous Lean proof of resolution of singularities",
+          "title": "Visited Links Are Purple",
           "publisher": "Hacker News",
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "description": "Comments",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "source": "Hacker News",
-      "date": "2026-12-07T03:41:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "publisher": "Hacker News",
-          "url": "https://chetaslua.github.io/pelican-ride/"
+          "url": "https://dbushell.com/2026/11/16/visited-links/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Chess Openings",
+      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
       "description": "Comments",
-      "url": "https://chess-visualization.joshuadam.com/",
+      "url": "https://chetaslua.github.io/pelican-ride/",
       "source": "Hacker News",
-      "date": "2026-12-03T11:34:14",
+      "date": "2026-12-07T03:41:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Chess Openings",
+          "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
           "publisher": "Hacker News",
-          "url": "https://chess-visualization.joshuadam.com/"
+          "url": "https://chetaslua.github.io/pelican-ride/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "description": "Comments",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Hacker News",
+      "date": "2026-12-07T01:58:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anonymous Lean proof of resolution of singularities",
+          "publisher": "Hacker News",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         }
       ],
       "faculty_summary": "Comments"
