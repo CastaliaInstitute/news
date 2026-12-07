@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:05:15.793732",
+  "generated_at": "2026-12-07T21:04:55.788620",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Zhizhang Yuan, Gaorui Zhang, Jiajun Li, Hanwen Cao, Yang Yang",
         "source_excerpt": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI."
       },
-      "relevance_score": 0.1236374199395202,
+      "relevance_score": 0.12207958698107618,
       "sources": [
         {
           "title": "OwnPI: Your Own Principal Investigator",
@@ -117,6 +117,50 @@
     },
     {
       "type": "article",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "date": "2026-12-07T18:46:09",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Thank You HN: Six Years of Mathematics",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50798828"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "description": "Comments",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News",
+      "date": "2026-12-07T19:49:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "publisher": "Hacker News",
+          "url": "https://cohere.com/blog/transcribe-2"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "They are vibecoding in the field",
       "description": "Comments",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
@@ -139,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "title": "Disruption with GitHub Actions",
       "description": "Comments",
-      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
       "source": "Hacker News",
-      "date": "2026-12-07T13:02:00",
+      "date": "2026-12-07T19:30:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,31 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "title": "Disruption with GitHub Actions",
           "publisher": "Hacker News",
-          "url": "https://www.int08h.com/post/p-256-obituary/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "GitHub needs collective moderation primitives",
-      "description": "Comments",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "source": "Hacker News",
-      "date": "2026-12-07T16:54:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "GitHub needs collective moderation primitives",
-          "publisher": "Hacker News",
-          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
+          "url": "https://www.githubstatus.com/incidents/53t083fsgv4t"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "Small acts of kindness matter more than you think (2023)",
           "publisher": "Hacker News",
           "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.07426",
-      "source": "Hacker News",
-      "date": "2026-12-07T16:26:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.07426"
         }
       ],
       "faculty_summary": "Comments"
