@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:05:20.772375",
+  "generated_at": "2026-12-08T22:03:57.021601",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0815902675031563,
+      "relevance_score": 0.07576839212270936,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "description": "Comments",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "date": "2026-12-08T19:57:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.04878217755384363,
+      "sources": [
+        {
+          "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+          "publisher": "Hacker News",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -39,7 +61,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.037457541392340456,
+      "relevance_score": 0.03756625626462888,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -48,6 +70,28 @@
         }
       ],
       "faculty_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "type": "article",
+      "title": "After the Lead Detonation in Iowa",
+      "description": "Comments",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "source": "Hacker News",
+      "date": "2026-12-08T20:58:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "After the Lead Detonation in Iowa",
+          "publisher": "Hacker News",
+          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -161,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Life has seven secrets but I can only remember one at a time",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
       "description": "Comments",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
       "source": "Hacker News",
-      "date": "2026-12-08T16:36:12",
+      "date": "2026-12-05T13:10:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Life has seven secrets but I can only remember one at a time",
+          "title": "Why did big pharmaceutical companies abandon antibiotics?",
           "publisher": "Hacker News",
-          "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Copilot Fusion",
-      "description": "Comments",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "Hacker News",
-      "date": "2026-12-08T17:50:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Copilot Fusion",
-          "publisher": "Hacker News",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tell HN: Ten years ago I asked HN for help",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "source": "Hacker News",
-      "date": "2026-12-08T08:17:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Ten years ago I asked HN for help",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50805617"
+          "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"
         }
       ],
       "faculty_summary": "Comments"
