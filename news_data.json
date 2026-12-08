@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:05:48.862793",
+  "generated_at": "2026-12-08T13:06:00.450007",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.15627149200435994,
+      "relevance_score": 0.15627149200435997,
       "sources": [
         {
           "title": "Ask HN: Is learning a waste of time?",
@@ -48,6 +48,50 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "HashiCorp Has Been Breached",
+      "description": "Comments",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News",
+      "date": "2026-12-08T12:57:15",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "HashiCorp Has Been Breached",
+          "publisher": "Hacker News",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "description": "Comments",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "source": "Hacker News",
+      "date": "2026-12-08T12:29:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "publisher": "Hacker News",
+          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -117,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-      "description": "Comments",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "source": "Hacker News",
-      "date": "2026-12-08T07:54:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-          "publisher": "Hacker News",
-          "url": "https://carol-lyh.github.io/Jeveration/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Nokia Composer in 512 Bytes",
       "description": "Comments",
       "url": "https://zserge.com/posts/nokia/",
@@ -161,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+      "description": "Comments",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "date": "2026-12-08T07:54:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+          "publisher": "Hacker News",
+          "url": "https://carol-lyh.github.io/Jeveration/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
       "description": "Comments",
       "url": "https://questdb.com/careers/core-database-engineer/",
@@ -177,50 +221,6 @@
           "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
           "publisher": "Hacker News",
           "url": "https://questdb.com/careers/core-database-engineer/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "description": "Comments",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "source": "Hacker News",
-      "date": "2026-12-08T01:43:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-          "publisher": "Hacker News",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "description": "Comments",
-      "url": "https://mrbruh.com/zoom/",
-      "source": "Hacker News",
-      "date": "2026-12-08T01:32:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Finding a zero-day RCE in Zoom's custom video codec",
-          "publisher": "Hacker News",
-          "url": "https://mrbruh.com/zoom/"
         }
       ],
       "faculty_summary": "Comments"
