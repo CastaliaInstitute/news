@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:05:56.308944",
+  "generated_at": "2026-12-08T19:05:05.980710",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08122503376404479,
+      "relevance_score": 0.08105809292121557,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -51,6 +51,28 @@
     },
     {
       "type": "article",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "description": "Comments",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "source": "Hacker News",
+      "date": "2026-12-08T18:09:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+          "publisher": "Hacker News",
+          "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Security Update Regarding HashiCorp CI Systems",
       "description": "Comments",
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
@@ -73,51 +95,7 @@
     },
     {
       "type": "article",
-      "title": "Updates to R2 Pricing in 2027",
-      "description": "Comments",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "source": "Hacker News",
-      "date": "2026-12-08T15:11:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Updates to R2 Pricing in 2027",
-          "publisher": "Hacker News",
-          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "description": "Comments",
-      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "source": "Hacker News",
-      "date": "2026-12-08T15:15:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Australia Post hacked, data of 5M customers accessed",
-          "publisher": "Hacker News",
-          "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Donald Knuth, Near the End",
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "description": "Comments",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
@@ -130,7 +108,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Donald Knuth, Near the End",
+          "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
           "publisher": "Hacker News",
           "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
         }
@@ -161,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Ten years ago I asked HN for help",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50805617",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "source": "Hacker News",
-      "date": "2026-12-08T08:17:34",
+      "date": "2026-12-08T17:50:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +152,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ten years ago I asked HN for help",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50805617"
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Plasma physics progress towards fusion energy",
+      "title": "Updates to R2 Pricing in 2027",
       "description": "Comments",
-      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
       "source": "Hacker News",
-      "date": "2026-12-08T16:04:57",
+      "date": "2026-12-08T15:11:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +174,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Plasma physics progress towards fusion energy",
+          "title": "Updates to R2 Pricing in 2027",
           "publisher": "Hacker News",
-          "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria"
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "description": "Comments",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "source": "Hacker News",
+      "date": "2026-12-08T12:29:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "publisher": "Hacker News",
+          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
         }
       ],
       "faculty_summary": "Comments"
