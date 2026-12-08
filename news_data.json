@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:05:25.904598",
+  "generated_at": "2026-12-08T11:04:51.419094",
   "total_items": 10,
   "items": [
     {
@@ -161,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
       "description": "Comments",
-      "url": "https://zhoujingyu.com/nedo/",
+      "url": "https://carol-lyh.github.io/Jeveration/",
       "source": "Hacker News",
-      "date": "2026-12-08T02:03:23",
+      "date": "2026-12-08T07:54:20",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +174,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
           "publisher": "Hacker News",
-          "url": "https://zhoujingyu.com/nedo/"
+          "url": "https://carol-lyh.github.io/Jeveration/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "description": "Comments",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "date": "2026-12-07T23:34:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
           "publisher": "Hacker News",
           "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-      "description": "Comments",
-      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
-      "source": "Hacker News",
-      "date": "2026-12-05T13:28:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-          "publisher": "Hacker News",
-          "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/"
         }
       ],
       "faculty_summary": "Comments"
