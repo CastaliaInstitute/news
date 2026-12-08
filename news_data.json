@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-08T15:05:08.118893",
+  "generated_at": "2026-12-08T16:05:54.980043",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Ask HN: Is learning a waste of time?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "source": "Hacker News",
-      "date": "2026-12-07T17:37:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.1578332906380708,
-      "sources": [
-        {
-          "title": "Ask HN: Is learning a waste of time?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50797973"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -39,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08200184701572184,
+      "relevance_score": 0.08049956574821074,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -73,11 +51,11 @@
     },
     {
       "type": "article",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "title": "Donald Knuth, Near the End",
       "description": "Comments",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
-      "date": "2026-12-08T12:29:24",
+      "date": "2026-12-08T14:48:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +64,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "title": "Donald Knuth, Near the End",
           "publisher": "Hacker News",
-          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Updates to R2 Pricing in 2027",
+      "description": "Comments",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "source": "Hacker News",
+      "date": "2026-12-08T15:11:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Updates to R2 Pricing in 2027",
+          "publisher": "Hacker News",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Australia Post Hacked",
+      "description": "Comments",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "source": "Hacker News",
+      "date": "2026-12-08T15:15:31",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Australia Post Hacked",
+          "publisher": "Hacker News",
+          "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "description": "Comments",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "source": "Hacker News",
+      "date": "2026-12-08T12:29:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "publisher": "Hacker News",
+          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "description": "Comments",
       "url": "https://superspl.at/scene/5a0f9818",
@@ -139,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "description": "Comments",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "source": "Hacker News",
+      "date": "2026-12-05T23:57:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+          "publisher": "Hacker News",
+          "url": "https://www.nature.com/articles/s43247-025-02904-y"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Thank You HN: Six Years of Mathematics",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50798828",
@@ -155,72 +221,6 @@
           "title": "Thank You HN: Six Years of Mathematics",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50798828"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-      "description": "Comments",
-      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
-      "source": "Hacker News",
-      "date": "2026-12-05T22:10:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-          "publisher": "Hacker News",
-          "url": "https://norsewanderer.com/blog/BlogDSK7.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "description": "Comments",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "source": "Hacker News",
-      "date": "2026-12-07T21:06:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-          "publisher": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
-      "description": "Comments",
-      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
-      "source": "Hacker News",
-      "date": "2026-12-05T16:35:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
-          "publisher": "Hacker News",
-          "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/"
         }
       ],
       "faculty_summary": "Comments"
