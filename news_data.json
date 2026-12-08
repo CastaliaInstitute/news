@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:04:51.419094",
+  "generated_at": "2026-12-08T12:05:48.862793",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.1614233279491263,
+      "relevance_score": 0.15627149200435994,
       "sources": [
         {
           "title": "Ask HN: Is learning a waste of time?",
@@ -117,6 +117,72 @@
     },
     {
       "type": "article",
+      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+      "description": "Comments",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "date": "2026-12-08T07:54:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+          "publisher": "Hacker News",
+          "url": "https://carol-lyh.github.io/Jeveration/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Nokia Composer in 512 Bytes",
+      "description": "Comments",
+      "url": "https://zserge.com/posts/nokia/",
+      "source": "Hacker News",
+      "date": "2026-12-06T11:42:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nokia Composer in 512 Bytes",
+          "publisher": "Hacker News",
+          "url": "https://zserge.com/posts/nokia/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "description": "Comments",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "source": "Hacker News",
+      "date": "2026-12-08T12:02:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+          "publisher": "Hacker News",
+          "url": "https://questdb.com/careers/core-database-engineer/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "description": "Comments",
       "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
@@ -155,72 +221,6 @@
           "title": "Finding a zero-day RCE in Zoom's custom video codec",
           "publisher": "Hacker News",
           "url": "https://mrbruh.com/zoom/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-      "description": "Comments",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "source": "Hacker News",
-      "date": "2026-12-08T07:54:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-          "publisher": "Hacker News",
-          "url": "https://carol-lyh.github.io/Jeveration/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "description": "Comments",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "source": "Hacker News",
-      "date": "2026-12-07T23:34:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "description": "Comments",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "source": "Hacker News",
-      "date": "2026-12-07T21:20:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-          "publisher": "Hacker News",
-          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
         }
       ],
       "faculty_summary": "Comments"
