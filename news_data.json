@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:05:13.693969",
+  "generated_at": "2026-12-08T10:05:25.904598",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.15975365037268127,
+      "relevance_score": 0.1614233279491263,
       "sources": [
         {
           "title": "Ask HN: Is learning a waste of time?",
@@ -48,6 +48,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Ten years ago I asked HN for help",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "date": "2026-12-08T08:17:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ten years ago I asked HN for help",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50805617"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50796504",
+      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
       "source": "Hacker News",
-      "date": "2026-12-07T15:39:06",
+      "date": "2026-12-05T13:28:06",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50796504"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "They are vibecoding in the field",
-      "description": "Comments",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "source": "Hacker News",
-      "date": "2026-12-07T17:00:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "They are vibecoding in the field",
-          "publisher": "Hacker News",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+          "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/"
         }
       ],
       "faculty_summary": "Comments"
