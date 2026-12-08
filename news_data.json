@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:05:05.980710",
+  "generated_at": "2026-12-08T20:05:25.754689",
   "total_items": 10,
   "items": [
     {
@@ -45,28 +45,6 @@
           "title": "Nano Banana 3",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "description": "Comments",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-      "source": "Hacker News",
-      "date": "2026-12-08T18:09:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-          "publisher": "Hacker News",
-          "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Vega",
+      "description": "Comments",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source": "Hacker News",
+      "date": "2026-12-08T19:19:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Vega",
+          "publisher": "Hacker News",
+          "url": "https://www.nianticspatial.com/blog/vega"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Updates to R2 Pricing in 2027",
       "description": "Comments",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "description": "Comments",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "source": "Hacker News",
+      "date": "2026-12-08T16:36:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Life has seven secrets but I can only remember one at a time",
+          "publisher": "Hacker News",
+          "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "description": "Comments",
       "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
@@ -199,28 +221,6 @@
           "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
           "publisher": "Hacker News",
           "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: I'm Burned Out",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "source": "Hacker News",
-      "date": "2026-12-08T14:25:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: I'm Burned Out",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50808749"
         }
       ],
       "faculty_summary": "Comments"
