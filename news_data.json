@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:05:11.359916",
+  "generated_at": "2026-12-08T08:05:58.950811",
   "total_items": 10,
   "items": [
     {
@@ -139,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "description": "Comments",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "source": "Hacker News",
-      "date": "2026-12-08T07:00:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-          "publisher": "Hacker News",
-          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
       "description": "Comments",
       "url": "https://zhoujingyu.com/nedo/",
@@ -205,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "They are vibecoding in the field",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
       "description": "Comments",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
       "source": "Hacker News",
-      "date": "2026-12-07T17:00:54",
+      "date": "2026-12-08T07:00:38",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "They are vibecoding in the field",
+          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
           "publisher": "Hacker News",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "description": "Comments",
+      "url": "https://est900.com/writeup",
+      "source": "Hacker News",
+      "date": "2026-12-05T19:27:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+          "publisher": "Hacker News",
+          "url": "https://est900.com/writeup"
         }
       ],
       "faculty_summary": "Comments"
