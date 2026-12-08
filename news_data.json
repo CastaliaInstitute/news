@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:05:25.754689",
+  "generated_at": "2026-12-08T21:05:20.772375",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08105809292121557,
+      "relevance_score": 0.0815902675031563,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "type": "article",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-08T18:00:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      "relevance_score": 0.037457541392340456,
+      "sources": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "faculty_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     },
     {
       "type": "article",
@@ -45,94 +67,6 @@
           "title": "Nano Banana 3",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "description": "Comments",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "source": "Hacker News",
-      "date": "2026-12-08T12:57:15",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Security Update Regarding HashiCorp CI Systems",
-          "publisher": "Hacker News",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "Hacker News",
-      "date": "2026-12-08T14:48:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-          "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "State of AI 2026 by OpenRouter",
-      "description": "Comments",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "Hacker News",
-      "date": "2026-12-08T17:00:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "State of AI 2026 by OpenRouter",
-          "publisher": "Hacker News",
-          "url": "https://openrouter.ai/state-of-ai/2026"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "description": "Comments",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "Hacker News",
-      "date": "2026-12-08T17:50:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "publisher": "Hacker News",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Updates to R2 Pricing in 2027",
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "description": "Comments",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
-      "date": "2026-12-08T15:11:58",
+      "date": "2026-12-08T14:48:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +108,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Updates to R2 Pricing in 2027",
+          "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
           "publisher": "Hacker News",
-          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "State of AI, 2026",
+      "description": "Comments",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "date": "2026-12-08T17:00:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "State of AI, 2026",
+          "publisher": "Hacker News",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The New Autodidacts",
+      "description": "Comments",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "source": "Hacker News",
+      "date": "2026-12-08T05:33:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The New Autodidacts",
+          "publisher": "Hacker News",
+          "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "title": "Copilot Fusion",
       "description": "Comments",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "source": "Hacker News",
-      "date": "2026-12-08T12:29:24",
+      "date": "2026-12-08T17:50:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "title": "Copilot Fusion",
           "publisher": "Hacker News",
-          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "date": "2026-12-08T08:17:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Ten years ago I asked HN for help",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50805617"
         }
       ],
       "faculty_summary": "Comments"
