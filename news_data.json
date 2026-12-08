@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:05:30.184354",
+  "generated_at": "2026-12-08T15:05:08.118893",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.1567446079879176,
+      "relevance_score": 0.1578332906380708,
       "sources": [
         {
           "title": "Ask HN: Is learning a waste of time?",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.07575018820750604,
+      "relevance_score": 0.08200184701572184,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -48,47 +48,6 @@
         }
       ],
       "faculty_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: 16th-research-lab-ai/actum-az-31b",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/16th-research-lab-ai/actum-az-31b",
-      "source": "Hugging Face",
-      "date": "2026-12-08T14:04:59.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "gguf",
-          "gemma4",
-          "image-text-to-text",
-          "actum",
-          "azerbaijani",
-          "russian",
-          "translation",
-          "text-editing",
-          "text-generation",
-          "conversational",
-          "az",
-          "ru",
-          "en",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.07572586114783583,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: 16th-research-lab-ai/actum-az-31b",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/16th-research-lab-ai/actum-az-31b"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
     },
     {
       "type": "article",
@@ -108,28 +67,6 @@
           "title": "HashiCorp Has Been Breached",
           "publisher": "Hacker News",
           "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ten years ago I asked HN for help",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "source": "Hacker News",
-      "date": "2026-12-08T08:17:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ten years ago I asked HN for help",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50805617"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "title": "Ten years ago I asked HN for help",
       "description": "Comments",
-      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "url": "https://news.ycombinator.com/item?id=50805617",
       "source": "Hacker News",
-      "date": "2026-12-05T22:10:00",
+      "date": "2026-12-08T08:17:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +108,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+          "title": "Ten years ago I asked HN for help",
           "publisher": "Hacker News",
-          "url": "https://norsewanderer.com/blog/BlogDSK7.html"
+          "url": "https://news.ycombinator.com/item?id=50805617"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "description": "Comments",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "source": "Hacker News",
+      "date": "2026-12-08T12:47:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+          "publisher": "Hacker News",
+          "url": "https://superspl.at/scene/5a0f9818"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "description": "Comments",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "source": "Hacker News",
+      "date": "2026-12-05T22:10:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+          "publisher": "Hacker News",
+          "url": "https://norsewanderer.com/blog/BlogDSK7.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "description": "Comments",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
@@ -224,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Nokia Composer in 512 Bytes",
+      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
       "description": "Comments",
-      "url": "https://zserge.com/posts/nokia/",
+      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
       "source": "Hacker News",
-      "date": "2026-12-06T11:42:08",
+      "date": "2026-12-05T16:35:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -237,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Nokia Composer in 512 Bytes",
+          "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
           "publisher": "Hacker News",
-          "url": "https://zserge.com/posts/nokia/"
+          "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/"
         }
       ],
       "faculty_summary": "Comments"
