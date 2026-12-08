@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:08:47.690111",
+  "generated_at": "2026-12-08T07:05:11.359916",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.15415883487448956,
+      "relevance_score": 0.15975365037268127,
       "sources": [
         {
           "title": "Ask HN: Is learning a waste of time?",
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "description": "Comments",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "source": "Hacker News",
+      "date": "2026-12-08T07:00:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "publisher": "Hacker News",
+          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
       "description": "Comments",
       "url": "https://zhoujingyu.com/nedo/",
@@ -155,28 +177,6 @@
           "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
           "publisher": "Hacker News",
           "url": "https://zhoujingyu.com/nedo/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-      "description": "Comments",
-      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
-      "source": "Hacker News",
-      "date": "2026-12-04T21:40:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-          "publisher": "Hacker News",
-          "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games"
         }
       ],
       "faculty_summary": "Comments"
