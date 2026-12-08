@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:04:49.881680",
+  "generated_at": "2026-12-08T18:05:56.308944",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08099300111800355,
+      "relevance_score": 0.08122503376404479,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -29,22 +29,22 @@
     },
     {
       "type": "article",
-      "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+      "title": "Nano Banana 3",
       "description": "Comments",
-      "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
-      "date": "2026-12-08T16:11:31",
+      "date": "2026-12-08T17:03:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.05581670392025245,
+      "relevance_score": 0.0,
       "sources": [
         {
-          "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+          "title": "Nano Banana 3",
           "publisher": "Hacker News",
-          "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Donald Knuth, Near the End",
-      "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "Hacker News",
-      "date": "2026-12-08T14:48:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Donald Knuth, Near the End",
-          "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Australia Post hacked, data of 5M customers accessed",
       "description": "Comments",
       "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
@@ -139,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "The Singularity",
+      "title": "Donald Knuth, Near the End",
       "description": "Comments",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
-      "date": "2026-12-08T16:16:49",
+      "date": "2026-12-08T14:48:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +130,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Singularity",
+          "title": "Donald Knuth, Near the End",
           "publisher": "Hacker News",
-          "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037"
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "State of AI 2026 by OpenRouter",
+      "description": "Comments",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "date": "2026-12-08T17:00:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "State of AI 2026 by OpenRouter",
+          "publisher": "Hacker News",
+          "url": "https://openrouter.ai/state-of-ai/2026"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "title": "Plasma physics progress towards fusion energy",
       "description": "Comments",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
       "source": "Hacker News",
-      "date": "2026-12-08T12:29:24",
+      "date": "2026-12-08T16:04:57",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+          "title": "Plasma physics progress towards fusion energy",
           "publisher": "Hacker News",
-          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+          "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "title": "Ask HN: I'm Burned Out",
       "description": "Comments",
-      "url": "https://superspl.at/scene/5a0f9818",
+      "url": "https://news.ycombinator.com/item?id=50808749",
       "source": "Hacker News",
-      "date": "2026-12-08T12:47:49",
+      "date": "2026-12-08T14:25:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+          "title": "Ask HN: I'm Burned Out",
           "publisher": "Hacker News",
-          "url": "https://superspl.at/scene/5a0f9818"
+          "url": "https://news.ycombinator.com/item?id=50808749"
         }
       ],
       "faculty_summary": "Comments"
