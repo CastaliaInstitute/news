@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:05:58.950811",
+  "generated_at": "2026-12-08T09:05:13.693969",
   "total_items": 10,
   "items": [
     {
@@ -51,11 +51,11 @@
     },
     {
       "type": "article",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "title": "Thank You HN: Six Years of Mathematics",
       "description": "Comments",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "Hacker News",
-      "date": "2026-12-08T01:43:08",
+      "date": "2026-12-07T18:46:09",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,9 +64,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "title": "Thank You HN: Six Years of Mathematics",
           "publisher": "Hacker News",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+          "url": "https://news.ycombinator.com/item?id=50798828"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Thank You HN: Six Years of Mathematics",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "source": "Hacker News",
-      "date": "2026-12-07T18:46:09",
+      "date": "2026-12-08T01:43:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Thank You HN: Six Years of Mathematics",
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50798828"
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "description": "Comments",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
-      "date": "2026-12-08T07:00:38",
+      "date": "2026-12-07T15:39:06",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
           "publisher": "Hacker News",
-          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
+          "url": "https://news.ycombinator.com/item?id=50796504"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "title": "They are vibecoding in the field",
       "description": "Comments",
-      "url": "https://est900.com/writeup",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
       "source": "Hacker News",
-      "date": "2026-12-05T19:27:44",
+      "date": "2026-12-07T17:00:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+          "title": "They are vibecoding in the field",
           "publisher": "Hacker News",
-          "url": "https://est900.com/writeup"
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
         }
       ],
       "faculty_summary": "Comments"
