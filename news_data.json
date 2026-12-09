@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:05:43.827609",
+  "generated_at": "2026-12-09T05:07:36.224283",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.04878217755384363,
+      "relevance_score": 0.049376181411248284,
       "sources": [
         {
           "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
       "description": "Comments",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
       "source": "Hacker News",
-      "date": "2026-12-05T13:10:58",
+      "date": "2026-12-06T09:43:25",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why did big pharmaceutical companies abandon antibiotics?",
+          "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
           "publisher": "Hacker News",
-          "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"
+          "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/"
         }
       ],
       "faculty_summary": "Comments"
