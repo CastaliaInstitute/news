@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:06:03.135126",
+  "generated_at": "2026-12-09T11:05:26.813119",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "Vladimir Ja\\'cimovi\\'c",
         "source_excerpt": "arXiv:2501.06934v2 Announce Type: replace \nAbstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations can prevent the loss of important structural information for certain ubiquitous types of data. However, further advances in hyperbolic ML require more principled mathematical approaches and adequate geometric methods. The present study aims at enhancing mathematical foundations of hyperbolic ML by combining group-theoretic and conformal-geometric arguments with optimization and statistical techniques. Precisely, we introduce the notion of the mean (barycenter) and the novel family of probability distributions on hyperbolic balls. We further propose efficient optimization algorithms for computation of the barycenter and for maximum likelihood estimation. One can build upon basic concepts presented here in order to design more demanding algorithms and implement hyperbolic deep learning pipelines."
       },
-      "relevance_score": 0.09413152219090344,
+      "relevance_score": 0.09545798978890718,
       "sources": [
         {
           "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
@@ -127,7 +127,7 @@
         "author": "Haolin Yu, Yanxiong Li",
         "source_excerpt": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection. The method leverages blueprint separable convolutions to reduce computational complexity, and a time-frequency recurrent neural network for adaptive denoising. The overall framework of the method is structured as a multi-scale convolutional recurrent neural network, which is enhanced by efficient spatial attention mechanism and contrast-aware channel attention module, and acquire local and global information from the input feature of log Mel-spectrogram. Multiple public datasets are adopted to create a diverse and representative dataset, and environmental corruption techniques are used to generate the noisy samples encountered in real-world scenarios. Results show that our method exceeds many state-of-the-art methods in accuracy, F1-score, and complexity under various signal-to-noise ratio conditions. The code is at https://github.com/fhfjsd1/ICD_MMSP."
       },
-      "relevance_score": 0.06653271110793292,
+      "relevance_score": 0.06722654122735365,
       "sources": [
         {
           "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
@@ -149,7 +149,7 @@
         "author": "Runguo Li, Zijia Wang, Minglei Wang, Aizierjiang Aiersilan, Liang He, Xi Xiao, Zixia Wang, Dezhen Lu, Qingpo Wu",
         "source_excerpt": "arXiv:2612.02142v1 Announce Type: cross \nAbstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one composition; on SD3.5-Medium tuned with DiffusionNFT, held-out CLIP diversity falls to 38% of the base model's. Rather than retrain with a new objective, as most existing remedies do, we ask where along the sampling path diversity is lost and whether the reward needs that loss. Switching the adapter off by noise level reveals a sharp asymmetry: the collapse happens in the first few high-noise steps, where the adapter steers every seed toward the same layout, while the reward added there is largely redundant, since later steps recover it from the base model's own composition. Training needs these steps; sampling does not. We therefore propose late activation: the base model composes the image and hands over to the adapter below a noise level {\\tau}, with no retraining and no extra network evaluations. It keeps 96% of NFT's reward gain with 25% higher CLIP diversity and 23% less drift, beats early stopping and velocity or LoRA-weight scaling at matched reward, matches annealed guidance at half its sampling time, and holds across three rewards and four RL methods. Paired with a stronger training tilt, it improves on default NFT in reward and diversity at once, over ten training seeds per arm. Our noise-level attribution also offers a simple diagnostic of where RL tuning gains reward and loses diversity."
       },
-      "relevance_score": 0.05344353159788974,
+      "relevance_score": 0.05251728682545318,
       "sources": [
         {
           "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
@@ -171,7 +171,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.04898683410159138,
+      "relevance_score": 0.04916191363220413,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -193,7 +193,7 @@
         "author": "Zhihan Liu, Miao Lu, Hao Hu, Wei Xiong, Han Zhong, Shenao Zhang, Sirui Zheng, Zhuoran Yang, Jose Blanchet, Zhaoran Wang",
         "source_excerpt": "arXiv:2305.18258v3 Announce Type: replace \nAbstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. Existing approaches rely on optimism for online RL and pessimism for offline RL, but they often involve constrained optimization or posterior sampling, which become computationally intractable under general function approximation. This paper introduces two novel frameworks: MEX (Maximize to Explore) for online RL and MAC (Maximin to Conserve) for offline RL that unify estimation and planning through a single unconstrained optimization objective. MEX balances exploration and exploitation by maximizing a weighted sum of estimated return and estimation accuracy, while MAC ensures conservative learning from offline data by optimizing a similar objective. Both avoid additional optimization loops and are suitable for deep learning implementations. Theoretically, we prove that MEX achieves a $\\widetilde{\\mathcal{O}}(\\sqrt{K})$ regret bound for the policies recommended over $K$ update rounds under general function approximation in Markov decision processes (MDPs). Extending MEX to two-player zero-sum Markov games, we also provide a similar sample efficiency guarantee. For offline RL, we establish that MAC attains global convergence at a rate of $\\widetilde{\\mathcal{O}}(1/\\sqrt{n})$ under a partial coverage assumption, where $n$ is the size of the offline dataset. Empirical results demonstrate that both MEX and MAC outperform existing baselines in various MuJoCo tasks with a stable margin. Furthermore, in an inventory-constrained dynamic pricing problem calibrated to retail sales data, MEX with a neural network demand model substantially reduces regret compared with certainty-equivalent, Thompson sampling, and confidence-set approaches."
       },
-      "relevance_score": 0.04073439416913707,
+      "relevance_score": 0.04116208329530926,
       "sources": [
         {
           "title": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
