@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:05:53.053339",
+  "generated_at": "2026-12-09T10:06:03.135126",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Ivan Y. Tyukin, Alexander N. Gorban, Muhammad H. Alkhudaydi, Qinghua Zhou",
         "source_excerpt": "arXiv:2104.12174v3 Announce Type: replace \nAbstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to successful implementation and exploitation of few-shot learning algorithms in practice. Classical statistical learning theories do not fully explain why few- or one-shot learning is at all possible since traditional generalisation bounds normally require large training and testing samples to be meaningful. This sharply contrasts with numerous examples of successful one- and few-shot learning systems and applications.\n  In this work we present mathematical foundations for a theory of one-shot and few-shot learning and reveal conditions specifying when such learning schemes are likely to succeed. Our theory is based on intrinsic properties of high-dimensional spaces. We show that if the ambient or latent decision space of a learning machine is sufficiently high-dimensional than a large class of objects in this space can indeed be easily learned from few examples provided that certain data non-concentration conditions are met."
       },
-      "relevance_score": 0.1584316912676612,
+      "relevance_score": 0.1565718783640949,
       "sources": [
         {
           "title": "Demystification of Few-shot and One-shot Learning",
@@ -58,7 +58,7 @@
         "author": "Vladimir Ja\\'cimovi\\'c",
         "source_excerpt": "arXiv:2501.06934v2 Announce Type: replace \nAbstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations can prevent the loss of important structural information for certain ubiquitous types of data. However, further advances in hyperbolic ML require more principled mathematical approaches and adequate geometric methods. The present study aims at enhancing mathematical foundations of hyperbolic ML by combining group-theoretic and conformal-geometric arguments with optimization and statistical techniques. Precisely, we introduce the notion of the mean (barycenter) and the novel family of probability distributions on hyperbolic balls. We further propose efficient optimization algorithms for computation of the barycenter and for maximum likelihood estimation. One can build upon basic concepts presented here in order to design more demanding algorithms and implement hyperbolic deep learning pipelines."
       },
-      "relevance_score": 0.09545798978890721,
+      "relevance_score": 0.09413152219090344,
       "sources": [
         {
           "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
@@ -127,7 +127,7 @@
         "author": "Haolin Yu, Yanxiong Li",
         "source_excerpt": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection. The method leverages blueprint separable convolutions to reduce computational complexity, and a time-frequency recurrent neural network for adaptive denoising. The overall framework of the method is structured as a multi-scale convolutional recurrent neural network, which is enhanced by efficient spatial attention mechanism and contrast-aware channel attention module, and acquire local and global information from the input feature of log Mel-spectrogram. Multiple public datasets are adopted to create a diverse and representative dataset, and environmental corruption techniques are used to generate the noisy samples encountered in real-world scenarios. Results show that our method exceeds many state-of-the-art methods in accuracy, F1-score, and complexity under various signal-to-noise ratio conditions. The code is at https://github.com/fhfjsd1/ICD_MMSP."
       },
-      "relevance_score": 0.06585992947822421,
+      "relevance_score": 0.06653271110793292,
       "sources": [
         {
           "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
