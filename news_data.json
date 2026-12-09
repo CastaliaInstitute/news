@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:05:40.072611",
+  "generated_at": "2026-12-09T02:06:07.797626",
   "total_items": 10,
   "items": [
     {
@@ -70,28 +70,6 @@
         }
       ],
       "faculty_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "type": "article",
-      "title": "After the Lead Detonation in Iowa",
-      "description": "Comments",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "source": "Hacker News",
-      "date": "2026-12-08T20:58:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "After the Lead Detonation in Iowa",
-          "publisher": "Hacker News",
-          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -183,9 +161,9 @@
     },
     {
       "type": "article",
-      "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
       "description": "Comments",
-      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
       "source": "Hacker News",
       "date": "2026-12-09T00:32:14",
       "metadata": {
@@ -196,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
+          "title": "GameStop exits its entire Bitcoin position at below purchase price",
           "publisher": "Hacker News",
-          "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
+          "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +199,28 @@
           "title": "The New Autodidacts",
           "publisher": "Hacker News",
           "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "After the Lead Detonation in Iowa",
+      "description": "Comments",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "source": "Hacker News",
+      "date": "2026-12-08T20:58:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "After the Lead Detonation in Iowa",
+          "publisher": "Hacker News",
+          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
         }
       ],
       "faculty_summary": "Comments"
