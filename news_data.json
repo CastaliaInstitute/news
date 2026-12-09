@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-09T05:07:36.224283",
+  "generated_at": "2026-12-09T06:07:49.965454",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Demystification of Few-shot and One-shot Learning",
+      "description": "arXiv:2104.12174v3 Announce Type: replace \nAbstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to successful implementation and exploitation of few-shot learning algorithms in practice. Classical statisti...",
+      "url": "https://arxiv.org/abs/2104.12174",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Ivan Y. Tyukin, Alexander N. Gorban, Muhammad H. Alkhudaydi, Qinghua Zhou",
+        "source_excerpt": "arXiv:2104.12174v3 Announce Type: replace \nAbstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to successful implementation and exploitation of few-shot learning algorithms in practice. Classical statistical learning theories do not fully explain why few- or one-shot learning is at all possible since traditional generalisation bounds normally require large training and testing samples to be meaningful. This sharply contrasts with numerous examples of successful one- and few-shot learning systems and applications.\n  In this work we present mathematical foundations for a theory of one-shot and few-shot learning and reveal conditions specifying when such learning schemes are likely to succeed. Our theory is based on intrinsic properties of high-dimensional spaces. We show that if the ambient or latent decision space of a learning machine is sufficiently high-dimensional than a large class of objects in this space can indeed be easily learned from few examples provided that certain data non-concentration conditions are met."
+      },
+      "relevance_score": 0.1582102034663977,
+      "sources": [
+        {
+          "title": "Demystification of Few-shot and One-shot Learning",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2104.12174"
+        }
+      ],
+      "faculty_summary": "arXiv:2104.12174v3 Announce Type: replace \nAbstract: Few-shot and one-shot learning have been the subject of active and intensive research in recent years, with mounting evidence pointing to successful implementation and exploitation of few-shot learning algorithms in practice. Classical statisti..."
+    },
+    {
+      "type": "article",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "description": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based mode...",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Lucas Zarzeczny",
+        "source_excerpt": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model to reduce severe failures while preserving successful completions at the same review cost? This study compares a constrained risk-sensitive distributional offline actor-critic (CRDO-AC) with soft actor-critic (SAC). The study collects all three candidate responses from each of the 2,048 synthetic cases. It then trains the controllers on two workflows. Based on the 1,024 cases that were held-out from the two workflows, the CRDO-AC averaged 44.0 severe failures across three seeds, compared with 52.3 for SAC. This is a 15.9% relative reduction. From a statistical point of view, the upper one-sided 95% bound on the paired failure-rate difference is -0.13 percentage points. Eligible completion rises from 40.55% to 42.09%, but the lower bound on the difference is -0.40 points. This is below the pre-specified zero-loss margin. In addition, overall disposition accuracy falls. The study also removed the CRDO-AC's explicit downside-tail component which yielded 42.7 severe failures. The full controller of supervisor clears the severe-failure criterion in this benchmark. However, preservation of completion and a benefit that can be attributable to the tail preference remains unestablished."
+      },
+      "relevance_score": 0.13914650035782752,
+      "sources": [
+        {
+          "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11820"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based mode..."
+    },
+    {
+      "type": "article",
+      "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
+      "description": "arXiv:2501.06934v2 Announce Type: replace \nAbstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations...",
+      "url": "https://arxiv.org/abs/2501.06934",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Vladimir Ja\\'cimovi\\'c",
+        "source_excerpt": "arXiv:2501.06934v2 Announce Type: replace \nAbstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations can prevent the loss of important structural information for certain ubiquitous types of data. However, further advances in hyperbolic ML require more principled mathematical approaches and adequate geometric methods. The present study aims at enhancing mathematical foundations of hyperbolic ML by combining group-theoretic and conformal-geometric arguments with optimization and statistical techniques. Precisely, we introduce the notion of the mean (barycenter) and the novel family of probability distributions on hyperbolic balls. We further propose efficient optimization algorithms for computation of the barycenter and for maximum likelihood estimation. One can build upon basic concepts presented here in order to design more demanding algorithms and implement hyperbolic deep learning pipelines."
+      },
+      "relevance_score": 0.09667675345308796,
+      "sources": [
+        {
+          "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2501.06934"
+        }
+      ],
+      "faculty_summary": "arXiv:2501.06934v2 Announce Type: replace \nAbstract: Embedding the data in hyperbolic spaces can preserve complex relationships in very few dimensions, thus enabling compact models and improving efficiency of machine learning (ML) algorithms. The underlying idea is that hyperbolic representations..."
+    },
     {
       "type": "article",
       "title": "The demand for frontier intelligence",
@@ -17,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.07576839212270936,
+      "relevance_score": 0.09298649344197311,
       "sources": [
         {
           "title": "The demand for frontier intelligence",
@@ -39,7 +105,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.049376181411248284,
+      "relevance_score": 0.0702365031868719,
       "sources": [
         {
           "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
@@ -48,6 +114,50 @@
         }
       ],
       "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+      "description": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection. The method leverages blueprint separable convolutions to reduce computational complexity, and a t...",
+      "url": "https://arxiv.org/abs/2508.19308",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Haolin Yu, Yanxiong Li",
+        "source_excerpt": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection. The method leverages blueprint separable convolutions to reduce computational complexity, and a time-frequency recurrent neural network for adaptive denoising. The overall framework of the method is structured as a multi-scale convolutional recurrent neural network, which is enhanced by efficient spatial attention mechanism and contrast-aware channel attention module, and acquire local and global information from the input feature of log Mel-spectrogram. Multiple public datasets are adopted to create a diverse and representative dataset, and environmental corruption techniques are used to generate the noisy samples encountered in real-world scenarios. Results show that our method exceeds many state-of-the-art methods in accuracy, F1-score, and complexity under various signal-to-noise ratio conditions. The code is at https://github.com/fhfjsd1/ICD_MMSP."
+      },
+      "relevance_score": 0.0679425407669406,
+      "sources": [
+        {
+          "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2508.19308"
+        }
+      ],
+      "faculty_summary": "arXiv:2508.19308v1 Announce Type: cross \nAbstract: Infant cry detection is a crucial component of baby care system. In this paper, we propose a lightweight and robust method for infant cry detection. The method leverages blueprint separable convolutions to reduce computational complexity, and a t..."
+    },
+    {
+      "type": "article",
+      "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+      "description": "arXiv:2612.02142v1 Announce Type: cross \nAbstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one c...",
+      "url": "https://arxiv.org/abs/2612.02142",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Runguo Li, Zijia Wang, Minglei Wang, Aizierjiang Aiersilan, Liang He, Xi Xiao, Zixia Wang, Dezhen Lu, Qingpo Wu",
+        "source_excerpt": "arXiv:2612.02142v1 Announce Type: cross \nAbstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one composition; on SD3.5-Medium tuned with DiffusionNFT, held-out CLIP diversity falls to 38% of the base model's. Rather than retrain with a new objective, as most existing remedies do, we ask where along the sampling path diversity is lost and whether the reward needs that loss. Switching the adapter off by noise level reveals a sharp asymmetry: the collapse happens in the first few high-noise steps, where the adapter steers every seed toward the same layout, while the reward added there is largely redundant, since later steps recover it from the base model's own composition. Training needs these steps; sampling does not. We therefore propose late activation: the base model composes the image and hands over to the adapter below a noise level {\\tau}, with no retraining and no extra network evaluations. It keeps 96% of NFT's reward gain with 25% higher CLIP diversity and 23% less drift, beats early stopping and velocity or LoRA-weight scaling at matched reward, matches annealed guidance at half its sampling time, and holds across three rewards and four RL methods. Paired with a stronger training tilt, it improves on default NFT in reward and diversity at once, over ten training seeds per arm. Our noise-level attribution also offers a simple diagnostic of where RL tuning gains reward and loses diversity."
+      },
+      "relevance_score": 0.05442057952359415,
+      "sources": [
+        {
+          "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02142"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.02142v1 Announce Type: cross \nAbstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one c..."
     },
     {
       "type": "article",
@@ -61,7 +171,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03756625626462888,
+      "relevance_score": 0.04898683410159138,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -73,157 +183,47 @@
     },
     {
       "type": "article",
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "description": "Comments",
-      "url": "https://github.com/google/anneal",
-      "source": "Hacker News",
-      "date": "2026-12-09T03:30:24",
+      "title": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+      "description": "arXiv:2305.18258v3 Announce Type: replace \nAbstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. E...",
+      "url": "https://arxiv.org/abs/2305.18258",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Zhihan Liu, Miao Lu, Hao Hu, Wei Xiong, Han Zhong, Shenao Zhang, Sirui Zheng, Zhuoran Yang, Jose Blanchet, Zhaoran Wang",
+        "source_excerpt": "arXiv:2305.18258v3 Announce Type: replace \nAbstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. Existing approaches rely on optimism for online RL and pessimism for offline RL, but they often involve constrained optimization or posterior sampling, which become computationally intractable under general function approximation. This paper introduces two novel frameworks: MEX (Maximize to Explore) for online RL and MAC (Maximin to Conserve) for offline RL that unify estimation and planning through a single unconstrained optimization objective. MEX balances exploration and exploitation by maximizing a weighted sum of estimated return and estimation accuracy, while MAC ensures conservative learning from offline data by optimizing a similar objective. Both avoid additional optimization loops and are suitable for deep learning implementations. Theoretically, we prove that MEX achieves a $\\widetilde{\\mathcal{O}}(\\sqrt{K})$ regret bound for the policies recommended over $K$ update rounds under general function approximation in Markov decision processes (MDPs). Extending MEX to two-player zero-sum Markov games, we also provide a similar sample efficiency guarantee. For offline RL, we establish that MAC attains global convergence at a rate of $\\widetilde{\\mathcal{O}}(1/\\sqrt{n})$ under a partial coverage assumption, where $n$ is the size of the offline dataset. Empirical results demonstrate that both MEX and MAC outperform existing baselines in various MuJoCo tasks with a stable margin. Furthermore, in an inventory-constrained dynamic pricing problem calibrated to retail sales data, MEX with a neural network demand model substantially reduces regret compared with certainty-equivalent, Thompson sampling, and confidence-set approaches."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.04205949784668957,
       "sources": [
         {
-          "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-          "publisher": "Hacker News",
-          "url": "https://github.com/google/anneal"
+          "title": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2305.18258"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2305.18258v3 Announce Type: replace \nAbstract: A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. E..."
     },
     {
       "type": "article",
-      "title": "Nano Banana 3",
-      "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Hacker News",
-      "date": "2026-12-08T17:03:55",
+      "title": "Is your batch size the problem? Revisiting the Adam-SGD gap in language modeling",
+      "description": "arXiv:2506.12543v2 Announce Type: replace \nAbstract: Adam is often observed to significantly outperform Stochastic Gradient Descent~(SGD) on Transformer-based language models, a phenomenon that has puzzled optimization researchers for years and for which several explanations have been proposed. I...",
+      "url": "https://arxiv.org/abs/2506.12543",
+      "source": "arXiv",
+      "date": "2026-12-09T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Teodora Sre\\'ckovi\\'c, Jonas Geiping, Antonio Orvieto",
+        "source_excerpt": "arXiv:2506.12543v2 Announce Type: replace \nAbstract: Adam is often observed to significantly outperform Stochastic Gradient Descent~(SGD) on Transformer-based language models, a phenomenon that has puzzled optimization researchers for years and for which several explanations have been proposed. In this work, we revisit this ``optimizer gap'' by training over 1000 Transformer language models and studying how batch size, training budget, model scale, momentum, and gradient clipping affect rankings. The resulting picture is not a monolithic Adam-SGD separation: at a fixed token budget, SGD is inefficient compared to Adam when common batch size values are used; however, while Adam's performance is only marginally affected when reducing the batch size, well-tuned SGD quickly catches up in this regime, drastically shrinking the gap. Interestingly, SignSGD with momentum behaves similarly to Adam as the batch size varies. We revisit existing explanations for the optimizer gap, including heavy-tailed class imbalance, directional sharpness, and heterogeneity. These lenses describe important aspects of SGD failure, but do not explain why increasing stochasticity can shrink the Adam-SGD gap without performance deterioration. Motivated by this, we study SignSGD as the simplest algorithm that exhibits the relevant batch-size dependence. Combining intuition from stochastic differential equations with nonconvex bounds, we isolate a simple mechanism directly affecting convergence rates: signed methods have a batch-dependent mean update, whereas unclipped SGD's drift is unchanged by batch size."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.04039930201034208,
       "sources": [
         {
-          "title": "Nano Banana 3",
-          "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          "title": "Is your batch size the problem? Revisiting the Adam-SGD gap in language modeling",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2506.12543"
         }
       ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "description": "Comments",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "source": "Hacker News",
-      "date": "2026-12-05T07:26:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/paulmillr/status/2129049156719427881"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "Hacker News",
-      "date": "2026-12-08T14:48:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-          "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Vega",
-      "description": "Comments",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "source": "Hacker News",
-      "date": "2026-12-08T19:19:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Vega",
-          "publisher": "Hacker News",
-          "url": "https://www.nianticspatial.com/blog/vega"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "State of AI, 2026",
-      "description": "Comments",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "Hacker News",
-      "date": "2026-12-08T17:00:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "State of AI, 2026",
-          "publisher": "Hacker News",
-          "url": "https://openrouter.ai/state-of-ai/2026"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-      "description": "Comments",
-      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-      "source": "Hacker News",
-      "date": "2026-12-06T09:43:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-          "publisher": "Hacker News",
-          "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/"
-        }
-      ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2506.12543v2 Announce Type: replace \nAbstract: Adam is often observed to significantly outperform Stochastic Gradient Descent~(SGD) on Transformer-based language models, a phenomenon that has puzzled optimization researchers for years and for which several explanations have been proposed. I..."
     }
   ]
 }
