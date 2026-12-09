@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:04:53.731939",
+  "generated_at": "2026-12-09T00:08:51.303955",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.04976868364832812,
+      "relevance_score": 0.049376181411248284,
       "sources": [
         {
           "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
