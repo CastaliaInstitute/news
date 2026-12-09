@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:08:51.303955",
+  "generated_at": "2026-12-09T01:05:40.072611",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.049376181411248284,
+      "relevance_score": 0.04878217755384363,
       "sources": [
         {
           "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
+      "description": "Comments",
+      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "source": "Hacker News",
+      "date": "2026-12-09T00:32:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
+          "publisher": "Hacker News",
+          "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The New Autodidacts",
       "description": "Comments",
       "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
@@ -199,28 +221,6 @@
           "title": "The New Autodidacts",
           "publisher": "Hacker News",
           "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "description": "Comments",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "source": "Hacker News",
-      "date": "2026-12-05T13:10:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why did big pharmaceutical companies abandon antibiotics?",
-          "publisher": "Hacker News",
-          "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"
         }
       ],
       "faculty_summary": "Comments"
