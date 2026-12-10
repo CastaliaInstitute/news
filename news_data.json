@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:07:27.209081",
+  "generated_at": "2026-12-10T06:10:01.443702",
   "total_items": 10,
   "items": [
     {
@@ -114,6 +114,28 @@
     },
     {
       "type": "article",
+      "title": "Run iOS 27 as an App on Android",
+      "description": "Comments",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "Hacker News",
+      "date": "2026-12-10T04:39:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Run iOS 27 as an App on Android",
+          "publisher": "Hacker News",
+          "url": "https://github.com/tiann/iDroid"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The internet needs new locks. Don't let NSA pick them",
       "description": "Comments",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
@@ -158,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
       "description": "Comments",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
       "source": "Hacker News",
-      "date": "2026-12-10T00:10:33",
+      "date": "2026-12-08T13:18:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+          "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
           "publisher": "Hacker News",
-          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+          "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
           "publisher": "Hacker News",
           "url": "https://olo-desktop.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "description": "Comments",
-      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-      "source": "Hacker News",
-      "date": "2026-12-09T21:03:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": ".NET Framework flaw lets unauthenticated attackers run code",
-          "publisher": "Hacker News",
-          "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
         }
       ],
       "faculty_summary": "Comments"
