@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-10T06:10:01.443702",
+  "generated_at": "2026-12-10T07:08:07.380793",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+      "description": "arXiv:2612.13757v1 Announce Type: new \nAbstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable mach...",
+      "url": "https://arxiv.org/abs/2612.13757",
+      "source": "arXiv",
+      "date": "2026-12-10T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Abiodun M. Ikotun, Faustin Habyarimana, Absalom E. Ezugwu",
+        "source_excerpt": "arXiv:2612.13757v1 Announce Type: new \nAbstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine learning pipeline for predicting IPV using demographic, socioeconomic, and behavioural data. Data preprocessing involved Multiple Imputation by Chained Equations (MICE) to handle missing values and the Synthetic Minority Over-sampling Technique (SMOTE) to address class imbalance. Eight classification algorithms, namely Decision Tree, Random Forest, K-Nearest Neighbours (KNN), Logistic Regression, Artificial Neural Network (ANN), XGBoost, CatBoost, and LightGBM, were trained and optimized using GridSearchCV. Model performance was evaluated using standard metrics, receiver operating characteristic (ROC) curves, and confusion matrices. SHAP and LIME were employed to enhance model interpretability and identify influential IPV predictors. The results showed that ensemble models, particularly XGBoost, LightGBM, Random Forest, and CatBoost, achieved the strongest predictive performance, with accuracy reaching 73%. Previous IPV experiences, partners' drinking habits, and women's decision-making autonomy emerged as key predictors. These findings demonstrate the potential of combining machine learning and explainable AI to generate actionable insights for targeted interventions and evidence-based policymaking aimed at preventing IPV and improving women's well-being."
+      },
+      "relevance_score": 0.1282910639177114,
+      "sources": [
+        {
+          "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.13757"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.13757v1 Announce Type: new \nAbstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable mach..."
+    },
+    {
+      "type": "article",
+      "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
+      "description": "arXiv:2612.13761v1 Announce Type: new \nAbstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We intr...",
+      "url": "https://arxiv.org/abs/2612.13761",
+      "source": "arXiv",
+      "date": "2026-12-10T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Mahmoud Keshavarzi",
+        "source_excerpt": "arXiv:2612.13761v1 Announce Type: new \nAbstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history and continuously adapts that sample's contribution to the loss. All samples remain in training with strictly positive weights, and the method requires neither clean validation data nor an additional network. We compare Darwinian Training with six baselines including standard training, an approximately mean-matched random-weight control, Co-teaching, Generalized Cross Entropy (GCE), Meta-Weight-Net (MW-Net), and tilted empirical risk minimisation (TERM). We evaluate these methods on CIFAR-10, CIFAR-100, and Fashion-MNIST under 20-60% symmetric label noise, using a common backbone, five random seeds per setting, and paired statistical tests. Darwinian Training achieves the best mean rank among the six single-network methods and the highest final-epoch accuracy among all seven methods at every tested noise level on CIFAR-100. Averaged across the nine dataset-noise settings, its accuracy is 0.31 percentage points below that of the two-network Co-teaching method. Across 45 paired comparisons with single-network baselines, Darwinian Training is significantly better in 35 and significantly worse in one after false-discovery-rate correction. The resulting adaptive weights distinguish clean from corrupted examples, with the mean weight for clean examples being 1.5-10 times that for corrupted examples, whereas the corresponding ratio remains close to one for the random control. Component ablations suggest that historical cross-entropy loss is the strongest contributor to weight separation under the evaluated conditions."
+      },
+      "relevance_score": 0.11351118266653014,
+      "sources": [
+        {
+          "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.13761"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.13761v1 Announce Type: new \nAbstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We intr..."
+    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -14,7 +58,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.0684378483038777,
+      "relevance_score": 0.0893651292140561,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -36,7 +80,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03824717955113935,
+      "relevance_score": 0.04173515434759445,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -58,7 +102,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026088427394296797,
+      "relevance_score": 0.034852977997243566,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +124,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.023764091367831905,
+      "relevance_score": 0.03177210051179744,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -92,25 +136,25 @@
     },
     {
       "type": "article",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "description": "Comments",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "source": "Hacker News",
-      "date": "2026-12-10T02:39:35",
+      "title": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting",
+      "description": "arXiv:2612.13760v1 Announce Type: new \nAbstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal...",
+      "url": "https://arxiv.org/abs/2612.13760",
+      "source": "arXiv",
+      "date": "2026-12-10T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Xiaoyang Li, Wei Zhang, Guodong Long, Hua Wang, Quan Z. Sheng",
+        "source_excerpt": "arXiv:2612.13760v1 Announce Type: new \nAbstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal dynamics deviate from historical observations, making it difficult for predictive distributions to remain both accurate and calibrated. Recent conditional diffusion models address distribution shift by adapting conditioning mechanisms, denoising priors, or terminal distributions. Yet their standard supervised denoising objectives primarily specify what the model should fit and provide limited guidance on which shifted predictive modes to discourage. To address this issue, we rethink distribution shift in PTSF from a preference alignment perspective and propose SHAPE, a novel SHift-Aware PrEference alignment framework. By learning preference signals between ground-truth future time series and distribution-shifted alternatives, the framework optimizes a reference-anchored preference objective derived from direct preference optimization. It further decomposes the preference signal into patch-wise objectives to provide fine-grained guidance for mitigating temporally localized shifts. SHAPE requires only a pretrained conditional diffusion forecaster and introduces no additional candidate generation or pair construction at test time. Our extensive experiments on nine real-world multivariate forecasting benchmarks show that SHAPE achieves the best CRPS (continuous ranked probability score) on seven datasets, with particularly consistent gains under high-shift regimes."
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.02952332607008329,
       "sources": [
         {
-          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-          "publisher": "Hacker News",
-          "url": "https://github.com/facebookresearch/universal-brain"
+          "title": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.13760"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.13760v1 Announce Type: new \nAbstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal..."
     },
     {
       "type": "article",
@@ -136,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "description": "Comments",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "Hacker News",
+      "date": "2026-12-10T02:39:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "publisher": "Hacker News",
+          "url": "https://github.com/facebookresearch/universal-brain"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The internet needs new locks. Don't let NSA pick them",
       "description": "Comments",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
@@ -152,72 +218,6 @@
           "title": "The internet needs new locks. Don't let NSA pick them",
           "publisher": "Hacker News",
           "url": "https://soghoian.net/blog/internet-needs-new-locks/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "description": "Comments",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "source": "Hacker News",
-      "date": "2026-12-10T01:10:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-          "publisher": "Hacker News",
-          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "description": "Comments",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "source": "Hacker News",
-      "date": "2026-12-08T13:18:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-          "publisher": "Hacker News",
-          "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "description": "Comments",
-      "url": "https://olo-desktop.com/",
-      "source": "Hacker News",
-      "date": "2026-12-09T21:29:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-          "publisher": "Hacker News",
-          "url": "https://olo-desktop.com/"
         }
       ],
       "faculty_summary": "Comments"
