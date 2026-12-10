@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:05:46.394190",
+  "generated_at": "2026-12-10T21:05:40.279731",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Abiodun M. Ikotun, Faustin Habyarimana, Absalom E. Ezugwu",
         "source_excerpt": "arXiv:2612.13757v1 Announce Type: new \nAbstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine learning pipeline for predicting IPV using demographic, socioeconomic, and behavioural data. Data preprocessing involved Multiple Imputation by Chained Equations (MICE) to handle missing values and the Synthetic Minority Over-sampling Technique (SMOTE) to address class imbalance. Eight classification algorithms, namely Decision Tree, Random Forest, K-Nearest Neighbours (KNN), Logistic Regression, Artificial Neural Network (ANN), XGBoost, CatBoost, and LightGBM, were trained and optimized using GridSearchCV. Model performance was evaluated using standard metrics, receiver operating characteristic (ROC) curves, and confusion matrices. SHAP and LIME were employed to enhance model interpretability and identify influential IPV predictors. The results showed that ensemble models, particularly XGBoost, LightGBM, Random Forest, and CatBoost, achieved the strongest predictive performance, with accuracy reaching 73%. Previous IPV experiences, partners' drinking habits, and women's decision-making autonomy emerged as key predictors. These findings demonstrate the potential of combining machine learning and explainable AI to generate actionable insights for targeted interventions and evidence-based policymaking aimed at preventing IPV and improving women's well-being."
       },
-      "relevance_score": 0.1513656998319803,
+      "relevance_score": 0.15332611727624199,
       "sources": [
         {
           "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
@@ -36,7 +36,7 @@
         "author": "Mahmoud Keshavarzi",
         "source_excerpt": "arXiv:2612.13761v1 Announce Type: new \nAbstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history and continuously adapts that sample's contribution to the loss. All samples remain in training with strictly positive weights, and the method requires neither clean validation data nor an additional network. We compare Darwinian Training with six baselines including standard training, an approximately mean-matched random-weight control, Co-teaching, Generalized Cross Entropy (GCE), Meta-Weight-Net (MW-Net), and tilted empirical risk minimisation (TERM). We evaluate these methods on CIFAR-10, CIFAR-100, and Fashion-MNIST under 20-60% symmetric label noise, using a common backbone, five random seeds per setting, and paired statistical tests. Darwinian Training achieves the best mean rank among the six single-network methods and the highest final-epoch accuracy among all seven methods at every tested noise level on CIFAR-100. Averaged across the nine dataset-noise settings, its accuracy is 0.31 percentage points below that of the two-network Co-teaching method. Across 45 paired comparisons with single-network baselines, Darwinian Training is significantly better in 35 and significantly worse in one after false-discovery-rate correction. The resulting adaptive weights distinguish clean from corrupted examples, with the mean weight for clean examples being 1.5-10 times that for corrupted examples, whereas the corresponding ratio remains close to one for the random control. Component ablations suggest that historical cross-entropy loss is the strongest contributor to weight separation under the evaluated conditions."
       },
-      "relevance_score": 0.1371784542176848,
+      "relevance_score": 0.13143886828355725,
       "sources": [
         {
           "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.09415234578870596,
+      "relevance_score": 0.09377650031089647,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -124,7 +124,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.04788928239114941,
+      "relevance_score": 0.04807069671596546,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -146,7 +146,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.033248424963196174,
+      "relevance_score": 0.03338514817187486,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -212,7 +212,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.029622801348527895,
+      "relevance_score": 0.02984768818168895,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
