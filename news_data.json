@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:07:00.118061",
+  "generated_at": "2026-12-10T09:06:03.796871",
   "total_items": 10,
   "items": [
     {
@@ -102,7 +102,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.033723739822751904,
+      "relevance_score": 0.03357031207302984,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -146,7 +146,7 @@
         "author": "Xiaoyang Li, Wei Zhang, Guodong Long, Hua Wang, Quan Z. Sheng",
         "source_excerpt": "arXiv:2612.13760v1 Announce Type: new \nAbstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal dynamics deviate from historical observations, making it difficult for predictive distributions to remain both accurate and calibrated. Recent conditional diffusion models address distribution shift by adapting conditioning mechanisms, denoising priors, or terminal distributions. Yet their standard supervised denoising objectives primarily specify what the model should fit and provide limited guidance on which shifted predictive modes to discourage. To address this issue, we rethink distribution shift in PTSF from a preference alignment perspective and propose SHAPE, a novel SHift-Aware PrEference alignment framework. By learning preference signals between ground-truth future time series and distribution-shifted alternatives, the framework optimizes a reference-anchored preference objective derived from direct preference optimization. It further decomposes the preference signal into patch-wise objectives to provide fine-grained guidance for mitigating temporally localized shifts. SHAPE requires only a pretrained conditional diffusion forecaster and introduces no additional candidate generation or pair construction at test time. Our extensive experiments on nine real-world multivariate forecasting benchmarks show that SHAPE achieves the best CRPS (continuous ranked probability score) on seven datasets, with particularly consistent gains under high-shift regimes."
       },
-      "relevance_score": 0.02856676887606275,
+      "relevance_score": 0.028260939727995302,
       "sources": [
         {
           "title": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
       "description": "Comments",
-      "url": "https://github.com/facebookresearch/universal-brain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
       "source": "Hacker News",
-      "date": "2026-12-10T02:39:35",
+      "date": "2026-12-09T01:34:33",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
           "publisher": "Hacker News",
-          "url": "https://github.com/facebookresearch/universal-brain"
+          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
         }
       ],
       "faculty_summary": "Comments"
