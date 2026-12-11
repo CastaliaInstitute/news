@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:10:31.309673",
+  "generated_at": "2026-12-11T02:06:38.706750",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.09371366042575235,
+      "relevance_score": 0.09377650031089647,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -102,7 +102,7 @@
         "author": "Jerry Lin",
         "source_excerpt": "arXiv:2612.13894v1 Announce Type: new \nAbstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove."
       },
-      "relevance_score": 0.05646208952085798,
+      "relevance_score": 0.05551703536451778,
       "sources": [
         {
           "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
@@ -146,7 +146,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.03330713379702968,
+      "relevance_score": 0.03338514817187486,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -212,7 +212,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.029833711436499252,
+      "relevance_score": 0.02984768818168895,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
