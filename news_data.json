@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:06:24.773382",
+  "generated_at": "2026-12-11T06:09:46.590164",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06836408465376291,
+      "relevance_score": 0.06844010785560382,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026415006000626955,
+      "relevance_score": 0.026514178984527088,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.024217456166256868,
+      "relevance_score": 0.02423647736144224,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -89,6 +89,28 @@
         }
       ],
       "faculty_summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "type": "article",
+      "title": "Is your son an open source AI hacker?",
+      "description": "Comments",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "Hacker News",
+      "date": "2026-12-11T05:00:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Is your son an open source AI hacker?",
+          "publisher": "Hacker News",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -114,7 +136,7 @@
     },
     {
       "type": "article",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "title": "Pretraining data can play a large role in misalignment",
       "description": "Comments",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "source": "Hacker News",
@@ -127,31 +149,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Pretraining Data Can Play a Large Role in Misalignment",
+          "title": "Pretraining data can play a large role in misalignment",
           "publisher": "Hacker News",
           "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "description": "Comments",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "source": "Hacker News",
-      "date": "2026-12-11T02:39:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Attention really is all you need",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "description": "Comments",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News",
-      "date": "2026-12-10T20:01:47",
+      "date": "2026-12-11T02:39:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Attention really is all you need",
+          "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
           "publisher": "Hacker News",
-          "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
         }
       ],
       "faculty_summary": "Comments"
