@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:07:02.451670",
+  "generated_at": "2026-12-11T08:06:24.665945",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.07516598814005104,
+      "relevance_score": 0.07519983947350134,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -83,7 +83,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03274102177618792,
+      "relevance_score": 0.03281789662895996,
       "sources": [
         {
           "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.028591550177342134,
+      "relevance_score": 0.028632504357237014,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -152,7 +152,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.027054987462501037,
+      "relevance_score": 0.027063647969160363,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -174,7 +174,7 @@
         "author": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
         "source_excerpt": "arXiv:2612.15841v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods."
       },
-      "relevance_score": 0.02637222927332456,
+      "relevance_score": 0.025991572201172323,
       "sources": [
         {
           "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
