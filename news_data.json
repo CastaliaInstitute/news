@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:05:48.313248",
+  "generated_at": "2026-12-11T22:05:41.274160",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Dmitry A. Novikov",
         "source_excerpt": "arXiv:2612.15778v1 Announce Type: new \nAbstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the same actions under constant external conditions and an unchanging goal. It systematizes more than thirty models of learning curves proposed over the past century in psychology, cybernetics, control theory, and machine learning. The core of the book is a general mathematical model of activity and experience formation, within which these approaches turn out to be special cases of a single construction: the shape of the learning curve is determined by the probability distribution of the states of the uncertainty factor, by the probabilities of mastering and forgetting, and by the structure of interaction among the components of activity. Exponential, logistic, and power-law curves are obtained as special cases of this model; problems of optimal learning and models of fatigue, rest, and self-reflection are presented. A separate chapter addresses learning curves in machine learning: the three distinct meanings of this notion, scaling laws, nonmonotonic curves, and the problem of choosing the training distribution. The book concludes with a computational experiment that measures the distinguishability of the mechanisms generating learning curves and quantitatively separates the contributions of the environment and the learner to the shape of the curve. The book is intended for researchers, university teachers, doctoral candidates, and students specializing in mathematical psychology, cybernetics, and machine learning."
       },
-      "relevance_score": 0.26489598693602956,
+      "relevance_score": 0.2697054685161326,
       "sources": [
         {
           "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.14802927764931276,
+      "relevance_score": 0.1536594862123151,
       "sources": [
         {
           "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.09674324330099474,
+      "relevance_score": 0.10036285549231974,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -83,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.09343169625164842,
+      "relevance_score": 0.09872236804766438,
       "sources": [
         {
           "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.06171470509992362,
+      "relevance_score": 0.059560379374935364,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -130,7 +130,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04471566087419581,
+      "relevance_score": 0.04722826640945842,
       "sources": [
         {
           "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
@@ -152,7 +152,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.03898688999115628,
+      "relevance_score": 0.04038532794685472,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -174,7 +174,7 @@
         "author": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
         "source_excerpt": "arXiv:2612.15841v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods."
       },
-      "relevance_score": 0.0369876608622476,
+      "relevance_score": 0.037681548557276415,
       "sources": [
         {
           "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
@@ -196,7 +196,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.03573960021045153,
+      "relevance_score": 0.03708263938696303,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -218,7 +218,7 @@
         "author": "Manuel G. Carvalho, Vasco Manquinho, Andreia P. Guerreiro",
         "source_excerpt": "arXiv:2612.15677v1 Announce Type: new \nAbstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these problems, particularly for highly constrained instances. However, when the number of Pareto-optimal solutions is high, computing the whole Pareto front may be undesirable due to the required computational effort, and the user may not be interested in analysing all optimal solutions.\n  In MOBO problems, it is difficult to define a strict order of preference among objective functions. However, it is often easier for users to define preferred points in the objective space that represent a trade-off between the different objectives. Hence, an alternative to enumerating the entire Pareto front is to find a good approximation to these user preferences. A strategy that has proven successful in the multi-objective optimisation field is incorporating quality indicators into the search for such approximations. In this work, we propose new SAT-based algorithms for MOBO problems where the goal is to find the best approximation to the user preferences. These new algorithms compute a set of solutions of limited size that minimises the IGD$^+$ indicator parameterised with user preferences. Moreover, our new algorithms are shown to find a solution set that approximates such user preferences, while being significantly faster to compute than state-of-the-art approaches that enumerate the Pareto front."
       },
-      "relevance_score": 0.03350627807375743,
+      "relevance_score": 0.03478067011782401,
       "sources": [
         {
           "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
