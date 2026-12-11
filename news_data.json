@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:05:27.512920",
+  "generated_at": "2026-12-11T16:06:22.885370",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Dmitry A. Novikov",
         "source_excerpt": "arXiv:2612.15778v1 Announce Type: new \nAbstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the same actions under constant external conditions and an unchanging goal. It systematizes more than thirty models of learning curves proposed over the past century in psychology, cybernetics, control theory, and machine learning. The core of the book is a general mathematical model of activity and experience formation, within which these approaches turn out to be special cases of a single construction: the shape of the learning curve is determined by the probability distribution of the states of the uncertainty factor, by the probabilities of mastering and forgetting, and by the structure of interaction among the components of activity. Exponential, logistic, and power-law curves are obtained as special cases of this model; problems of optimal learning and models of fatigue, rest, and self-reflection are presented. A separate chapter addresses learning curves in machine learning: the three distinct meanings of this notion, scaling laws, nonmonotonic curves, and the problem of choosing the training distribution. The book concludes with a computational experiment that measures the distinguishability of the mechanisms generating learning curves and quantitatively separates the contributions of the environment and the learner to the shape of the curve. The book is intended for researchers, university teachers, doctoral candidates, and students specializing in mathematical psychology, cybernetics, and machine learning."
       },
-      "relevance_score": 0.2816653970398466,
+      "relevance_score": 0.27652940820611976,
       "sources": [
         {
           "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.09943718879962073,
+      "relevance_score": 0.0976930201120073,
       "sources": [
         {
           "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
@@ -48,28 +48,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.15632v1 Announce Type: new \nAbstract: Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\\le 2$-hop) supervision ..."
-    },
-    {
-      "type": "article",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "description": "Comments",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "source": "Hacker News",
-      "date": "2026-12-11T01:58:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.09816466822919377,
-      "sources": [
-        {
-          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -95,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "description": "Comments",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "source": "Hacker News",
+      "date": "2026-12-11T01:58:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.08905789479424749,
+      "sources": [
+        {
+          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.055575995910137684,
+      "relevance_score": 0.05985288137109692,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -130,7 +130,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04500201451731508,
+      "relevance_score": 0.042381724741984754,
       "sources": [
         {
           "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
@@ -174,7 +174,7 @@
         "author": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
         "source_excerpt": "arXiv:2612.15841v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods."
       },
-      "relevance_score": 0.03486740102334504,
+      "relevance_score": 0.03479329862034067,
       "sources": [
         {
           "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
