@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:05:21.469064",
+  "generated_at": "2026-12-12T23:04:56.332322",
   "total_items": 10,
   "items": [
     {
@@ -114,28 +114,6 @@
     },
     {
       "type": "article",
-      "title": "The abc conjecture [pdf]",
-      "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-12T18:11:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The abc conjecture [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I found re-used images in Alzheimer's papers",
       "description": "Comments",
       "url": "https://science.caseyhandmer.com/alzheimers/",
@@ -152,6 +130,28 @@
           "title": "I found re-used images in Alzheimer's papers",
           "publisher": "Hacker News",
           "url": "https://science.caseyhandmer.com/alzheimers/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The abc conjecture [pdf]",
+      "description": "Comments",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-12T18:11:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The abc conjecture [pdf]",
+          "publisher": "Hacker News",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
