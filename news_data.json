@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:05:55.123730",
+  "generated_at": "2026-12-12T06:06:32.418833",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06549118259018497,
+      "relevance_score": 0.06875823905597764,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.06423588376538605,
+      "relevance_score": 0.0641343638414936,
       "sources": [
         {
           "title": "Detecting unreported random number generation in scientific papers",
@@ -45,44 +45,6 @@
         }
       ],
       "faculty_summary": "Comments"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
-      "description": "Downloads: 3,166 | Likes: 1",
-      "url": "https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
-      "source": "Hugging Face",
-      "date": "2026-12-12T05:04:15.000Z",
-      "metadata": {
-        "downloads": 3166,
-        "likes": 1,
-        "tags": [
-          "gguf",
-          "llama-cpp",
-          "qwen4",
-          "talktoai",
-          "agent-zero",
-          "research",
-          "fine-tuned",
-          "text-generation",
-          "base_model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "base_model:quantized:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us",
-          "imatrix",
-          "conversational"
-        ]
-      },
-      "relevance_score": 0.05960129203434905,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF"
-        }
-      ],
-      "faculty_summary": "Downloads: 3,166 | Likes: 1"
     },
     {
       "type": "article",
@@ -96,7 +58,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03833075167118542,
+      "relevance_score": 0.03827017283636138,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -118,7 +80,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.023342165204305182,
+      "relevance_score": 0.02647435066330339,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -140,7 +102,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.02147901206274547,
+      "relevance_score": 0.02428630312900042,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -234,6 +196,28 @@
           "title": "Show HN: I built a retro game console for my kids",
           "publisher": "Hacker News",
           "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "How Diplomats See the World",
+      "description": "Comments",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "source": "Hacker News",
+      "date": "2026-12-12T01:09:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "How Diplomats See the World",
+          "publisher": "Hacker News",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
         }
       ],
       "faculty_summary": "Comments"
