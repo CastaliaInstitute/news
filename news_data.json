@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:05:36.466217",
+  "generated_at": "2026-12-12T14:05:57.068520",
   "total_items": 10,
   "items": [
     {
@@ -114,6 +114,50 @@
     },
     {
       "type": "article",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "description": "Comments",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "source": "Hacker News",
+      "date": "2026-12-12T10:14:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+          "publisher": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "description": "Comments",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "source": "Hacker News",
+      "date": "2026-12-11T14:46:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+          "publisher": "Hacker News",
+          "url": "https://engineersneedart.com/blog/phosphor/phosphor.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "GPT-6.3 Astra",
       "description": "Comments",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -174,50 +218,6 @@
           "title": "Notes on the TRACE Act",
           "publisher": "Hacker News",
           "url": "https://neilmacintyre.com/posts/trace-act/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "source": "Hacker News",
-      "date": "2026-12-12T10:14:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-          "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How Diplomats See the World",
-      "description": "Comments",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "source": "Hacker News",
-      "date": "2026-12-12T01:09:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How Diplomats See the World",
-          "publisher": "Hacker News",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
         }
       ],
       "faculty_summary": "Comments"
