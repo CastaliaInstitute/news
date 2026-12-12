@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-12T17:04:30.736808",
+  "generated_at": "2026-12-12T18:05:46.528380",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "A critical Home Assistant bug",
+      "description": "Comments",
+      "url": "https://lwn.net/Articles/1113166/",
+      "source": "Hacker News",
+      "date": "2026-12-12T17:04:55",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0739447119185541,
+      "sources": [
+        {
+          "title": "A critical Home Assistant bug",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/Articles/1113166/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -14,7 +36,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06519802945586997,
+      "relevance_score": 0.06538602355514611,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -36,7 +58,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.045270472363523426,
+      "relevance_score": 0.04540100670247222,
       "sources": [
         {
           "title": "Search smuggling: AI rigs its research to prove its point",
@@ -58,7 +80,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.0381591746809916,
+      "relevance_score": 0.03231450442637401,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -80,7 +102,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.023237680468792616,
+      "relevance_score": 0.023730901643326936,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -102,7 +124,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.021354601631457668,
+      "relevance_score": 0.021416176177998587,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -136,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "description": "Comments",
-      "url": "https://github.com/dadanobel/ptolemy",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "Hacker News",
-      "date": "2026-12-12T14:46:13",
+      "date": "2026-12-12T17:02:50",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,9 +171,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
           "publisher": "Hacker News",
-          "url": "https://github.com/dadanobel/ptolemy"
+          "url": "https://github.com/McFredward/TableTop-Beamer"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
       "description": "Comments",
-      "url": "https://github.com/plainprince/pwb",
+      "url": "https://github.com/dadanobel/ptolemy",
       "source": "Hacker News",
-      "date": "2026-12-12T10:35:10",
+      "date": "2026-12-12T14:46:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Building a Peer to Peer \"Internet\"",
+          "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
           "publisher": "Hacker News",
-          "url": "https://github.com/plainprince/pwb"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Where We Live, and Where We Don't",
-      "description": "Comments",
-      "url": "https://wherewelive.bogachev.fr/",
-      "source": "Hacker News",
-      "date": "2026-12-12T15:10:30",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Where We Live, and Where We Don't",
-          "publisher": "Hacker News",
-          "url": "https://wherewelive.bogachev.fr/"
+          "url": "https://github.com/dadanobel/ptolemy"
         }
       ],
       "faculty_summary": "Comments"
