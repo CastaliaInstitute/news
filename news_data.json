@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:05:41.908330",
+  "generated_at": "2026-12-12T17:04:30.736808",
   "total_items": 10,
   "items": [
     {
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "description": "Comments",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "source": "Hacker News",
+      "date": "2026-12-12T14:46:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+          "publisher": "Hacker News",
+          "url": "https://github.com/dadanobel/ptolemy"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "GPT-6.3 Astra",
       "description": "Comments",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -152,28 +174,6 @@
           "title": "GPT-6.3 Astra",
           "publisher": "Hacker News",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "description": "Comments",
-      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "source": "Hacker News",
-      "date": "2026-12-11T14:46:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-          "publisher": "Hacker News",
-          "url": "https://engineersneedart.com/blog/phosphor/phosphor.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Which UK city leaves you with the most money after rent?",
+      "title": "Where We Live, and Where We Don't",
       "description": "Comments",
-      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "url": "https://wherewelive.bogachev.fr/",
       "source": "Hacker News",
-      "date": "2026-12-12T12:44:34",
+      "date": "2026-12-12T15:10:30",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Which UK city leaves you with the most money after rent?",
+          "title": "Where We Live, and Where We Don't",
           "publisher": "Hacker News",
-          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026"
+          "url": "https://wherewelive.bogachev.fr/"
         }
       ],
       "faculty_summary": "Comments"
