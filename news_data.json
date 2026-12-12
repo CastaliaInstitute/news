@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:06:18.273986",
+  "generated_at": "2026-12-12T03:06:02.435606",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.12443461350715966,
+      "relevance_score": 0.10727831830293846,
       "sources": [
         {
           "title": "Detecting unreported random number generation in scientific papers",
@@ -61,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0944712137229748,
+      "relevance_score": 0.09604569756767312,
       "sources": [
         {
           "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
@@ -130,7 +130,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04467742037210992,
+      "relevance_score": 0.04371473232946548,
       "sources": [
         {
           "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
