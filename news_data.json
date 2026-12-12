@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:05:35.811132",
+  "generated_at": "2026-12-12T20:05:27.919754",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03819555034119927,
+      "relevance_score": 0.0381591746809916,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -102,7 +102,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.021416698751361596,
+      "relevance_score": 0.021317743645595154,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -114,7 +114,7 @@
     },
     {
       "type": "article",
-      "title": "OpenAI proves the abc conjecture [pdf]",
+      "title": "The abc conjecture [pdf]",
       "description": "Comments",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
@@ -127,7 +127,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenAI proves the abc conjecture [pdf]",
+          "title": "The abc conjecture [pdf]",
           "publisher": "Hacker News",
           "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
@@ -180,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "description": "Comments",
+      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+      "source": "Hacker News",
+      "date": "2026-12-12T19:23:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+          "publisher": "Hacker News",
+          "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "description": "Comments",
       "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
@@ -196,28 +218,6 @@
           "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
           "publisher": "Hacker News",
           "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "QEMU is wasting your time",
-      "description": "Comments",
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "source": "Hacker News",
-      "date": "2026-12-12T17:52:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "QEMU is wasting your time",
-          "publisher": "Hacker News",
-          "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
         }
       ],
       "faculty_summary": "Comments"
