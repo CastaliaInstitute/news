@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:05:57.068520",
+  "generated_at": "2026-12-12T15:05:36.333437",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.0381591746809916,
+      "relevance_score": 0.03834916505352299,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -180,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "What the Old Internet Was and Why It Was Better",
+      "description": "Comments",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "source": "Hacker News",
+      "date": "2026-12-12T11:29:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What the Old Internet Was and Why It Was Better",
+          "publisher": "Hacker News",
+          "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: Building a Peer to Peer \"Internet\"",
       "description": "Comments",
       "url": "https://github.com/plainprince/pwb",
@@ -196,28 +218,6 @@
           "title": "Show HN: Building a Peer to Peer \"Internet\"",
           "publisher": "Hacker News",
           "url": "https://github.com/plainprince/pwb"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Notes on the TRACE Act",
-      "description": "Comments",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "source": "Hacker News",
-      "date": "2026-12-12T05:16:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Notes on the TRACE Act",
-          "publisher": "Hacker News",
-          "url": "https://neilmacintyre.com/posts/trace-act/"
         }
       ],
       "faculty_summary": "Comments"
