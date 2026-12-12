@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-12T18:05:46.528380",
+  "generated_at": "2026-12-12T19:05:35.811132",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "A critical Home Assistant bug",
-      "description": "Comments",
-      "url": "https://lwn.net/Articles/1113166/",
-      "source": "Hacker News",
-      "date": "2026-12-12T17:04:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0739447119185541,
-      "sources": [
-        {
-          "title": "A critical Home Assistant bug",
-          "publisher": "Hacker News",
-          "url": "https://lwn.net/Articles/1113166/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -36,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06538602355514611,
+      "relevance_score": 0.06519802945586997,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -58,7 +36,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.04540100670247222,
+      "relevance_score": 0.045270472363523426,
       "sources": [
         {
           "title": "Search smuggling: AI rigs its research to prove its point",
@@ -80,7 +58,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03231450442637401,
+      "relevance_score": 0.03819555034119927,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -102,7 +80,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.023730901643326936,
+      "relevance_score": 0.023237680468792616,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -124,7 +102,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.021416176177998587,
+      "relevance_score": 0.021416698751361596,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -136,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "title": "OpenAI proves the abc conjecture [pdf]",
       "description": "Comments",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "date": "2026-12-12T10:14:16",
+      "date": "2026-12-12T18:11:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+          "title": "OpenAI proves the abc conjecture [pdf]",
           "publisher": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "GPT-6.3 Astra",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "description": "Comments",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "source": "Hacker News",
-      "date": "2026-12-11T18:57:48",
+      "date": "2026-12-12T17:42:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +171,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "GPT-6.3 Astra",
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
           "publisher": "Hacker News",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "description": "Comments",
-      "url": "https://github.com/dadanobel/ptolemy",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
       "source": "Hacker News",
-      "date": "2026-12-12T14:46:13",
+      "date": "2026-12-12T10:14:16",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+          "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
           "publisher": "Hacker News",
-          "url": "https://github.com/dadanobel/ptolemy"
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "QEMU is wasting your time",
+      "description": "Comments",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "source": "Hacker News",
+      "date": "2026-12-12T17:52:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "QEMU is wasting your time",
+          "publisher": "Hacker News",
+          "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
         }
       ],
       "faculty_summary": "Comments"
