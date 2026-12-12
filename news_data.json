@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:05:15.651570",
+  "generated_at": "2026-12-12T11:05:38.818118",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06549118259018497,
+      "relevance_score": 0.06554114107320837,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.045474024234278515,
+      "relevance_score": 0.04558374696217112,
       "sources": [
         {
           "title": "Search smuggling: AI rigs its research to prove its point",
@@ -102,7 +102,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.023342165204305182,
+      "relevance_score": 0.023401536250020463,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -124,7 +124,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.021450619386174433,
+      "relevance_score": 0.021462103697835754,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -180,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "description": "Comments",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "source": "Hacker News",
+      "date": "2026-12-12T10:20:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+          "publisher": "Hacker News",
+          "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Cosmopolitan v5.0",
       "description": "Comments",
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
@@ -196,28 +218,6 @@
           "title": "Cosmopolitan v5.0",
           "publisher": "Hacker News",
           "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: I built a retro game console for my kids",
-      "description": "Comments",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "source": "Hacker News",
-      "date": "2026-12-10T14:04:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: I built a retro game console for my kids",
-          "publisher": "Hacker News",
-          "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
         }
       ],
       "faculty_summary": "Comments"
