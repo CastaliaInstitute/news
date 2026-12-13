@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:07:28.562149",
+  "generated_at": "2026-12-13T19:05:14.452118",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06861072473162028,
+      "relevance_score": 0.06837530376518465,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "description": "Comments",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "Hacker News",
+      "date": "2026-12-13T14:26:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "publisher": "Hacker News",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "First Steps on a New Server",
       "description": "Comments",
       "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
@@ -180,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "title": "Disappearing White Christmas",
       "description": "Comments",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
       "source": "Hacker News",
-      "date": "2026-12-13T14:26:20",
+      "date": "2026-12-13T10:33:27",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "title": "Disappearing White Christmas",
           "publisher": "Hacker News",
-          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What are you optimistic about?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "source": "Hacker News",
-      "date": "2026-12-13T04:16:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are you optimistic about?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50872798"
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
         }
       ],
       "faculty_summary": "Comments"
