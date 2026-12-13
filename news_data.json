@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:06:28.398332",
+  "generated_at": "2026-12-13T18:07:28.562149",
   "total_items": 10,
   "items": [
     {
@@ -180,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: What are you optimistic about?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "source": "Hacker News",
-      "date": "2026-12-13T04:16:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are you optimistic about?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50872798"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
       "description": "Comments",
       "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
@@ -218,6 +196,28 @@
           "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
           "publisher": "Hacker News",
           "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What are you optimistic about?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "source": "Hacker News",
+      "date": "2026-12-13T04:16:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50872798"
         }
       ],
       "faculty_summary": "Comments"
