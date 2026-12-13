@@ -1,69 +1,7 @@
 {
-  "generated_at": "2026-12-13T21:06:01.273355",
+  "generated_at": "2026-12-13T22:07:19.808212",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: AlperKTS/KTS-Bilge-9B-Reasoning-FP8",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-FP8",
-      "source": "Hugging Face",
-      "date": "2026-12-13T21:04:36.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3",
-          "text-generation",
-          "fp8",
-          "compressed-tensors",
-          "vllm",
-          "turkish",
-          "t\u00fcrk\u00e7e",
-          "bilge",
-          "reasoning",
-          "instruct",
-          "chat",
-          "experimental",
-          "conversational",
-          "tr",
-          "en",
-          "dataset:MarulAI/Marul-SFT-TR",
-          "dataset:cisimcik/turkish-chat-max-25k",
-          "dataset:serhatkagans/turkish-chat-sft-v3",
-          "dataset:AlicanKiraz0/Turkce-Atlas-Instruct",
-          "dataset:AlicanKiraz0/Turkish-SFT-Dataset-v1.0",
-          "dataset:AlicanKiraz0/Turkish-CoT-Instruct-Dataset",
-          "dataset:erythropygia/ThinkingData-200K-Turkish",
-          "dataset:yeniguno/turkish-university-entrance-exam-questions",
-          "dataset:husnu/tquad2",
-          "dataset:cbarkinozer/LFM3-1.7B-Turkish-DPO-Constraint-Following-Dataset",
-          "dataset:malhajar/distilabel-intel-orca-dpo-pairs-tr",
-          "dataset:veripazari/Turkish-STEM-DPO-Dataset",
-          "dataset:malhajar/orca_dpo_pairs-tr",
-          "base_model:AlperKTS/KTS-Bilge-9B-Reasoning",
-          "base_model:quantized:AlperKTS/KTS-Bilge-9B-Reasoning",
-          "license:other",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.0937420478104523,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: AlperKTS/KTS-Bilge-9B-Reasoning-FP8",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-FP8"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -76,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06884022271514416,
+      "relevance_score": 0.06853304525338873,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -98,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03827017283636138,
+      "relevance_score": 0.03809940443833543,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -120,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026552963998270878,
+      "relevance_score": 0.02643447989462666,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -142,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.024347048528180298,
+      "relevance_score": 0.024238407616324602,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -220,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "description": "Comments",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "source": "Hacker News",
-      "date": "2026-12-10T15:54:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-          "publisher": "Hacker News",
-          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "description": "Comments",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
@@ -258,6 +174,50 @@
           "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
           "publisher": "Hacker News",
           "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "description": "Comments",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "source": "Hacker News",
+      "date": "2026-12-13T21:00:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "publisher": "Hacker News",
+          "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "description": "Comments",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "source": "Hacker News",
+      "date": "2026-12-10T15:54:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "publisher": "Hacker News",
+          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
         }
       ],
       "faculty_summary": "Comments"
