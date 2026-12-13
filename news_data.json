@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:07:02.292971",
+  "generated_at": "2026-12-13T10:06:37.303436",
   "total_items": 10,
   "items": [
     {
@@ -136,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "The extended Riemann hypothesis",
-      "description": "Comments",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "source": "Hacker News",
-      "date": "2026-12-12T22:48:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The extended Riemann hypothesis",
-          "publisher": "Hacker News",
-          "url": "https://math.mit.edu/~drew/erh/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Ask HN: What are you optimistic about?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50872798",
@@ -174,6 +152,28 @@
           "title": "Ask HN: What are you optimistic about?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50872798"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The extended Riemann hypothesis",
+      "description": "Comments",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "date": "2026-12-12T22:48:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The extended Riemann hypothesis",
+          "publisher": "Hacker News",
+          "url": "https://math.mit.edu/~drew/erh/"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Oxford Handbooks",
+      "title": "The abc conjecture [pdf]",
       "description": "Comments",
-      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "date": "2026-12-13T06:54:47",
+      "date": "2026-12-12T18:11:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Oxford Handbooks",
+          "title": "The abc conjecture [pdf]",
           "publisher": "Hacker News",
-          "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk"
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
