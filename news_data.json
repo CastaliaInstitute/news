@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:06:46.537813",
+  "generated_at": "2026-12-13T09:07:02.292971",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03813572312189055,
+      "relevance_score": 0.03809940443833543,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.02417822068039338,
+      "relevance_score": 0.02410862807568012,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -136,7 +136,7 @@
     },
     {
       "type": "article",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "title": "The extended Riemann hypothesis",
       "description": "Comments",
       "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
@@ -149,9 +149,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title": "The extended Riemann hypothesis",
           "publisher": "Hacker News",
           "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What are you optimistic about?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "source": "Hacker News",
+      "date": "2026-12-13T04:16:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50872798"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "The abc conjecture [pdf]",
+      "title": "Oxford Handbooks",
       "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
       "source": "Hacker News",
-      "date": "2026-12-12T18:11:14",
+      "date": "2026-12-13T06:54:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The abc conjecture [pdf]",
+          "title": "Oxford Handbooks",
           "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "description": "Comments",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "source": "Hacker News",
-      "date": "2026-12-13T01:03:29",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-          "publisher": "Hacker News",
-          "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+          "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk"
         }
       ],
       "faculty_summary": "Comments"
