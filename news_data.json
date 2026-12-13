@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:08:31.240237",
+  "generated_at": "2026-12-13T07:06:51.563869",
   "total_items": 10,
   "items": [
     {
@@ -92,6 +92,28 @@
     },
     {
       "type": "article",
+      "title": "Memory safe C and C++, checked at compile time",
+      "description": "Comments",
+      "url": "https://safe-c-project.github.io/",
+      "source": "Hacker News",
+      "date": "2026-12-13T05:21:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "publisher": "Hacker News",
+          "url": "https://safe-c-project.github.io/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "I found re-used images in Alzheimer's papers",
       "description": "Comments",
       "url": "https://science.caseyhandmer.com/alzheimers/",
@@ -130,28 +152,6 @@
           "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
           "publisher": "Hacker News",
           "url": "https://math.mit.edu/~drew/erh/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Memory safe C and C++, checked at compile time",
-      "description": "Comments",
-      "url": "https://safe-c-project.github.io/",
-      "source": "Hacker News",
-      "date": "2026-12-13T05:21:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Memory safe C and C++, checked at compile time",
-          "publisher": "Hacker News",
-          "url": "https://safe-c-project.github.io/"
         }
       ],
       "faculty_summary": "Comments"
