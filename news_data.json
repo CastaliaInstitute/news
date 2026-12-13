@@ -1,40 +1,7 @@
 {
-  "generated_at": "2026-12-13T12:08:20.383256",
+  "generated_at": "2026-12-13T13:08:41.365712",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: swdq/Qwen4-35B-A3B-Uncensored-ja-fixed-ft-agent-thinking",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/swdq/Qwen4-35B-A3B-Uncensored-ja-fixed-ft-agent-thinking",
-      "source": "Hugging Face",
-      "date": "2026-12-13T12:05:02.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "qwen4_moe",
-          "tool-calling",
-          "full-finetuning",
-          "text-generation",
-          "ja",
-          "dataset:swdq/Qwen4-JA-Concise-Agent-Thinking-SFT-384",
-          "base_model:soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed",
-          "base_model:finetune:soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed",
-          "license:other",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.07910256543556134,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: swdq/Qwen4-35B-A3B-Uncensored-ja-fixed-ft-agent-thinking",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/swdq/Qwen4-35B-A3B-Uncensored-ja-fixed-ft-agent-thinking"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -47,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06888196356921285,
+      "relevance_score": 0.06868763828046753,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -69,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03827017283636138,
+      "relevance_score": 0.03809940443833543,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -91,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026330679024032386,
+      "relevance_score": 0.0263562173465065,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -113,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.024216687292242172,
+      "relevance_score": 0.02413626755861889,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -141,6 +108,28 @@
           "title": "Ask HN: What are you optimistic about?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50872798"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Disappearing White Christmas",
+      "description": "Comments",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "source": "Hacker News",
+      "date": "2026-12-13T10:33:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Disappearing White Christmas",
+          "publisher": "Hacker News",
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
         }
       ],
       "faculty_summary": "Comments"
@@ -213,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
       "description": "Comments",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
       "source": "Hacker News",
-      "date": "2026-12-13T09:30:38",
+      "date": "2026-12-13T11:30:43",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -226,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ace Music V1 Flash: Local open weight text to song",
+          "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
           "publisher": "Hacker News",
-          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
         }
       ],
       "faculty_summary": "Comments"
