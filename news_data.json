@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:05:14.452118",
+  "generated_at": "2026-12-13T20:06:50.819841",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06837530376518465,
+      "relevance_score": 0.06843529489859905,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026213186795944057,
+      "relevance_score": 0.026308756470230402,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.02410862807568012,
+      "relevance_score": 0.02421404029606767,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -89,6 +89,50 @@
         }
       ],
       "faculty_summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "type": "article",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "description": "Comments",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "date": "2026-12-13T19:06:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "publisher": "Hacker News",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "description": "Comments",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "source": "Hacker News",
+      "date": "2026-12-13T18:56:23",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -108,6 +152,28 @@
           "title": "Apple's password reset is offline with error 503",
           "publisher": "Hacker News",
           "url": "https://iforgot.apple.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+      "description": "Comments",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "source": "Hacker News",
+      "date": "2026-12-10T15:54:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+          "publisher": "Hacker News",
+          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "title": "Consider the Lobster [pdf]",
       "description": "Comments",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
       "source": "Hacker News",
-      "date": "2026-12-13T14:26:20",
+      "date": "2026-12-13T18:50:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,75 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "title": "Consider the Lobster [pdf]",
           "publisher": "Hacker News",
-          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "First Steps on a New Server",
-      "description": "Comments",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "source": "Hacker News",
-      "date": "2026-12-13T14:28:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "First Steps on a New Server",
-          "publisher": "Hacker News",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
-      "description": "Comments",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "source": "Hacker News",
-      "date": "2026-12-13T11:30:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
-          "publisher": "Hacker News",
-          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Disappearing White Christmas",
-      "description": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "source": "Hacker News",
-      "date": "2026-12-13T10:33:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Disappearing White Christmas",
-          "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+          "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf"
         }
       ],
       "faculty_summary": "Comments"
