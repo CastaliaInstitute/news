@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:07:19.808212",
+  "generated_at": "2026-12-13T23:07:34.386360",
   "total_items": 10,
   "items": [
     {
@@ -136,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "source": "Hacker News",
-      "date": "2026-12-13T19:58:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are you working on? (December 2026)",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50880426"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "description": "Comments",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
@@ -174,6 +152,28 @@
           "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
           "publisher": "Hacker News",
           "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "source": "Hacker News",
+      "date": "2026-12-13T19:58:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50880426"
         }
       ],
       "faculty_summary": "Comments"
