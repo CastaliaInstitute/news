@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:07:11.019776",
+  "generated_at": "2026-12-13T06:08:31.240237",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06536561572396021,
+      "relevance_score": 0.0689451198190955,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -23,47 +23,6 @@
         }
       ],
       "faculty_summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: subham8247/gpt-oss-20b-sales-research-lora",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/subham8247/gpt-oss-20b-sales-research-lora",
-      "source": "Hugging Face",
-      "date": "2026-12-13T04:58:46.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "safetensors",
-          "lora",
-          "reinforcement-learning",
-          "grpo",
-          "agents",
-          "tool-use",
-          "halo",
-          "whitecircle-halo",
-          "gpt-oss",
-          "text-generation",
-          "conversational",
-          "en",
-          "dataset:subham8247/gtm-research-rl",
-          "dataset:subham8247/gtm-research-frozen-boards",
-          "base_model:unsloth/gpt-oss-20b-BF16",
-          "base_model:adapter:unsloth/gpt-oss-20b-BF16",
-          "license:apache-2.0",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.05875850129449649,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: subham8247/gpt-oss-20b-sales-research-lora",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/subham8247/gpt-oss-20b-sales-research-lora"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
     },
     {
       "type": "article",
@@ -77,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03819555034119927,
+      "relevance_score": 0.03813572312189055,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -99,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.023169963898293084,
+      "relevance_score": 0.026213186795944057,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -121,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.02136628918945868,
+      "relevance_score": 0.02417822068039338,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -177,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "The abc conjecture [pdf]",
+      "title": "Memory safe C and C++, checked at compile time",
       "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "url": "https://safe-c-project.github.io/",
       "source": "Hacker News",
-      "date": "2026-12-12T18:11:14",
+      "date": "2026-12-13T05:21:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -190,9 +149,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The abc conjecture [pdf]",
+          "title": "Memory safe C and C++, checked at compile time",
           "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          "url": "https://safe-c-project.github.io/"
         }
       ],
       "faculty_summary": "Comments"
@@ -215,6 +174,28 @@
           "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
           "publisher": "Hacker News",
           "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The abc conjecture [pdf]",
+      "description": "Comments",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-12T18:11:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The abc conjecture [pdf]",
+          "publisher": "Hacker News",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
