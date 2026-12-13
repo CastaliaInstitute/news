@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:06:01.126569",
+  "generated_at": "2026-12-13T04:05:53.845559",
   "total_items": 10,
   "items": [
     {
@@ -158,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "Installing PWA just became way easier",
-      "description": "Comments",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "source": "Hacker News",
-      "date": "2026-12-13T00:21:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Installing PWA just became way easier",
-          "publisher": "Hacker News",
-          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "description": "Comments",
       "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
@@ -196,6 +174,28 @@
           "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
           "publisher": "Hacker News",
           "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Installing PWA just became way easier",
+      "description": "Comments",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source": "Hacker News",
+      "date": "2026-12-13T00:21:40",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Installing PWA just became way easier",
+          "publisher": "Hacker News",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
         }
       ],
       "faculty_summary": "Comments"
