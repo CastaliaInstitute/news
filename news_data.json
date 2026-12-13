@@ -1,7 +1,69 @@
 {
-  "generated_at": "2026-12-13T20:06:50.819841",
+  "generated_at": "2026-12-13T21:06:01.273355",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: AlperKTS/KTS-Bilge-9B-Reasoning-FP8",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-FP8",
+      "source": "Hugging Face",
+      "date": "2026-12-13T21:04:36.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3",
+          "text-generation",
+          "fp8",
+          "compressed-tensors",
+          "vllm",
+          "turkish",
+          "t\u00fcrk\u00e7e",
+          "bilge",
+          "reasoning",
+          "instruct",
+          "chat",
+          "experimental",
+          "conversational",
+          "tr",
+          "en",
+          "dataset:MarulAI/Marul-SFT-TR",
+          "dataset:cisimcik/turkish-chat-max-25k",
+          "dataset:serhatkagans/turkish-chat-sft-v3",
+          "dataset:AlicanKiraz0/Turkce-Atlas-Instruct",
+          "dataset:AlicanKiraz0/Turkish-SFT-Dataset-v1.0",
+          "dataset:AlicanKiraz0/Turkish-CoT-Instruct-Dataset",
+          "dataset:erythropygia/ThinkingData-200K-Turkish",
+          "dataset:yeniguno/turkish-university-entrance-exam-questions",
+          "dataset:husnu/tquad2",
+          "dataset:cbarkinozer/LFM3-1.7B-Turkish-DPO-Constraint-Following-Dataset",
+          "dataset:malhajar/distilabel-intel-orca-dpo-pairs-tr",
+          "dataset:veripazari/Turkish-STEM-DPO-Dataset",
+          "dataset:malhajar/orca_dpo_pairs-tr",
+          "base_model:AlperKTS/KTS-Bilge-9B-Reasoning",
+          "base_model:quantized:AlperKTS/KTS-Bilge-9B-Reasoning",
+          "license:other",
+          "text-generation-inference",
+          "endpoints_compatible",
+          "region:us"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.0937420478104523,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: AlperKTS/KTS-Bilge-9B-Reasoning-FP8",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-FP8"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -14,7 +76,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06843529489859905,
+      "relevance_score": 0.06884022271514416,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -36,7 +98,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03809940443833543,
+      "relevance_score": 0.03827017283636138,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -58,7 +120,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026308756470230402,
+      "relevance_score": 0.026552963998270878,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +142,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.02421404029606767,
+      "relevance_score": 0.024347048528180298,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -89,6 +151,28 @@
         }
       ],
       "faculty_summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "type": "article",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "description": "Comments",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "date": "2026-12-13T19:39:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "publisher": "Hacker News",
+          "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -114,11 +198,11 @@
     },
     {
       "type": "article",
-      "title": "Google Fi adds Verizon as a second 5G network",
+      "title": "Ask HN: What are you working on? (December 2026)",
       "description": "Comments",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "Hacker News",
-      "date": "2026-12-13T18:56:23",
+      "date": "2026-12-13T19:58:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,38 +211,16 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google Fi adds Verizon as a second 5G network",
+          "title": "Ask HN: What are you working on? (December 2026)",
           "publisher": "Hacker News",
-          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+          "url": "https://news.ycombinator.com/item?id=50880426"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Apple's password reset is offline with error 503",
-      "description": "Comments",
-      "url": "https://iforgot.apple.com/",
-      "source": "Hacker News",
-      "date": "2026-12-13T12:37:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Apple's password reset is offline with error 503",
-          "publisher": "Hacker News",
-          "url": "https://iforgot.apple.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
       "description": "Comments",
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "Hacker News",
@@ -171,7 +233,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+          "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
           "publisher": "Hacker News",
           "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
         }
@@ -180,11 +242,11 @@
     },
     {
       "type": "article",
-      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "description": "Comments",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
       "source": "Hacker News",
-      "date": "2026-12-13T14:14:38",
+      "date": "2026-12-12T21:18:38",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +255,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
           "publisher": "Hacker News",
-          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Consider the Lobster [pdf]",
-      "description": "Comments",
-      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-13T18:50:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Consider the Lobster [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf"
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
         }
       ],
       "faculty_summary": "Comments"
