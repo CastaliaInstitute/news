@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:06:04.760007",
+  "generated_at": "2026-12-13T03:06:01.126569",
   "total_items": 10,
   "items": [
     {
@@ -180,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "description": "Comments",
-      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
       "source": "Hacker News",
-      "date": "2026-12-12T21:13:04",
+      "date": "2026-12-13T01:03:29",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
           "publisher": "Hacker News",
-          "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+          "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
         }
       ],
       "faculty_summary": "Comments"
