@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:05:53.835199",
+  "generated_at": "2026-12-13T15:05:33.362328",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06873372790722887,
+      "relevance_score": 0.06861072473162028,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026415006000626955,
+      "relevance_score": 0.026213186795944057,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.024147525194617814,
+      "relevance_score": 0.02410862807568012,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -92,11 +92,11 @@
     },
     {
       "type": "article",
-      "title": "Disappearing White Christmas",
+      "title": "First Steps on a New Server",
       "description": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
       "source": "Hacker News",
-      "date": "2026-12-13T10:33:27",
+      "date": "2026-12-13T14:28:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -105,9 +105,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Disappearing White Christmas",
+          "title": "First Steps on a New Server",
           "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: What are you optimistic about?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "source": "Hacker News",
-      "date": "2026-12-13T04:16:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are you optimistic about?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50872798"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
       "description": "Comments",
       "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
@@ -180,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
       "description": "Comments",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
       "source": "Hacker News",
-      "date": "2026-12-13T13:10:05",
+      "date": "2026-12-13T14:14:38",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +171,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+          "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
           "publisher": "Hacker News",
-          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Memory safe C and C++, checked at compile time",
+      "title": "Ask HN: What are you optimistic about?",
       "description": "Comments",
-      "url": "https://safe-c-project.github.io/",
+      "url": "https://news.ycombinator.com/item?id=50872798",
       "source": "Hacker News",
-      "date": "2026-12-13T05:21:47",
+      "date": "2026-12-13T04:16:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Memory safe C and C++, checked at compile time",
+          "title": "Ask HN: What are you optimistic about?",
           "publisher": "Hacker News",
-          "url": "https://safe-c-project.github.io/"
+          "url": "https://news.ycombinator.com/item?id=50872798"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Disappearing White Christmas",
+      "description": "Comments",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "source": "Hacker News",
+      "date": "2026-12-13T10:33:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Disappearing White Christmas",
+          "publisher": "Hacker News",
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
         }
       ],
       "faculty_summary": "Comments"
