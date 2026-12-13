@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:06:37.303436",
+  "generated_at": "2026-12-13T11:06:35.941999",
   "total_items": 10,
   "items": [
     {
@@ -114,28 +114,6 @@
     },
     {
       "type": "article",
-      "title": "I found re-used images in Alzheimer's papers",
-      "description": "Comments",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "source": "Hacker News",
-      "date": "2026-12-12T21:44:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I found re-used images in Alzheimer's papers",
-          "publisher": "Hacker News",
-          "url": "https://science.caseyhandmer.com/alzheimers/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Ask HN: What are you optimistic about?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50872798",
@@ -152,6 +130,28 @@
           "title": "Ask HN: What are you optimistic about?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50872798"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I found re-used images in Alzheimer's papers",
+      "description": "Comments",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "Hacker News",
+      "date": "2026-12-12T21:44:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I found re-used images in Alzheimer's papers",
+          "publisher": "Hacker News",
+          "url": "https://science.caseyhandmer.com/alzheimers/"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
       "description": "Comments",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hacker News",
-      "date": "2026-12-13T04:34:55",
+      "date": "2026-12-13T09:30:38",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +193,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "title": "Ace Music V1 Flash: Local open weight text to song",
           "publisher": "Hacker News",
-          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "The abc conjecture [pdf]",
+      "title": "The CertiRocq Verified Compiler",
       "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
       "source": "Hacker News",
-      "date": "2026-12-12T18:11:14",
+      "date": "2026-12-08T08:16:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The abc conjecture [pdf]",
+          "title": "The CertiRocq Verified Compiler",
           "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
         }
       ],
       "faculty_summary": "Comments"
