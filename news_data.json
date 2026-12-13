@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:04:56.332322",
+  "generated_at": "2026-12-13T00:10:53.094496",
   "total_items": 10,
   "items": [
     {
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "description": "Comments",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "date": "2026-12-12T22:48:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "publisher": "Hacker News",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The abc conjecture [pdf]",
       "description": "Comments",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
@@ -152,28 +174,6 @@
           "title": "The abc conjecture [pdf]",
           "publisher": "Hacker News",
           "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "description": "Comments",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-12T21:35:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "title": "Why JRR Tolkien never goes out of date",
       "description": "Comments",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
       "source": "Hacker News",
-      "date": "2026-12-12T17:02:50",
+      "date": "2026-12-12T23:24:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "title": "Why JRR Tolkien never goes out of date",
           "publisher": "Hacker News",
-          "url": "https://github.com/McFredward/TableTop-Beamer"
+          "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"
         }
       ],
       "faculty_summary": "Comments"
