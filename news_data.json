@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:11:35.119502",
+  "generated_at": "2026-12-14T01:14:29.519123",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06848735788641586,
+      "relevance_score": 0.06837530376518465,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026375561412525873,
+      "relevance_score": 0.0262322174105891,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.02422702245253801,
+      "relevance_score": 0.024199070375358022,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -114,6 +114,50 @@
     },
     {
       "type": "article",
+      "title": "Why I Am Leaving Canonical",
+      "description": "Comments",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "source": "Hacker News",
+      "date": "2026-12-13T23:31:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why I Am Leaving Canonical",
+          "publisher": "Hacker News",
+          "url": "https://vurt.org/articles/leaving-canonical/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "description": "Comments",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "source": "Hacker News",
+      "date": "2026-12-14T00:31:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+          "publisher": "Hacker News",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Ask HN: What are you working on? (December 2026)",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50880426",
@@ -130,28 +174,6 @@
           "title": "Ask HN: What are you working on? (December 2026)",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50880426"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "description": "Comments",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "source": "Hacker News",
-      "date": "2026-12-13T21:00:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Native macOS on OnePlus Pad 2 Pro",
-          "publisher": "Hacker News",
-          "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Google Fi adds Verizon as a second 5G network",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
       "description": "Comments",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
       "source": "Hacker News",
-      "date": "2026-12-13T18:56:23",
+      "date": "2026-12-13T21:00:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google Fi adds Verizon as a second 5G network",
+          "title": "Native macOS on OnePlus Pad 2 Pro",
           "publisher": "Hacker News",
-          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "description": "Comments",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "source": "Hacker News",
-      "date": "2026-12-10T15:54:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-          "publisher": "Hacker News",
-          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+          "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
         }
       ],
       "faculty_summary": "Comments"
