@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:14:29.519123",
+  "generated_at": "2026-12-14T02:07:40.739987",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06837530376518465,
+      "relevance_score": 0.06833954927904579,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -92,11 +92,11 @@
     },
     {
       "type": "article",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "description": "Comments",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
       "source": "Hacker News",
-      "date": "2026-12-13T19:39:58",
+      "date": "2026-12-14T00:31:21",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -105,9 +105,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
           "publisher": "Hacker News",
-          "url": "https://gravitylinux.org/blog/m4-release/"
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "description": "Comments",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
-      "date": "2026-12-14T00:31:21",
+      "date": "2026-12-13T19:39:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,9 +149,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
           "publisher": "Hacker News",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+          "url": "https://gravitylinux.org/blog/m4-release/"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
       "description": "Comments",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "url": "https://colo.to/vtv.html",
       "source": "Hacker News",
-      "date": "2026-12-13T21:00:41",
+      "date": "2026-12-14T00:45:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
           "publisher": "Hacker News",
-          "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+          "url": "https://colo.to/vtv.html"
         }
       ],
       "faculty_summary": "Comments"
