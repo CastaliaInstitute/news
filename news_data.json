@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:07:40.739987",
+  "generated_at": "2026-12-14T03:07:02.186208",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06833954927904579,
+      "relevance_score": 0.06843529489859905,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03809940443833543,
+      "relevance_score": 0.03828909722134179,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.0262322174105891,
+      "relevance_score": 0.02628955891138756,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.024199070375358022,
+      "relevance_score": 0.02421404029606767,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -114,7 +114,7 @@
     },
     {
       "type": "article",
-      "title": "Why I Am Leaving Canonical",
+      "title": "I\u2019m Leaving Canonical and planning to support open source software in Namibia",
       "description": "Comments",
       "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
@@ -127,7 +127,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why I Am Leaving Canonical",
+          "title": "I\u2019m Leaving Canonical and planning to support open source software in Namibia",
           "publisher": "Hacker News",
           "url": "https://vurt.org/articles/leaving-canonical/"
         }
@@ -152,6 +152,28 @@
           "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
           "publisher": "Hacker News",
           "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "description": "Comments",
+      "url": "https://colo.to/vtv.html",
+      "source": "Hacker News",
+      "date": "2026-12-14T00:45:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+          "publisher": "Hacker News",
+          "url": "https://colo.to/vtv.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
           "publisher": "Hacker News",
           "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "description": "Comments",
-      "url": "https://colo.to/vtv.html",
-      "source": "Hacker News",
-      "date": "2026-12-14T00:45:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-          "publisher": "Hacker News",
-          "url": "https://colo.to/vtv.html"
         }
       ],
       "faculty_summary": "Comments"
