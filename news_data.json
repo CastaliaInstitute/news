@@ -1,85 +1,7 @@
 {
-  "generated_at": "2026-12-14T05:05:52.678831",
+  "generated_at": "2026-12-14T06:10:03.469831",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: ChiTako/llm-jp-4.1-8b-thinking-rl-v4",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/ChiTako/llm-jp-4.1-8b-thinking-rl-v4",
-      "source": "Hugging Face",
-      "date": "2026-12-14T05:03:45.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "safetensors",
-          "llama",
-          "llm-jp",
-          "reinforcement-learning",
-          "agent",
-          "tool-use",
-          "opd",
-          "text-generation",
-          "conversational",
-          "ja",
-          "en",
-          "base_model:llm-jp/llm-jp-4.1-8b-thinking",
-          "base_model:finetune:llm-jp/llm-jp-4.1-8b-thinking",
-          "license:apache-2.0",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.08072664912661735,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: ChiTako/llm-jp-4.1-8b-thinking-rl-v4",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/ChiTako/llm-jp-4.1-8b-thinking-rl-v4"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: ChiTako/llm-jp-4.1-8b-thinking-rl-m11-della-synergy",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/ChiTako/llm-jp-4.1-8b-thinking-rl-m11-della-synergy",
-      "source": "Hugging Face",
-      "date": "2026-12-14T05:03:46.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "safetensors",
-          "llama",
-          "llm-jp",
-          "reinforcement-learning",
-          "model-merging",
-          "della",
-          "synergy-3way",
-          "agent",
-          "tool-use",
-          "text-generation",
-          "conversational",
-          "ja",
-          "en",
-          "base_model:llm-jp/llm-jp-4.1-8b-thinking",
-          "base_model:finetune:llm-jp/llm-jp-4.1-8b-thinking",
-          "license:apache-2.0",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.07066407255383758,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: ChiTako/llm-jp-4.1-8b-thinking-rl-m11-della-synergy",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/ChiTako/llm-jp-4.1-8b-thinking-rl-m11-della-synergy"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "How much water and electricity does AI use?",
@@ -92,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06890529331190826,
+      "relevance_score": 0.06824963134104825,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -114,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03857226364570629,
+      "relevance_score": 0.03824230085474237,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -136,7 +58,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.02648398293637888,
+      "relevance_score": 0.026190618840604477,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -158,7 +80,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.024393114855345434,
+      "relevance_score": 0.0241212670794371,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -252,6 +174,50 @@
           "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
           "publisher": "Hacker News",
           "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "source": "Hacker News",
+      "date": "2026-12-13T19:58:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50880426"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "High Disruption WhatsApp Business API",
+      "description": "Comments",
+      "url": "https://metastatus.com/whatsapp-business-api",
+      "source": "Hacker News",
+      "date": "2026-12-14T05:34:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "High Disruption WhatsApp Business API",
+          "publisher": "Hacker News",
+          "url": "https://metastatus.com/whatsapp-business-api"
         }
       ],
       "faculty_summary": "Comments"
