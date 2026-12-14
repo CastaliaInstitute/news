@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:05:49.858724",
+  "generated_at": "2026-12-14T14:06:09.745934",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Romulo M. Silva, Alvaro L. G. A. Coutinho",
         "source_excerpt": "arXiv:2612.17513v1 Announce Type: new \nAbstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity they demand and the norms in which they are optimal. Replacing the fixed basis with a neural network makes the approximation nonlinear in its parameters, so the linear solve gives way to optimization. A PINN then appears as discrete least squares with a neural trial space, and several of its known difficulties, among them the sensitivity to loss weights and the gap between a small residual and a small error, are traced to properties of the classical least-squares method. The final part moves from learning one solution to learning the solution operator, covering DeepONet, the Fourier neural operator and physics-informed neural operators, and relates each to a classical basis expansion. A worked example, check questions with answers, and a list of open-source codes and benchmark datasets complete the text."
       },
-      "relevance_score": 0.17469059166056183,
+      "relevance_score": 0.17462239825303244,
       "sources": [
         {
           "title": "Physics-Based Machine Learning: Lecture Notes",
@@ -39,7 +39,7 @@
           "cognitive science"
         ]
       },
-      "relevance_score": 0.10182440234166623,
+      "relevance_score": 0.09967005118023979,
       "sources": [
         {
           "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.09799822785424189,
+      "relevance_score": 0.098247197192094,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -86,7 +86,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08784806344066612,
+      "relevance_score": 0.0897228465269361,
       "sources": [
         {
           "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
@@ -108,7 +108,7 @@
         "author": "Ravindranath Sedidi, Charles Nicholas, Ajinkya Borle",
         "source_excerpt": "arXiv:2612.17564v1 Announce Type: new \nAbstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition (SVD), K-Means clustering, and Random Forest classification. Experiments used n=80 trials per condition, with all five primary conditions additionally replicated at n=121; the SVD 16-bit condition has about 80% statistical power for effect size d=0.36 at n=121. Of the 22 comparisons, 21 were non-significant by Welch's t-test at the 0.05 level, and the one exception does not survive multiple-comparison correction (Section 4.2). No comparison met the strict +/-0.20 TOST equivalence criterion, so the study fails to reject the null hypothesis of no difference but does not establish equivalence. JZS Bayes factors gave BF01 from 0.99 to 7.10 across the 22 comparisons: 19 indicate moderate evidence for the null, two only anecdotal evidence for the null, and one (ANU SVD 32-bit at n=80, BF01 = 0.99) is indecisive (nominally anecdotal for the alternative). For the workloads and scales tested, we find no statistically significant difference between QRNG and PRNG sources that is robust across tests, sources, or sample sizes, although a small difference for the ANU 32-bit source cannot be ruled out. API-based QRNG access also adds substantial overhead in these settings, which reflects the delivery mechanism and not the quality of the underlying devices."
       },
-      "relevance_score": 0.08743281120089766,
+      "relevance_score": 0.08916441654588367,
       "sources": [
         {
           "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
@@ -130,7 +130,7 @@
         "author": "Ripu Daman Singh Bankawat, Bikash Santra",
         "source_excerpt": "arXiv:2612.17569v1 Announce Type: new \nAbstract: One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The server generates source-client soft targets and trains a global classifier through confidence-weighted distillation, without public proxy data or synthetic-example optimization. Across six datasets, three CNN encoders, and three heterogeneity levels, FedLatMix achieves the highest mean accuracy in 48 of 54 settings against three statistical baselines. On CIFAR-100 with ResNet-18 under severe heterogeneity, it reaches 67.17%, exceeding the strongest of these baselines by 10.59 percentage points. Controlled comparisons show that randomized interpolation approaches unmixed-transfer accuracy, while fixed midpoints reduce measured information leakage at an accuracy cost. Non-private FedLatMix remains vulnerable to membership inference; optional differential privacy extensions quantify additional privacy--utility trade-offs."
       },
-      "relevance_score": 0.08498089693167553,
+      "relevance_score": 0.08658082029295983,
       "sources": [
         {
           "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
@@ -152,7 +152,7 @@
         "author": "Austin C. Houston, Darel Pates, Elizabeth Heon, Utkarsh Pratiush, Kai Xiao, Gerd Duscher",
         "source_excerpt": "arXiv:2612.17515v1 Announce Type: new \nAbstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation enables more robust analysis of unidentified atomic structures where interesting scientific phenomena may be present, and which are difficult to analyze reliably by other methods."
       },
-      "relevance_score": 0.0846265881460262,
+      "relevance_score": 0.08648550066121741,
       "sources": [
         {
           "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
@@ -164,25 +164,25 @@
     },
     {
       "type": "article",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "date": "2026-12-08T18:00:00",
+      "title": "Strudel Flow: a flow-based musical sequencer",
+      "description": "Comments",
+      "url": "https://xyflow.com/strudel-flow",
+      "source": "Hacker News",
+      "date": "2026-12-08T11:23:48",
       "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
+        "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
-        "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+        "source_excerpt": "Comments"
       },
-      "relevance_score": 0.05316350336781201,
+      "relevance_score": 0.07045324113328778,
       "sources": [
         {
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
+          "title": "Strudel Flow: a flow-based musical sequencer",
+          "publisher": "Hacker News",
+          "url": "https://xyflow.com/strudel-flow"
         }
       ],
-      "faculty_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -196,7 +196,7 @@
         "author": "Linzhe Zhang, Changming Xu",
         "source_excerpt": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature fuel cells, the invariant holds without exception, confirming that internal relaxation timescales span over four decades without topological assumptions."
       },
-      "relevance_score": 0.04998448715043794,
+      "relevance_score": 0.05246707885551612,
       "sources": [
         {
           "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
@@ -208,25 +208,25 @@
     },
     {
       "type": "article",
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "description": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and...",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "source": "arXiv",
-      "date": "2026-12-14T05:00:00",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-08T18:00:00",
       "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
-        "source_excerpt": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen valid action orderings better than the tested total-order and sequence models. On $\\tau$ 3-Retail, RPOS learns an explicit library of partial-order skills and transitions between them, making within-skill precedence relations and between-skill transitions transparent. Finally, on 120 paired synthetic Retail tasks, an executor combining the learned library before evaluation reduces online token use by 86.97% relative to a stepwise agent while meeting a prespecified non-inferiority margin for strict task success."
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.04609694207129909,
+      "relevance_score": 0.05146688812435345,
       "sources": [
         {
-          "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.17451"
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
         }
       ],
-      "faculty_summary": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and..."
+      "faculty_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     }
   ]
 }
