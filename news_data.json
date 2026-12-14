@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:17:18.813206",
+  "generated_at": "2026-12-14T08:07:00.266569",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.06824963134104825,
+      "relevance_score": 0.08123261707101773,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -23,6 +23,75 @@
         }
       ],
       "faculty_summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+    },
+    {
+      "type": "article",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "description": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a mo...",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "source": "arXiv",
+      "date": "2026-12-14T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Chao Gao, Chaohui Guo",
+        "source_excerpt": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for characterizing the reasoning information spectrum of MLLMs. At each reasoning step, we decompose multimodal information into redundant, unique, and synergistic components, enabling a quantitative assessment of the faithfulness between explicit reasoning and actual information dependence. This yields an architecture-agnostic, step-wise analysis of multimodal information dynamics. Our framework investigates (i) whether explicit chains of thought faithfully reflect dynamic modality dependence, and (ii) how unique, redundant, and synergistic information evolve to drive subsequent reasoning. By extending PID from final predictions to step-wise generation, we provide a dynamic view of how multimodal information is used, transformed, and integrated throughout reasoning.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.0680238775857729,
+      "sources": [
+        {
+          "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17452"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a mo..."
+    },
+    {
+      "type": "article",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "description": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between ...",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "source": "arXiv",
+      "date": "2026-12-14T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Linzhe Zhang, Changming Xu",
+        "source_excerpt": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature fuel cells, the invariant holds without exception, confirming that internal relaxation timescales span over four decades without topological assumptions."
+      },
+      "relevance_score": 0.060105033162034575,
+      "sources": [
+        {
+          "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17425"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between ..."
+    },
+    {
+      "type": "article",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "description": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and...",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "source": "arXiv",
+      "date": "2026-12-14T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
+        "source_excerpt": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen valid action orderings better than the tested total-order and sequence models. On $\\tau$ 3-Retail, RPOS learns an explicit library of partial-order skills and transitions between them, making within-skill precedence relations and between-skill transitions transparent. Finally, on 120 paired synthetic Retail tasks, an executor combining the learned library before evaluation reduces online token use by 86.97% relative to a stepwise agent while meeting a prespecified non-inferiority margin for strict task success."
+      },
+      "relevance_score": 0.0542225405547098,
+      "sources": [
+        {
+          "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17451"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and..."
     },
     {
       "type": "article",
@@ -36,7 +105,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03843609379966275,
+      "relevance_score": 0.04589314821018676,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -58,7 +127,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.026190618840604477,
+      "relevance_score": 0.031159146373205847,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -80,7 +149,7 @@
         "author": "",
         "source_excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
-      "relevance_score": 0.0241212670794371,
+      "relevance_score": 0.02930020576200157,
       "sources": [
         {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -152,72 +221,6 @@
           "title": "High Disruption WhatsApp Business API",
           "publisher": "Hacker News",
           "url": "https://metastatus.com/whatsapp-business-api"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-      "description": "Comments",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "source": "Hacker News",
-      "date": "2026-12-13T23:31:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-          "publisher": "Hacker News",
-          "url": "https://vurt.org/articles/leaving-canonical/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "description": "Comments",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "source": "Hacker News",
-      "date": "2026-12-13T19:39:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "publisher": "Hacker News",
-          "url": "https://gravitylinux.org/blog/m4-release/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "source": "Hacker News",
-      "date": "2026-12-13T19:58:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are you working on? (December 2026)",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50880426"
         }
       ],
       "faculty_summary": "Comments"
