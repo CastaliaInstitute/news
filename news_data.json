@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:06:23.358321",
+  "generated_at": "2026-12-14T17:05:42.758727",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
-      "relevance_score": 0.09815751996641225,
+      "relevance_score": 0.09808818582268512,
       "sources": [
         {
           "title": "How much water and electricity does AI use?",
@@ -152,7 +152,7 @@
         "author": "Austin C. Houston, Darel Pates, Elizabeth Heon, Utkarsh Pratiush, Kai Xiao, Gerd Duscher",
         "source_excerpt": "arXiv:2612.17515v1 Announce Type: new \nAbstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation enables more robust analysis of unidentified atomic structures where interesting scientific phenomena may be present, and which are difficult to analyze reliably by other methods."
       },
-      "relevance_score": 0.0846265881460262,
+      "relevance_score": 0.0862663367720804,
       "sources": [
         {
           "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
@@ -196,7 +196,7 @@
         "author": "Linzhe Zhang, Changming Xu",
         "source_excerpt": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature fuel cells, the invariant holds without exception, confirming that internal relaxation timescales span over four decades without topological assumptions."
       },
-      "relevance_score": 0.04892243825682857,
+      "relevance_score": 0.05111884916128609,
       "sources": [
         {
           "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
@@ -218,7 +218,7 @@
         "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
         "source_excerpt": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen valid action orderings better than the tested total-order and sequence models. On $\\tau$ 3-Retail, RPOS learns an explicit library of partial-order skills and transitions between them, making within-skill precedence relations and between-skill transitions transparent. Finally, on 120 paired synthetic Retail tasks, an executor combining the learned library before evaluation reduces online token use by 86.97% relative to a stepwise agent while meeting a prespecified non-inferiority margin for strict task success."
       },
-      "relevance_score": 0.04561991709294401,
+      "relevance_score": 0.04579386616354407,
       "sources": [
         {
           "title": "Learning Reusable Partial-Order Skills from Agent Traces",
