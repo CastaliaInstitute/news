@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:10:03.469831",
+  "generated_at": "2026-12-14T07:17:18.813206",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       },
-      "relevance_score": 0.03824230085474237,
+      "relevance_score": 0.03843609379966275,
       "sources": [
         {
           "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "High Disruption WhatsApp Business API",
+      "description": "Comments",
+      "url": "https://metastatus.com/whatsapp-business-api",
+      "source": "Hacker News",
+      "date": "2026-12-14T05:34:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "High Disruption WhatsApp Business API",
+          "publisher": "Hacker News",
+          "url": "https://metastatus.com/whatsapp-business-api"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
       "description": "Comments",
       "url": "https://vurt.org/articles/leaving-canonical/",
@@ -196,28 +218,6 @@
           "title": "Ask HN: What are you working on? (December 2026)",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50880426"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "High Disruption WhatsApp Business API",
-      "description": "Comments",
-      "url": "https://metastatus.com/whatsapp-business-api",
-      "source": "Hacker News",
-      "date": "2026-12-14T05:34:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "High Disruption WhatsApp Business API",
-          "publisher": "Hacker News",
-          "url": "https://metastatus.com/whatsapp-business-api"
         }
       ],
       "faculty_summary": "Comments"
