@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:06:09.650981",
+  "generated_at": "2026-12-15T12:09:26.979242",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.03023323013630131,
+      "relevance_score": 0.030198518127713656,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -39,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.029726558535069985,
+      "relevance_score": 0.029693560745705408,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.025835605207883472,
+      "relevance_score": 0.025749245998148824,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -70,6 +70,28 @@
         }
       ],
       "faculty_summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "type": "article",
+      "title": "Principles of Loop Engineering",
+      "description": "Comments",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "Hacker News",
+      "date": "2026-12-15T11:35:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Principles of Loop Engineering",
+          "publisher": "Hacker News",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -177,28 +199,6 @@
           "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
           "publisher": "Hacker News",
           "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
-      "description": "Comments",
-      "url": "https://google.github.io/mecari/",
-      "source": "Hacker News",
-      "date": "2026-12-12T14:41:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
-          "publisher": "Hacker News",
-          "url": "https://google.github.io/mecari/"
         }
       ],
       "faculty_summary": "Comments"
