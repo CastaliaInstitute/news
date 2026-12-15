@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:09:01.345213",
+  "generated_at": "2026-12-15T06:09:00.768018",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.02994895876831261,
+      "relevance_score": 0.030101644090626805,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -39,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.02953277503974819,
+      "relevance_score": 0.02967915211684949,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.02554728353542565,
+      "relevance_score": 0.025932017194685783,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -161,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "description": "Comments",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "source": "Hacker News",
+      "date": "2026-12-13T04:18:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+          "publisher": "Hacker News",
+          "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Technical Review at Oxide",
       "description": "Comments",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
@@ -177,28 +199,6 @@
           "title": "Technical Review at Oxide",
           "publisher": "Hacker News",
           "url": "https://rfd.shared.oxide.computer/rfd/0801"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "description": "Comments",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "source": "Hacker News",
-      "date": "2026-12-15T01:41:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Haiku Activity and Contract Report, November 2026",
-          "publisher": "Hacker News",
-          "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026"
         }
       ],
       "faculty_summary": "Comments"
