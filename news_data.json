@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:09:46.510010",
+  "generated_at": "2026-12-15T02:06:19.047127",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
           "cognitive science"
         ]
       },
-      "relevance_score": 0.0983030721871278,
+      "relevance_score": 0.10113061021771871,
       "sources": [
         {
           "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
@@ -61,7 +61,7 @@
         "author": "Austin C. Houston, Darel Pates, Elizabeth Heon, Utkarsh Pratiush, Kai Xiao, Gerd Duscher",
         "source_excerpt": "arXiv:2612.17515v1 Announce Type: new \nAbstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation enables more robust analysis of unidentified atomic structures where interesting scientific phenomena may be present, and which are difficult to analyze reliably by other methods."
       },
-      "relevance_score": 0.09104627106311476,
+      "relevance_score": 0.08933011044946132,
       "sources": [
         {
           "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
@@ -83,7 +83,7 @@
         "author": "Ravindranath Sedidi, Charles Nicholas, Ajinkya Borle",
         "source_excerpt": "arXiv:2612.17564v1 Announce Type: new \nAbstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition (SVD), K-Means clustering, and Random Forest classification. Experiments used n=80 trials per condition, with all five primary conditions additionally replicated at n=121; the SVD 16-bit condition has about 80% statistical power for effect size d=0.36 at n=121. Of the 22 comparisons, 21 were non-significant by Welch's t-test at the 0.05 level, and the one exception does not survive multiple-comparison correction (Section 4.2). No comparison met the strict +/-0.20 TOST equivalence criterion, so the study fails to reject the null hypothesis of no difference but does not establish equivalence. JZS Bayes factors gave BF01 from 0.99 to 7.10 across the 22 comparisons: 19 indicate moderate evidence for the null, two only anecdotal evidence for the null, and one (ANU SVD 32-bit at n=80, BF01 = 0.99) is indecisive (nominally anecdotal for the alternative). For the workloads and scales tested, we find no statistically significant difference between QRNG and PRNG sources that is robust across tests, sources, or sample sizes, although a small difference for the ANU 32-bit source cannot be ruled out. API-based QRNG access also adds substantial overhead in these settings, which reflects the delivery mechanism and not the quality of the underlying devices."
       },
-      "relevance_score": 0.08928386922022552,
+      "relevance_score": 0.08854762578942843,
       "sources": [
         {
           "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
@@ -152,7 +152,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.06072503158976677,
+      "relevance_score": 0.0646061941413126,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -174,7 +174,7 @@
         "author": "Linzhe Zhang, Changming Xu",
         "source_excerpt": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature fuel cells, the invariant holds without exception, confirming that internal relaxation timescales span over four decades without topological assumptions."
       },
-      "relevance_score": 0.05014765654773288,
+      "relevance_score": 0.049043129346825455,
       "sources": [
         {
           "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
@@ -199,7 +199,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04851601341910451,
+      "relevance_score": 0.04838585386840511,
       "sources": [
         {
           "title": "Is insurance the answer?",
