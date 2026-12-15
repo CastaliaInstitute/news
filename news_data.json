@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:04:15.177334",
+  "generated_at": "2026-12-15T18:06:22.338586",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08309462028713017,
+      "relevance_score": 0.09002584833894091,
       "sources": [
         {
           "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
@@ -39,7 +39,7 @@
         "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
         "source_excerpt": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations."
       },
-      "relevance_score": 0.04886835569335493,
+      "relevance_score": 0.05147042078825892,
       "sources": [
         {
           "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
@@ -61,7 +61,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04255265324139658,
+      "relevance_score": 0.045774962392965475,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -83,7 +83,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.03817232894341072,
+      "relevance_score": 0.0385806461567826,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -108,7 +108,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03653428982159203,
+      "relevance_score": 0.034889225410981536,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -130,7 +130,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.030512308955020842,
+      "relevance_score": 0.028968185413049265,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -139,6 +139,28 @@
         }
       ],
       "faculty_summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "type": "article",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T17:30:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Google DeepMind Science team",
+        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      },
+      "relevance_score": 0.025753113295665528,
+      "sources": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
     },
     {
       "type": "article",
@@ -152,7 +174,7 @@
         "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
         "source_excerpt": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons."
       },
-      "relevance_score": 0.02468711413656395,
+      "relevance_score": 0.025102940987466845,
       "sources": [
         {
           "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
@@ -186,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Amazon is stealing your voice",
+      "title": "Ask HN: How do I stop getting dumber",
       "description": "Comments",
-      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "Hacker News",
-      "date": "2026-12-15T16:28:08",
+      "date": "2026-12-15T15:26:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,31 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Amazon is stealing your voice",
+          "title": "Ask HN: How do I stop getting dumber",
           "publisher": "Hacker News",
-          "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Principles of Loop Engineering",
-      "description": "Comments",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "source": "Hacker News",
-      "date": "2026-12-15T11:35:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Principles of Loop Engineering",
-          "publisher": "Hacker News",
-          "url": "https://jonathannen.com/principles-of-loop-engineering/"
+          "url": "https://news.ycombinator.com/item?id=50906074"
         }
       ],
       "faculty_summary": "Comments"
