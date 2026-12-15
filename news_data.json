@@ -1,7 +1,104 @@
 {
-  "generated_at": "2026-12-15T12:09:26.979242",
+  "generated_at": "2026-12-15T13:05:39.482072",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "description": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning ac...",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv",
+      "date": "2026-12-15T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Kiran Pradeep, Aditya Tomar, Nihar Ranjan Sahoo, Pushpak Bhattacharyya",
+        "source_excerpt": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, foods, locations, currencies, and units, and numerical values resulting from metric and currency transformations. This produces three controlled variants in addition to the original benchmark: Culture-Only, Values-Only, and Full-Adaptation, enabling direct comparison of the effect of cultural semantics against that of numerical perturbation. Controlled scaling experiments reinforce the finding that reasoning accuracy deteriorates progressively as numerical magnitudes are increased, even when the linguistic and cultural content of the problems remains unchanged. Additional perturbation experiments further show that LLM performance can degrade under culturally neutral transformations, indicating that sensitivity to benchmark modification is not uniquely associated with non-Western entities.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.08404431174484428,
+      "sources": [
+        {
+          "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19048"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning ac..."
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-15T13:04:45.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "gguf",
+          "quantized",
+          "llama.cpp",
+          "ollama",
+          "lmstudio",
+          "text-generation",
+          "imatrix",
+          "iq4_nl",
+          "fine tune",
+          "creative",
+          "creative writing",
+          "fiction writing",
+          "plot generation",
+          "sub-plot generation",
+          "story generation",
+          "scene continue",
+          "storytelling",
+          "fiction story",
+          "en",
+          "zh",
+          "base_model:DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED",
+          "base_model:quantized:DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ]
+      },
+      "relevance_score": 0.0830792636263033,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
+    {
+      "type": "article",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "description": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec...",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "source": "arXiv",
+      "date": "2026-12-15T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
+        "source_excerpt": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations."
+      },
+      "relevance_score": 0.049712756159810745,
+      "sources": [
+        {
+          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19215"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec..."
+    },
     {
       "type": "article",
       "title": "Preserving human understanding in the age of superintelligence",
@@ -14,7 +111,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.030198518127713656,
+      "relevance_score": 0.039697156632259326,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -39,7 +136,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.029693560745705408,
+      "relevance_score": 0.036064888018053305,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -61,7 +158,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.025749245998148824,
+      "relevance_score": 0.030492103348046088,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -70,6 +167,28 @@
         }
       ],
       "faculty_summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "type": "article",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "description": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation par...",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "arXiv",
+      "date": "2026-12-15T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
+        "source_excerpt": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons."
+      },
+      "relevance_score": 0.02440273785378003,
+      "sources": [
+        {
+          "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19157"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation par..."
     },
     {
       "type": "article",
@@ -133,94 +252,6 @@
           "title": "Skydive",
           "publisher": "Hacker News",
           "url": "https://openai.com/index/meet-skydive/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "description": "Comments",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "source": "Hacker News",
-      "date": "2026-12-14T12:40:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "publisher": "Hacker News",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "description": "Comments",
-      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "source": "Hacker News",
-      "date": "2026-12-11T15:14:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How to get P-384 certificates from Let's Encrypt",
-          "publisher": "Hacker News",
-          "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "description": "Comments",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "source": "Hacker News",
-      "date": "2026-12-13T04:18:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-          "publisher": "Hacker News",
-          "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Technical Review at Oxide",
-      "description": "Comments",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "source": "Hacker News",
-      "date": "2026-12-14T19:25:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Technical Review at Oxide",
-          "publisher": "Hacker News",
-          "url": "https://rfd.shared.oxide.computer/rfd/0801"
         }
       ],
       "faculty_summary": "Comments"
