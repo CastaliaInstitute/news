@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:09:09.255409",
+  "generated_at": "2026-12-15T10:07:03.241440",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.029989833743958402,
+      "relevance_score": 0.03023323013630131,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -39,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.029571967321229454,
+      "relevance_score": 0.029726558535069985,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.025649168497475606,
+      "relevance_score": 0.025835605207883472,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -89,6 +89,28 @@
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "description": "Comments",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-15T08:37:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Beal's Conjecture Solved [pdf]",
+          "publisher": "Hacker News",
+          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "description": "Comments",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "source": "Hacker News",
-      "date": "2026-12-13T04:18:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-          "publisher": "Hacker News",
-          "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "How to get P-384 certificates from Let's Encrypt",
       "description": "Comments",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "description": "Comments",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "source": "Hacker News",
+      "date": "2026-12-13T04:18:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+          "publisher": "Hacker News",
+          "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Technical Review at Oxide",
       "description": "Comments",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
@@ -199,28 +221,6 @@
           "title": "Technical Review at Oxide",
           "publisher": "Hacker News",
           "url": "https://rfd.shared.oxide.computer/rfd/0801"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
-      "description": "Comments",
-      "url": "https://google.github.io/mecari/",
-      "source": "Hacker News",
-      "date": "2026-12-12T14:41:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
-          "publisher": "Hacker News",
-          "url": "https://google.github.io/mecari/"
         }
       ],
       "faculty_summary": "Comments"
