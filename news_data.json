@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:07:42.724435",
+  "generated_at": "2026-12-15T04:06:06.201137",
   "total_items": 10,
   "items": [
     {
@@ -108,7 +108,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0884717797325347,
+      "relevance_score": 0.08684248136495828,
       "sources": [
         {
           "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
