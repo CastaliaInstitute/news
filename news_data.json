@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:07:31.391821",
+  "generated_at": "2026-12-15T09:09:09.255409",
   "total_items": 10,
   "items": [
     {
@@ -89,28 +89,6 @@
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Open 486",
-      "description": "Comments",
-      "url": "https://open486.com/",
-      "source": "Hacker News",
-      "date": "2026-12-15T07:16:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Open 486",
-          "publisher": "Hacker News",
-          "url": "https://open486.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +199,28 @@
           "title": "Technical Review at Oxide",
           "publisher": "Hacker News",
           "url": "https://rfd.shared.oxide.computer/rfd/0801"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
+      "description": "Comments",
+      "url": "https://google.github.io/mecari/",
+      "source": "Hacker News",
+      "date": "2026-12-12T14:41:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
+          "publisher": "Hacker News",
+          "url": "https://google.github.io/mecari/"
         }
       ],
       "faculty_summary": "Comments"
