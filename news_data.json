@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:04:26.365419",
+  "generated_at": "2026-12-16T20:03:47.082432",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "William Weijia Zheng, Hang Liu, Ying-Jun Angela Zhang",
         "source_excerpt": "arXiv:2612.23079v1 Announce Type: new \nAbstract: Deep learning requires large volumes of training data, which are often distributively acquired across edge devices, IoT sensors, and other data-generating or collecting clients. To alleviate the substantial communication overhead associated with repeated data or model uploading, one-shot collaborative learning (CL) has emerged as a promising paradigm. Existing one-shot CL methods typically upload either locally trained models or local predictors for server-side aggregation, which may suffer from insufficient representation of local data or high sensitivity to data heterogeneity. In this work, we argue that representations of local data distributions can provide sufficient information for the server to synthesize training samples and perform downstream learning. Motivated by this, we propose a communication-efficient one-shot CL approach in which each client uploads a locally trained parametric generator, and the server selectively synthesizes a training dataset for downstream centralized training. We show that the downstream learning performance is governed by the Wasserstein distance between the true and synthetic data distributions, and we develop a data-mixing algorithm to optimize the mixing proportions of samples synthesized by individual generators by minimizing the feature-domain Fr\\'echet Distance (FD), which serves as a tractable surrogate for distribution matching. Experiments on real-world image-classification datasets demonstrate that the proposed approach outperforms existing baselines, particularly under heterogeneous data distributions."
       },
-      "relevance_score": 0.13962736682147023,
+      "relevance_score": 0.14517976816585143,
       "sources": [
         {
           "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
@@ -26,37 +26,44 @@
     },
     {
       "type": "model_release",
-      "title": "\ud83e\udd16 New Model: kaleidophon/Qwen_Qwen3.5-9B_amortized_mistralai_Ministral-3-8B-Reasoning-2512_longfact_156058a4",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/kaleidophon/Qwen_Qwen3.5-9B_amortized_mistralai_Ministral-3-8B-Reasoning-2512_longfact_156058a4",
+      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-plus-Tenstorrent-Tensix",
+      "description": "Downloads: 127 | Likes: 0",
+      "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-plus-Tenstorrent-Tensix",
       "source": "Hugging Face",
-      "date": "2026-12-16T19:03:55.000Z",
+      "date": "2026-12-16T20:03:29.000Z",
       "metadata": {
-        "downloads": 0,
+        "downloads": 127,
         "likes": 0,
         "tags": [
-          "transformers",
           "safetensors",
-          "qwen3_5_text",
+          "tenstorrent",
+          "tensix",
+          "tt-metal",
+          "ttnn",
+          "block-floating-point",
+          "bfloat4_b",
+          "bfloat8_b",
+          "quantized",
           "text-generation",
-          "conversational",
-          "arxiv:1910.09700",
-          "endpoints_compatible",
+          "en",
+          "base_model:microsoft/Phi-4-reasoning-plus",
+          "base_model:quantized:microsoft/Phi-4-reasoning-plus",
+          "license:mit",
           "region:us"
         ],
         "matched_keywords": [
           "reasoning"
         ]
       },
-      "relevance_score": 0.10297536383668489,
+      "relevance_score": 0.1268783237669309,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: kaleidophon/Qwen_Qwen3.5-9B_amortized_mistralai_Ministral-3-8B-Reasoning-2512_longfact_156058a4",
+          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-plus-Tenstorrent-Tensix",
           "publisher": "Hugging Face",
-          "url": "https://huggingface.co/kaleidophon/Qwen_Qwen3.5-9B_amortized_mistralai_Ministral-3-8B-Reasoning-2512_longfact_156058a4"
+          "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-plus-Tenstorrent-Tensix"
         }
       ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
+      "faculty_summary": "Downloads: 127 | Likes: 0"
     },
     {
       "type": "article",
@@ -70,7 +77,7 @@
         "author": "Jiayang Wu, Yonghao Wu, Wensheng Gan, Philip S. Yu",
         "source_excerpt": "arXiv:2612.23073v1 Announce Type: new \nAbstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularity tradeoff: fine grids capture street-level detail but yield unreliable estimates under sparsity, while coarse grids stabilize estimation at the cost of obscuring local route distinctions. Existing multi-scale methods process resolutions in parallel or merge them via flat concatenation, overlooking strict parent-child containment among regional, neighborhood, and local grids and struggling to separate trajectories that share a corridor before diverging. We propose Hierarchical Hyperbolic Learning for Multi-Scale Trajectory Prediction (H2MTP), a dual-geometry framework aligning each modality with its native manifold. Continuous kinematics and road topology stay in Euclidean space, while nested three-scale grids are embedded in a Poincare ball ($\\kappa=-1$) whose exponential volume growth accommodates hierarchical branching. Hierarchical Scale Transmission (HST) cascades dense parent states downward via learned gates to reinforce sparse local cells without erasing local dynamics, while training-only Hyperbolic Multi-Scale Predictive Contrast (HMPC) aligns observed states with recorded continuations and repels feasible Dijkstra route alternatives across all three scales with zero inference overhead. Across six real-world datasets, H2MTP ranks first on 23 of 24 prediction metrics (reducing MAE by up to 21.9%) and all 12 masked recovery metrics, with the largest gains under sparse observations and winding routes. Code is available at https://github.com/csjywu1/H2MTP."
       },
-      "relevance_score": 0.07503911416929415,
+      "relevance_score": 0.07802310855291306,
       "sources": [
         {
           "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
@@ -92,7 +99,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.06489658262638515,
+      "relevance_score": 0.06769989263604653,
       "sources": [
         {
           "title": "AI undermines decades of research on effective problem solving",
@@ -114,7 +121,7 @@
         "author": "Yitian Sun, Yuxiao Li",
         "source_excerpt": "arXiv:2612.23123v1 Announce Type: new \nAbstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such as number sequences, but the transfer typically requires more than 10k unique rows of data. We ask whether this data cost is paid separately for each trait or is shared across traits and can be paid in advance. We study this with \\emph{subliminal priming}: a model is first finetuned on pooled number data from 50 teachers, each prompted to prefer a different item, none of which is the target trait, and then on data from a teacher that prefers the target. On Llama-3.1-8B and Qwen2.5-7B, priming with animal-preferring teachers lowers the number of unique rows needed for transfer by $\\gtrsim 10$ times. Priming with teachers that prefer generic nouns from unrelated categories lowers it by $\\gtrsim 3$ times, while priming with unbiased teachers raises it. A single primed model lowers the thresholds for several target traits, so most of the data cost is shared, and a generic preference in the teachers is sufficient. In activation space, the shift vectors of all biased teachers align with a shared preference direction; priming slowly builds a component along it, which the installing stage then grows quickly. How susceptible a model is to subliminal transfer therefore depends on its finetuning history, not only on subliminal data associated with the trait."
       },
-      "relevance_score": 0.05881602085128403,
+      "relevance_score": 0.062083495604384226,
       "sources": [
         {
           "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
@@ -136,7 +143,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05840727849045187,
+      "relevance_score": 0.059224410256658123,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -158,7 +165,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.049639588348179775,
+      "relevance_score": 0.05171298282709777,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -183,7 +190,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.04699773055552671,
+      "relevance_score": 0.048991479896687715,
       "sources": [
         {
           "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
@@ -208,7 +215,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.039047110851437104,
+      "relevance_score": 0.040648196040142935,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -230,7 +237,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.03324367335005897,
+      "relevance_score": 0.03456563637781589,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
