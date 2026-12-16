@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:07:45.213044",
+  "generated_at": "2026-12-16T07:07:56.634311",
   "total_items": 10,
   "items": [
     {
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "description": "Comments",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source": "Hacker News",
+      "date": "2026-12-16T04:54:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I don't want to brag but I solved cell phones in the classroom",
+          "publisher": "Hacker News",
+          "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "description": "Comments",
       "url": "https://github.com/lostfnm/hotd0g",
@@ -161,50 +183,6 @@
     },
     {
       "type": "article",
-      "title": "OpenPilot 1.0",
-      "description": "Comments",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "Hacker News",
-      "date": "2026-12-15T19:14:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenPilot 1.0",
-          "publisher": "Hacker News",
-          "url": "https://blog.comma.ai/openpilot1.0/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "description": "Comments",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "source": "Hacker News",
-      "date": "2026-12-15T20:48:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-          "publisher": "Hacker News",
-          "url": "https://www.health100.com/phr_privacy_policy"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "AI attack tools are making margin calls on tech debt",
       "description": "Comments",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -221,6 +199,28 @@
           "title": "AI attack tools are making margin calls on tech debt",
           "publisher": "Hacker News",
           "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenPilot 1.0",
+      "description": "Comments",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "date": "2026-12-15T19:14:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenPilot 1.0",
+          "publisher": "Hacker News",
+          "url": "https://blog.comma.ai/openpilot1.0/"
         }
       ],
       "faculty_summary": "Comments"
