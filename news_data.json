@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:06:07.600697",
+  "generated_at": "2026-12-16T09:06:05.447329",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03924809887839271,
+      "relevance_score": 0.03927745871032587,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "description": "Comments",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "source": "Hacker News",
-      "date": "2026-12-16T04:54:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I don't want to brag but I solved cell phones in the classroom",
-          "publisher": "Hacker News",
-          "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "description": "Comments",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
@@ -221,6 +199,28 @@
           "title": "OpenPilot 1.0",
           "publisher": "Hacker News",
           "url": "https://blog.comma.ai/openpilot1.0/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "description": "Comments",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "date": "2026-12-15T20:48:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "publisher": "Hacker News",
+          "url": "https://www.health100.com/phr_privacy_policy"
         }
       ],
       "faculty_summary": "Comments"
