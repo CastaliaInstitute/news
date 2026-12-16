@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:09:06.063230",
+  "generated_at": "2026-12-16T01:05:04.533999",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08668643749442062,
+      "relevance_score": 0.08541395149205407,
       "sources": [
         {
           "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
@@ -39,7 +39,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.05027017892205215,
+      "relevance_score": 0.05219030316413414,
       "sources": [
         {
           "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
@@ -48,28 +48,6 @@
         }
       ],
       "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-      "description": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec...",
-      "url": "https://arxiv.org/abs/2612.19215",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
-        "source_excerpt": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations."
-      },
-      "relevance_score": 0.04564718290148817,
-      "sources": [
-        {
-          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19215"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec..."
     },
     {
       "type": "article",
@@ -83,7 +61,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04478890118111876,
+      "relevance_score": 0.04478786124350178,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -92,6 +70,28 @@
         }
       ],
       "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
+    },
+    {
+      "type": "article",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "description": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec...",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "source": "arXiv",
+      "date": "2026-12-15T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
+        "source_excerpt": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations."
+      },
+      "relevance_score": 0.04333634133008041,
+      "sources": [
+        {
+          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19215"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec..."
     },
     {
       "type": "article",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.04002224630319587,
+      "relevance_score": 0.03550761615696002,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -130,7 +130,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03402483583554319,
+      "relevance_score": 0.03100034899647855,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -152,7 +152,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.027596913571615193,
+      "relevance_score": 0.027494841842355684,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -174,7 +174,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.026163936531511996,
+      "relevance_score": 0.025457737685952074,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -196,7 +196,7 @@
         "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
         "source_excerpt": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons."
       },
-      "relevance_score": 0.021843391716291738,
+      "relevance_score": 0.021251288470353513,
       "sources": [
         {
           "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
@@ -208,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
       "description": "Comments",
-      "url": "https://github.com/lostfnm/hotd0g",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "Hacker News",
-      "date": "2026-12-15T16:03:32",
+      "date": "2026-12-16T00:36:57",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
           "publisher": "Hacker News",
-          "url": "https://github.com/lostfnm/hotd0g"
+          "url": "https://openintelligence.foundation/protect-open-models/"
         }
       ],
       "faculty_summary": "Comments"
