@@ -1,120 +1,7 @@
 {
-  "generated_at": "2026-12-16T04:04:56.064774",
+  "generated_at": "2026-12-16T05:06:39.910670",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
-      "description": "arXiv:2612.19174v1 Announce Type: new \nAbstract: While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for...",
-      "url": "https://arxiv.org/abs/2612.19174",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Amin Alibakhshi, Giovanni Bussi, Daniel Heinlein, Alessandro Laio",
-        "source_excerpt": "arXiv:2612.19174v1 Announce Type: new \nAbstract: While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for molecular-modeling applications. In the present study, by analyzing 107,078 completed training trajectories for two low-data molecular machine learning case studies, we investigate, in several machine-learning models, the impact of checkpoint selection on generalization and hyperparameter selection. In the present study we demonstrate that i) checkpoint-selection strategies can strongly impact molecular machine-learning outcomes such as generalization and sensitivity to hyperparameter choices, and ii) although patience-based early stopping was reported more frequently than post-hoc validation-best or final-checkpoint selection in extensive corpora of recent publications in the molecular machine-learning literature examined here, post-hoc validation-best selection yields the best generalization among the evaluated strategies in a large majority of our case studies."
-      },
-      "relevance_score": 0.12791006868890253,
-      "sources": [
-        {
-          "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19174"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19174v1 Announce Type: new \nAbstract: While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for..."
-    },
-    {
-      "type": "article",
-      "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
-      "description": "arXiv:2612.19194v1 Announce Type: new \nAbstract: Entropy collapse is the standard warning sign of lost exploration in reinforcement learning with verifiable rewards (RLVR). The theory that explains it, and the methods built to counter it, describe how a policy-gradient step reshapes the next-toke...",
-      "url": "https://arxiv.org/abs/2612.19194",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Runguo Li",
-        "source_excerpt": "arXiv:2612.19194v1 Announce Type: new \nAbstract: Entropy collapse is the standard warning sign of lost exploration in reinforcement learning with verifiable rewards (RLVR). The theory that explains it, and the methods built to counter it, describe how a policy-gradient step reshapes the next-token distribution at a fixed state. The monitored entropy is averaged over the policy's own rollouts, so it also moves when the policy visits different states. We introduce the entropy ledger, an exact and directly measurable split of the monitored entropy change into a within-state term $W$ and a selection term $S$, each itemized by its source. Across eight training recipes and three models, the ledger yields three findings. (i) Early entropy collapse is selection: $S$ carries over 90% of the drop in the first 100 steps of every three-seed run. (ii) The within-state change is carried by the shared network: a response's own update, the quantity that token-level theories describe, contributes under 2% of $W$. (iii) Existing entropy-control methods act on $W$, whereas entropy explosions enter through $S$. These findings prescribe WISE, a controller that holds $W$ at zero with an adaptive entropy bonus and gates the bonus on $S$. On Qwen2.5-Math-1.5B, WISE attains the highest average accuracy on five mathematics benchmarks among GRPO, KL-Cov, Clip-Cov and SCOPE-RL, and its selection gate removes the entropy explosions that within-state control alone produces in every seed."
-      },
-      "relevance_score": 0.11146979563316509,
-      "sources": [
-        {
-          "title": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19194"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19194v1 Announce Type: new \nAbstract: Entropy collapse is the standard warning sign of lost exploration in reinforcement learning with verifiable rewards (RLVR). The theory that explains it, and the methods built to counter it, describe how a policy-gradient step reshapes the next-toke..."
-    },
-    {
-      "type": "article",
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "description": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning ac...",
-      "url": "https://arxiv.org/abs/2612.19048",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Kiran Pradeep, Aditya Tomar, Nihar Ranjan Sahoo, Pushpak Bhattacharyya",
-        "source_excerpt": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, foods, locations, currencies, and units, and numerical values resulting from metric and currency transformations. This produces three controlled variants in addition to the original benchmark: Culture-Only, Values-Only, and Full-Adaptation, enabling direct comparison of the effect of cultural semantics against that of numerical perturbation. Controlled scaling experiments reinforce the finding that reasoning accuracy deteriorates progressively as numerical magnitudes are increased, even when the linguistic and cultural content of the problems remains unchanged. Additional perturbation experiments further show that LLM performance can degrade under culturally neutral transformations, indicating that sensitivity to benchmark modification is not uniquely associated with non-Western entities.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.10929480536833344,
-      "sources": [
-        {
-          "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19048"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning ac..."
-    },
-    {
-      "type": "article",
-      "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
-      "description": "arXiv:2612.19212v1 Announce Type: new \nAbstract: In repeated-measurement data, each subject contributes many trials or windows, so a model evaluated with a record-wise split can score well by recognizing the subject instead of solving the task. Subject-disjoint evaluation avoids this, but it cann...",
-      "url": "https://arxiv.org/abs/2612.19212",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Mihir Parashar, Aarya Bajaj",
-        "source_excerpt": "arXiv:2612.19212v1 Announce Type: new \nAbstract: In repeated-measurement data, each subject contributes many trials or windows, so a model evaluated with a record-wise split can score well by recognizing the subject instead of solving the task. Subject-disjoint evaluation avoids this, but it cannot say whether an existing record-wise result is evidence. We show that a record-wise protocol admits a classifier of accuracy at least $\\tilde\\rho\\kappa$, where $\\tilde\\rho$ is subject re-identifiability and $\\kappa$ is the share of records whose label equals their subject's modal training label. Both factors are estimated from the data before the target model is trained, and the classifier that attains the bound is identity prediction followed by a training-label lookup. On two gait datasets, this identity-only classifier reaches 99.3% and 96.1% window-level accuracy, matching or exceeding every model trained on the diagnosis, while the best window-level subject-disjoint accuracies are 75.7% and 63.7%. When we vary $\\kappa$ by relabeling gaitndd, a random forest's leakage gap tracks it ($r=0.98$), and on EEG, the audit predicted a large effect before any task model was trained (identity-only accuracy 94.6%). On EEG, the restricted permutation test passes a random forest whose record-wise score the audit flags, because the two answer different questions. We also measure a model-selection channel that subject-disjoint splitting does not close, and show that folds formed over walk files rather than subjects account for part of a published gaitpdb result."
-      },
-      "relevance_score": 0.06423156808016486,
-      "sources": [
-        {
-          "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19212"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19212v1 Announce Type: new \nAbstract: In repeated-measurement data, each subject contributes many trials or windows, so a model evaluated with a record-wise split can score well by recognizing the subject instead of solving the task. Subject-disjoint evaluation avoids this, but it cann..."
-    },
-    {
-      "type": "article",
-      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-      "description": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec...",
-      "url": "https://arxiv.org/abs/2612.19215",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
-        "source_excerpt": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations."
-      },
-      "relevance_score": 0.061585589109739325,
-      "sources": [
-        {
-          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19215"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and exec..."
-    },
     {
       "type": "article",
       "title": "How scientists really use AI, according to new data",
@@ -127,7 +14,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05713354166730941,
+      "relevance_score": 0.03924809887839271,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -149,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.04631453989280771,
+      "relevance_score": 0.02813161948540622,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -174,7 +61,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03996025603720819,
+      "relevance_score": 0.027083254120606443,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -183,28 +70,6 @@
         }
       ],
       "faculty_summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
-      "type": "article",
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "description": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation par...",
-      "url": "https://arxiv.org/abs/2612.19157",
-      "source": "arXiv",
-      "date": "2026-12-15T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
-        "source_excerpt": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons."
-      },
-      "relevance_score": 0.03358621926940996,
-      "sources": [
-        {
-          "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.19157"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation par..."
     },
     {
       "type": "article",
@@ -218,7 +83,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.03151974179522815,
+      "relevance_score": 0.023156911639216207,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
@@ -227,6 +92,138 @@
         }
       ],
       "faculty_summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "type": "article",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T17:30:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Google DeepMind Science team",
+        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      },
+      "relevance_score": 0.019616667361397517,
+      "sources": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "description": "Comments",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "date": "2026-12-16T00:26:59",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "publisher": "Hacker News",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "description": "Comments",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "date": "2026-12-15T16:03:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "publisher": "Hacker News",
+          "url": "https://github.com/lostfnm/hotd0g"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenPilot 1.0",
+      "description": "Comments",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "date": "2026-12-15T19:14:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenPilot 1.0",
+          "publisher": "Hacker News",
+          "url": "https://blog.comma.ai/openpilot1.0/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "description": "Comments",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "date": "2026-12-15T20:48:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "publisher": "Hacker News",
+          "url": "https://www.health100.com/phr_privacy_policy"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "description": "Comments",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "date": "2026-12-16T03:26:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI attack tools are making margin calls on tech debt",
+          "publisher": "Hacker News",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ],
+      "faculty_summary": "Comments"
     }
   ]
 }
