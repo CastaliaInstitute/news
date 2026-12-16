@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:07:56.634311",
+  "generated_at": "2026-12-16T08:06:07.600697",
   "total_items": 10,
   "items": [
     {
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "description": "Comments",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source": "Hacker News",
-      "date": "2026-12-16T00:26:59",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-          "publisher": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I don't want to brag but I solved cell phones in the classroom",
       "description": "Comments",
       "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
@@ -155,6 +133,28 @@
           "title": "I don't want to brag but I solved cell phones in the classroom",
           "publisher": "Hacker News",
           "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "description": "Comments",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "date": "2026-12-16T00:26:59",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "publisher": "Hacker News",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
         }
       ],
       "faculty_summary": "Comments"
