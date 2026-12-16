@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:04:41.571833",
+  "generated_at": "2026-12-16T04:04:56.064774",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Amin Alibakhshi, Giovanni Bussi, Daniel Heinlein, Alessandro Laio",
         "source_excerpt": "arXiv:2612.19174v1 Announce Type: new \nAbstract: While molecular machine-learning research has devoted substantial attention to representations, architectures, and hyperparameter optimization, the impact of checkpoint selection is frequently underreported and has received limited direct study for molecular-modeling applications. In the present study, by analyzing 107,078 completed training trajectories for two low-data molecular machine learning case studies, we investigate, in several machine-learning models, the impact of checkpoint selection on generalization and hyperparameter selection. In the present study we demonstrate that i) checkpoint-selection strategies can strongly impact molecular machine-learning outcomes such as generalization and sensitivity to hyperparameter choices, and ii) although patience-based early stopping was reported more frequently than post-hoc validation-best or final-checkpoint selection in extensive corpora of recent publications in the molecular machine-learning literature examined here, post-hoc validation-best selection yields the best generalization among the evaluated strategies in a large majority of our case studies."
       },
-      "relevance_score": 0.12949186353273723,
+      "relevance_score": 0.12791006868890253,
       "sources": [
         {
           "title": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
@@ -61,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.11085190265766441,
+      "relevance_score": 0.10929480536833344,
       "sources": [
         {
           "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
@@ -105,7 +105,7 @@
         "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
         "source_excerpt": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations."
       },
-      "relevance_score": 0.06178767981155832,
+      "relevance_score": 0.061585589109739325,
       "sources": [
         {
           "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
@@ -127,7 +127,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05514123277402418,
+      "relevance_score": 0.05713354166730941,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -149,7 +149,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.04627405832843655,
+      "relevance_score": 0.04631453989280771,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -174,7 +174,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03993424632648053,
+      "relevance_score": 0.03996025603720819,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -196,7 +196,7 @@
         "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
         "source_excerpt": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons."
       },
-      "relevance_score": 0.03401051193411637,
+      "relevance_score": 0.03358621926940996,
       "sources": [
         {
           "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
@@ -218,7 +218,7 @@
         "author": "",
         "source_excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
       },
-      "relevance_score": 0.031468758470579,
+      "relevance_score": 0.03151974179522815,
       "sources": [
         {
           "title": "We\u2019re co-designing an AI research assistant for policymakers.",
