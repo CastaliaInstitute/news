@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:09:12.708512",
+  "generated_at": "2026-12-17T07:05:34.789831",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.0388150319682428,
+      "relevance_score": 0.039072659339334216,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.03180734583306633,
+      "relevance_score": 0.031836788753439524,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -83,7 +83,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03019373308413784,
+      "relevance_score": 0.03021891503556465,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -105,7 +105,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.02246636050579807,
+      "relevance_score": 0.022393931981028816,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
