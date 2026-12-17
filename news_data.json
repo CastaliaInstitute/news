@@ -1,40 +1,28 @@
 {
-  "generated_at": "2026-12-17T05:05:57.052730",
+  "generated_at": "2026-12-17T06:09:12.708512",
   "total_items": 10,
   "items": [
     {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Grimxlock/OMH-Delta-Reasoning",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Grimxlock/OMH-Delta-Reasoning",
-      "source": "Hugging Face",
-      "date": "2026-12-17T05:04:43.000Z",
+      "type": "article",
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "description": "Comments",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "source": "Hacker News",
+      "date": "2026-12-17T04:20:49",
       "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "gguf",
-          "gpt_oss",
-          "text-generation",
-          "conversational",
-          "endpoints_compatible",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
       },
-      "relevance_score": 0.10710848699843939,
+      "relevance_score": 0.06886881514647213,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: Grimxlock/OMH-Delta-Reasoning",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Grimxlock/OMH-Delta-Reasoning"
+          "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+          "publisher": "Hacker News",
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
         }
       ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -48,7 +36,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039072659339334216,
+      "relevance_score": 0.0388150319682428,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -70,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.031836788753439524,
+      "relevance_score": 0.03180734583306633,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -95,7 +83,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.030397601218894423,
+      "relevance_score": 0.03019373308413784,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -117,7 +105,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.022513292482881957,
+      "relevance_score": 0.02246636050579807,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -217,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "title": "Windscribe Is Leaving Canada",
       "description": "Comments",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "source": "Hacker News",
-      "date": "2026-12-17T01:12:08",
+      "date": "2026-12-16T22:05:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -230,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "title": "Windscribe Is Leaving Canada",
           "publisher": "Hacker News",
-          "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
         }
       ],
       "faculty_summary": "Comments"
