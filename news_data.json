@@ -1,28 +1,53 @@
 {
-  "generated_at": "2026-12-17T07:05:34.789831",
+  "generated_at": "2026-12-17T08:05:03.023062",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
-      "description": "Comments",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "source": "Hacker News",
-      "date": "2026-12-17T04:20:49",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "description": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarch...",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv",
+      "date": "2026-12-17T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan",
+        "source_excerpt": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed policy, created with AI assistance but without access to development metrics, optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated self-improvement can improve a reusable rubric-generation policy that transfers to papers held out from optimization."
       },
-      "relevance_score": 0.06886881514647213,
+      "relevance_score": 0.15046844704298643,
       "sources": [
         {
-          "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
-          "publisher": "Hacker News",
-          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+          "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.25198"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarch..."
+    },
+    {
+      "type": "article",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "description": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph...",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv",
+      "date": "2026-12-17T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Amal Alamri, Jiaming Cui",
+        "source_excerpt": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of skill evolution, RSIGraph improves how reasoning is organized, reducing the burden on individual agents while preserving the structural relationships required for global inference. Extensive experiments show that RSIGraph consistently outperforms existing methods across diverse tasks and scales, especially on larger instances where direct end-to-end reasoning is less reliable.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.050331374471098644,
+      "sources": [
+        {
+          "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.25152"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph..."
     },
     {
       "type": "article",
@@ -36,7 +61,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039072659339334216,
+      "relevance_score": 0.04466336669296392,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -58,7 +83,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.031836788753439524,
+      "relevance_score": 0.040378561471230624,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -83,7 +108,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.03021891503556465,
+      "relevance_score": 0.03755332099807828,
       "sources": [
         {
           "title": "Is insurance the answer?",
@@ -92,6 +117,53 @@
         }
       ],
       "faculty_summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "type": "article",
+      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+      "description": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ...",
+      "url": "https://arxiv.org/abs/2612.25373",
+      "source": "arXiv",
+      "date": "2026-12-17T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\\'etan Marceau Caron, Hager Radi Abdelwahed",
+        "source_excerpt": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast interannual variations in observed fire activity. In this work, we develop a national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather than simulator outputs, that predicts next-year wildfire burn probability from forest structure, fire history, human influence, and pre-season weather. We evaluate the model against process-based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and 5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops in held-out regions relative to training regions and varies substantially across provinces. Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the potential of training data-driven models for annual wildfire risk prediction while highlighting their complementary role alongside process-based simulators for long-term hazard assessment."
+      },
+      "relevance_score": 0.0324925581192825,
+      "sources": [
+        {
+          "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.25373"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ..."
+    },
+    {
+      "type": "article",
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "description": "arXiv:2612.25357v1 Announce Type: new \nAbstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose w...",
+      "url": "https://arxiv.org/abs/2612.25357",
+      "source": "arXiv",
+      "date": "2026-12-17T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Thomas Paviot, Virginie Fortineau, Samir Lamouri",
+        "source_excerpt": "arXiv:2612.25357v1 Announce Type: new \nAbstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong. Schema-matching, ontology-alignment and model-transformation approaches help build correspondences, but rarely give formal evidence that a transferred fragment keeps its meaning. The method encodes schemas as geometric theories and correspondences as bridge morphisms, following Caramello's \"Toposes as Bridges\" program, and uses SMT solving to decide whether a fragment preserves meaning under stated applicability conditions or, if not, to localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study. Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions. Symbolic AI can thus deliver verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.030709292931203738,
+      "sources": [
+        {
+          "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.25357"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.25357v1 Announce Type: new \nAbstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose w..."
     },
     {
       "type": "article",
@@ -105,7 +177,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.022393931981028816,
+      "relevance_score": 0.027611531644774947,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -155,72 +227,6 @@
           "title": "The end of Anna's Archive",
           "publisher": "Hacker News",
           "url": "https://annas-archive.gl/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Own Your Phone",
-      "description": "Comments",
-      "url": "https://www.ownyourphone.org/",
-      "source": "Hacker News",
-      "date": "2026-12-16T19:58:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Own Your Phone",
-          "publisher": "Hacker News",
-          "url": "https://www.ownyourphone.org/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "description": "Comments",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source": "Hacker News",
-      "date": "2026-12-17T00:04:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Linux privilege escalation on every kernel from v4.20",
-          "publisher": "Hacker News",
-          "url": "https://seclists.org/oss-sec/2026/q4/1214"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Windscribe Is Leaving Canada",
-      "description": "Comments",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "source": "Hacker News",
-      "date": "2026-12-16T22:05:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Windscribe Is Leaving Canada",
-          "publisher": "Hacker News",
-          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
         }
       ],
       "faculty_summary": "Comments"
