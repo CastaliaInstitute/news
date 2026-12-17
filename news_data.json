@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:04:51.056035",
+  "generated_at": "2026-12-17T17:04:55.142453",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan",
         "source_excerpt": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed policy, created with AI assistance but without access to development metrics, optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated self-improvement can improve a reusable rubric-generation policy that transfers to papers held out from optimization."
       },
-      "relevance_score": 0.1433361631727604,
+      "relevance_score": 0.14825877979626617,
       "sources": [
         {
           "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
@@ -23,31 +23,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarch..."
-    },
-    {
-      "type": "article",
-      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "description": "Comments",
-      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-      "source": "Hacker News",
-      "date": "2026-12-17T14:45:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments",
-        "matched_keywords": [
-          "assessment"
-        ]
-      },
-      "relevance_score": 0.0732234497859016,
-      "sources": [
-        {
-          "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-          "publisher": "Hacker News",
-          "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -64,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.047338101242875644,
+      "relevance_score": 0.04995669445733277,
       "sources": [
         {
           "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -86,7 +61,7 @@
         "author": "",
         "source_excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
-      "relevance_score": 0.045736359658157005,
+      "relevance_score": 0.045803490556867985,
       "sources": [
         {
           "title": "Preserving human understanding in the age of superintelligence",
@@ -108,7 +83,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04377411585123727,
+      "relevance_score": 0.044111946101610275,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -117,28 +92,6 @@
         }
       ],
       "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
-    },
-    {
-      "type": "article",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI Blog",
-      "date": "2026-12-15T17:30:00",
-      "metadata": {
-        "feed_url": "https://blog.google/technology/ai/rss/",
-        "author": "Google DeepMind Science team",
-        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-      },
-      "relevance_score": 0.03204124451599489,
-      "sources": [
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "publisher": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-        }
-      ],
-      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
     },
     {
       "type": "article",
@@ -152,7 +105,7 @@
         "author": "Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\\'etan Marceau Caron, Hager Radi Abdelwahed",
         "source_excerpt": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast interannual variations in observed fire activity. In this work, we develop a national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather than simulator outputs, that predicts next-year wildfire burn probability from forest structure, fire history, human influence, and pre-season weather. We evaluate the model against process-based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and 5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops in held-out regions relative to training regions and varies substantially across provinces. Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the potential of training data-driven models for annual wildfire risk prediction while highlighting their complementary role alongside process-based simulators for long-term hazard assessment."
       },
-      "relevance_score": 0.031243709057631488,
+      "relevance_score": 0.03303684932750857,
       "sources": [
         {
           "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
@@ -161,6 +114,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ..."
+    },
+    {
+      "type": "article",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T17:30:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Google DeepMind Science team",
+        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      },
+      "relevance_score": 0.030916489866968967,
+      "sources": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
     },
     {
       "type": "article",
@@ -177,7 +152,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.030962871469639715,
+      "relevance_score": 0.029355001891982514,
       "sources": [
         {
           "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
@@ -227,6 +202,28 @@
           "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
           "publisher": "Hacker News",
           "url": "https://opencode.ai/changelog/v2.6.0"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mistral 5 Flash and Nano",
+      "description": "Comments",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "source": "Hacker News",
+      "date": "2026-12-17T16:05:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mistral 5 Flash and Nano",
+          "publisher": "Hacker News",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
         }
       ],
       "faculty_summary": "Comments"
