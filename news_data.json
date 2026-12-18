@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-18T09:06:25.547608",
+  "generated_at": "2026-12-18T10:06:15.518231",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "source": "Hacker News",
+      "date": "2026-12-18T07:55:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.17420980688442983,
+      "sources": [
+        {
+          "title": "What Should Students of Machine Learning Still Learn?",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.28743"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning",
+      "source": "Hugging Face",
+      "date": "2026-12-18T10:02:38.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "lfm2",
+          "text-generation",
+          "conversational",
+          "dataset:TeichAI/gpt-5-codex-1000x",
+          "dataset:TeichAI/gpt-5.1-codex-max-1000x",
+          "dataset:TeichAI/gpt-5.1-high-reasoning-1000x",
+          "dataset:Roman1111111/gpt-5.4-step-by-step-reasoning",
+          "dataset:empero-ai/gpt-5.6-luna-sft-900x",
+          "dataset:techfren/pelican-astra-trace",
+          "arxiv:2511.23404",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
+          "endpoints_compatible",
+          "region:us"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.09950936178821884,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "How scientists really use AI, according to new data",
@@ -14,7 +79,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039005155752248846,
+      "relevance_score": 0.03965772421907529,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -36,7 +101,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.030312925841760232,
+      "relevance_score": 0.031002821102681623,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -114,28 +179,6 @@
     },
     {
       "type": "article",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "description": "Comments",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "date": "2026-12-18T05:30:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-          "publisher": "Hacker News",
-          "url": "https://github.com/web-casa/divemakeup"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Bill C-22's passage is a generational mistake",
       "description": "Comments",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
@@ -158,11 +201,11 @@
     },
     {
       "type": "article",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "description": "Comments",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News",
-      "date": "2026-12-17T06:42:36",
+      "date": "2026-12-18T05:30:04",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +214,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Gmail \"Send as\" for third-party accounts is staying",
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
           "publisher": "Hacker News",
-          "url": "https://support.google.com/mail/answer/17101213?hl=en"
+          "url": "https://github.com/web-casa/divemakeup"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Internet Friends",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
       "description": "Comments",
-      "url": "https://xkcd.com/3338/",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News",
-      "date": "2026-12-16T18:53:47",
+      "date": "2026-12-18T08:44:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +236,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Internet Friends",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
           "publisher": "Hacker News",
-          "url": "https://xkcd.com/3338/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "description": "Comments",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "source": "Hacker News",
-      "date": "2026-12-17T15:01:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Goodbye Electron: Native desktop and web on Rune",
-          "publisher": "Hacker News",
-          "url": "https://opencode.ai/changelog/v2.6.0"
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
         }
       ],
       "faculty_summary": "Comments"
