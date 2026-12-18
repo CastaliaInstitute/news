@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:05:10.695915",
+  "generated_at": "2026-12-18T19:05:21.466876",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.05088674048917648,
+      "relevance_score": 0.05312067907455342,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -39,7 +39,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04301684941900765,
+      "relevance_score": 0.04181945690501874,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.03737124141633131,
+      "relevance_score": 0.03858277546013098,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -83,7 +83,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.02909151360073273,
+      "relevance_score": 0.028069392255600827,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -105,7 +105,7 @@
         "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu",
         "source_excerpt": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse."
       },
-      "relevance_score": 0.02669140417352195,
+      "relevance_score": 0.02669451151940113,
       "sources": [
         {
           "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
@@ -114,6 +114,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence..."
+    },
+    {
+      "type": "article",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "description": "Comments",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "Hacker News",
+      "date": "2026-12-18T18:06:01",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "publisher": "Hacker News",
+          "url": "https://project-elyx.github.io/ATor/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -199,28 +221,6 @@
           "title": "Contabo got pwned. How bad is it? They'd like to know too",
           "publisher": "Hacker News",
           "url": "https://chalmovsky.com/posts/contabo"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-      "description": "Comments",
-      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-      "source": "Hacker News",
-      "date": "2026-12-18T17:14:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-          "publisher": "Hacker News",
-          "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/"
         }
       ],
       "faculty_summary": "Comments"
