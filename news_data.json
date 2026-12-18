@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:08:38.797215",
+  "generated_at": "2026-12-18T07:07:14.929720",
   "total_items": 10,
   "items": [
     {
@@ -114,6 +114,28 @@
     },
     {
       "type": "article",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "description": "Comments",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "date": "2026-12-18T05:30:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "publisher": "Hacker News",
+          "url": "https://github.com/web-casa/divemakeup"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
       "description": "Comments",
       "url": "https://support.google.com/mail/answer/17101213?hl=en",
@@ -130,6 +152,28 @@
           "title": "Gmail \"Send as\" for third-party accounts is staying",
           "publisher": "Hacker News",
           "url": "https://support.google.com/mail/answer/17101213?hl=en"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "description": "Comments",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Hacker News",
+      "date": "2026-12-18T05:40:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "publisher": "Hacker News",
+          "url": "https://github.com/jonathanmuller/NoModem"
         }
       ],
       "faculty_summary": "Comments"
@@ -174,50 +218,6 @@
           "title": "Keycloak authentication bypass/account takeover vulnerability",
           "publisher": "Hacker News",
           "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "description": "Comments",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "date": "2026-12-18T05:30:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-          "publisher": "Hacker News",
-          "url": "https://github.com/web-casa/divemakeup"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Internet Friends",
-      "description": "Comments",
-      "url": "https://xkcd.com/3338/",
-      "source": "Hacker News",
-      "date": "2026-12-16T18:53:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Internet Friends",
-          "publisher": "Hacker News",
-          "url": "https://xkcd.com/3338/"
         }
       ],
       "faculty_summary": "Comments"
