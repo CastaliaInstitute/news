@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:05:45.917507",
+  "generated_at": "2026-12-18T04:05:45.236422",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Ridham Patel",
         "source_excerpt": "arXiv:2612.25426v1 Announce Type: new \nAbstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary layers, shocks, and oscillatory solutions may carry substantial high-frequency content. We propose HF-Boost, a spectrally adaptive physics-informed neural network (PINN) training strategy that monitors the PDE residual in Fourier bands and increases the PDE-loss weight when high-frequency residual energy is prominent. On Burgers' equation and additional benchmark PDEs, the method improves high-frequency-region accuracy relative to fixed-weight PINN baselines."
       },
-      "relevance_score": 0.15585325388381743,
+      "relevance_score": 0.16123409321076404,
       "sources": [
         {
           "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
@@ -36,7 +36,7 @@
         "author": "Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan",
         "source_excerpt": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed policy, created with AI assistance but without access to development metrics, optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated self-improvement can improve a reusable rubric-generation policy that transfers to papers held out from optimization."
       },
-      "relevance_score": 0.1384673977378087,
+      "relevance_score": 0.1428801082963772,
       "sources": [
         {
           "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
@@ -58,7 +58,7 @@
         "author": "Woogyeol Jin, Juyong Lee, Zhiyuan He, Yuqing Yang, Kimin Lee",
         "source_excerpt": "arXiv:2612.25436v1 Announce Type: new \nAbstract: Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). In this work, we show that process rewards are more effective for RL when labeled in hindsight by observing the full trajectory, including how it unfolds after the current step. However, prior PRM approaches observe only part of the trajectory or read it in the reverse direction, creating a mismatch between how the trajectory is observed when assigning labels and how the PRM reads it, which makes it hard to leverage such labels effectively. To address this, we propose the Hindsight Process Reward Model (HPRM), which resolves this mismatch efficiently by letting the scoring token at each step read the entire trajectory as the labeler does within a single forward pass via a modified attention mask. Across various agentic domains and model backbones, HPRM improves label prediction over other PRM approaches, provides a more effective reward signal for RL, and is more robust to reward overoptimization."
       },
-      "relevance_score": 0.08819607898692823,
+      "relevance_score": 0.09126847955896338,
       "sources": [
         {
           "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
@@ -83,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0633956468657253,
+      "relevance_score": 0.0688838104473652,
       "sources": [
         {
           "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -105,7 +105,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.051798475576314625,
+      "relevance_score": 0.05358681985217229,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -127,7 +127,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.049811121431746666,
+      "relevance_score": 0.04886234375853772,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -136,6 +136,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+      "description": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ...",
+      "url": "https://arxiv.org/abs/2612.25373",
+      "source": "arXiv",
+      "date": "2026-12-17T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\\'etan Marceau Caron, Hager Radi Abdelwahed",
+        "source_excerpt": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast interannual variations in observed fire activity. In this work, we develop a national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather than simulator outputs, that predicts next-year wildfire burn probability from forest structure, fire history, human influence, and pre-season weather. We evaluate the model against process-based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and 5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops in held-out regions relative to training regions and varies substantially across provinces. Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the potential of training data-driven models for annual wildfire risk prediction while highlighting their complementary role alongside process-based simulators for long-term hazard assessment."
+      },
+      "relevance_score": 0.03780562996716354,
+      "sources": [
+        {
+          "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.25373"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ..."
     },
     {
       "type": "article",
@@ -152,7 +174,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.037258244466931364,
+      "relevance_score": 0.03777270403528526,
       "sources": [
         {
           "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
@@ -161,28 +183,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.25357v1 Announce Type: new \nAbstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose w..."
-    },
-    {
-      "type": "article",
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "description": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ...",
-      "url": "https://arxiv.org/abs/2612.25373",
-      "source": "arXiv",
-      "date": "2026-12-17T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\\'etan Marceau Caron, Hager Radi Abdelwahed",
-        "source_excerpt": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast interannual variations in observed fire activity. In this work, we develop a national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather than simulator outputs, that predicts next-year wildfire burn probability from forest structure, fire history, human influence, and pre-season weather. We evaluate the model against process-based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and 5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops in held-out regions relative to training regions and varies substantially across provinces. Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the potential of training data-driven models for annual wildfire risk prediction while highlighting their complementary role alongside process-based simulators for long-term hazard assessment."
-      },
-      "relevance_score": 0.035131933010631354,
-      "sources": [
-        {
-          "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.25373"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.25373v1 Announce Type: new \nAbstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term ..."
     },
     {
       "type": "article",
