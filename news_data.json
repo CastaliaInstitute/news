@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:07:06.429735",
+  "generated_at": "2026-12-18T06:08:38.797215",
   "total_items": 10,
   "items": [
     {
@@ -45,6 +45,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "The Hacker News community in your city",
+      "description": "Comments",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "date": "2026-12-18T04:55:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Hacker News community in your city",
+          "publisher": "Hacker News",
+          "url": "https://meet.hn"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -114,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "description": "Comments",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "source": "Hacker News",
-      "date": "2026-12-17T20:44:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Keycloak authentication bypass/account takeover vulnerability",
-          "publisher": "Hacker News",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "description": "Comments",
       "url": "https://opencode.ai/changelog/v2.6.0",
@@ -158,6 +158,50 @@
     },
     {
       "type": "article",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "description": "Comments",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "Hacker News",
+      "date": "2026-12-17T20:44:55",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Keycloak authentication bypass/account takeover vulnerability",
+          "publisher": "Hacker News",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "description": "Comments",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "date": "2026-12-18T05:30:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "publisher": "Hacker News",
+          "url": "https://github.com/web-casa/divemakeup"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Internet Friends",
       "description": "Comments",
       "url": "https://xkcd.com/3338/",
@@ -174,50 +218,6 @@
           "title": "Internet Friends",
           "publisher": "Hacker News",
           "url": "https://xkcd.com/3338/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mathocalypse Tracker",
-      "description": "Comments",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "source": "Hacker News",
-      "date": "2026-12-18T00:33:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mathocalypse Tracker",
-          "publisher": "Hacker News",
-          "url": "https://defensesindepth.bio/mathocalypse-tracker/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "description": "Comments",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "source": "Hacker News",
-      "date": "2026-12-17T17:43:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "1Password autofill leaked name, email and partial card numbers",
-          "publisher": "Hacker News",
-          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
         }
       ],
       "faculty_summary": "Comments"
