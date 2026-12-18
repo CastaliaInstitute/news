@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:04:44.118181",
+  "generated_at": "2026-12-18T23:05:02.083453",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05728714332132143,
+      "relevance_score": 0.05904525411070604,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -39,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.05610740446090373,
+      "relevance_score": 0.05604720932931698,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.050827375936200285,
+      "relevance_score": 0.05036791269994323,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +83,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04178648452555201,
+      "relevance_score": 0.041565796074409966,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -183,7 +183,29 @@
     },
     {
       "type": "article",
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title": "Muse Glimmer 30B",
+      "description": "Comments",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "Hacker News",
+      "date": "2026-12-18T21:24:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Muse Glimmer 30B",
+          "publisher": "Hacker News",
+          "url": "https://dev.meta.ai/models/muse-glimmer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "description": "Comments",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "source": "Hacker News",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
           "publisher": "Hacker News",
           "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "description": "Comments",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "source": "Hacker News",
-      "date": "2026-12-18T19:57:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-          "publisher": "Hacker News",
-          "url": "https://github.com/V3sr/chonk.cpp"
         }
       ],
       "faculty_summary": "Comments"
