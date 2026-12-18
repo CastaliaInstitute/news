@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:04:59.754654",
+  "generated_at": "2026-12-18T16:05:37.507188",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.051955217859084524,
+      "relevance_score": 0.0549994158641256,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -39,7 +39,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04299373382598997,
+      "relevance_score": 0.041779597174213666,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -61,7 +61,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.03333340110056605,
+      "relevance_score": 0.03526077014498136,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Everything Is Shit Now",
-      "description": "Comments",
-      "url": "https://enshittification.peng.ly/",
-      "source": "Hacker News",
-      "date": "2026-12-18T12:24:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Everything Is Shit Now",
-          "publisher": "Hacker News",
-          "url": "https://enshittification.peng.ly/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Long Live Anna's Archive",
       "description": "Comments",
       "url": "https://murugappan.com/long-live-annas-archive/",
@@ -139,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
       "description": "Comments",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "url": "https://chalmovsky.com/posts/contabo",
       "source": "Hacker News",
-      "date": "2026-12-18T08:44:07",
+      "date": "2026-12-18T14:10:45",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,20 +130,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "title": "Contabo got pwned. How bad is it? They'd like to know too",
           "publisher": "Hacker News",
-          "url": "https://hamel.dev/blog/posts/benchmarks/"
+          "url": "https://chalmovsky.com/posts/contabo"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "The Hacker News community in your city",
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
       "description": "Comments",
-      "url": "https://meet.hn",
+      "url": "https://jessewaites.com/blog/post/robert-johnson",
       "source": "Hacker News",
-      "date": "2026-12-18T04:55:30",
+      "date": "2026-12-18T15:15:43",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Hacker News community in your city",
+          "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
           "publisher": "Hacker News",
-          "url": "https://meet.hn"
+          "url": "https://jessewaites.com/blog/post/robert-johnson"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
       "description": "Comments",
-      "url": "https://github.com/jonathanmuller/NoModem",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News",
-      "date": "2026-12-18T05:40:48",
+      "date": "2026-12-18T08:44:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
           "publisher": "Hacker News",
-          "url": "https://github.com/jonathanmuller/NoModem"
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "IP address retention by ISPs approved in Germany",
+      "description": "Comments",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "Hacker News",
+      "date": "2026-12-18T11:30:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "IP address retention by ISPs approved in Germany",
+          "publisher": "Hacker News",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
         }
       ],
       "faculty_summary": "Comments"
