@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-18T19:05:21.466876",
+  "generated_at": "2026-12-18T21:04:58.341982",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "date": "2026-12-18T16:00:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Demis Hassabis",
+        "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+      },
+      "relevance_score": 0.057694454753823635,
+      "sources": [
+        {
+          "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        }
+      ],
+      "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    },
     {
       "type": "article",
       "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -17,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.05312067907455342,
+      "relevance_score": 0.05413543656776763,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -26,6 +48,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Ob..."
+    },
+    {
+      "type": "article",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "date": "2026-12-18T11:30:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      },
+      "relevance_score": 0.04977778028172217,
+      "sources": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "faculty_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
     },
     {
       "type": "article",
@@ -39,7 +83,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04181945690501874,
+      "relevance_score": 0.04215104753557126,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -61,7 +105,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.03858277546013098,
+      "relevance_score": 0.030288825283064164,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -70,28 +114,6 @@
         }
       ],
       "faculty_summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-    },
-    {
-      "type": "article",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI Blog",
-      "date": "2026-12-15T17:30:00",
-      "metadata": {
-        "feed_url": "https://blog.google/technology/ai/rss/",
-        "author": "Google DeepMind Science team",
-        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-      },
-      "relevance_score": 0.028069392255600827,
-      "sources": [
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "publisher": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-        }
-      ],
-      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
     },
     {
       "type": "article",
@@ -105,7 +127,7 @@
         "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu",
         "source_excerpt": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse."
       },
-      "relevance_score": 0.02669451151940113,
+      "relevance_score": 0.026748010084299376,
       "sources": [
         {
           "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
@@ -114,6 +136,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence..."
+    },
+    {
+      "type": "article",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T17:30:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Google DeepMind Science team",
+        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      },
+      "relevance_score": 0.021683870014798722,
+      "sources": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
     },
     {
       "type": "article",
@@ -139,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Long Live Anna's Archive",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "description": "Comments",
-      "url": "https://murugappan.com/long-live-annas-archive/",
+      "url": "https://github.com/V3sr/chonk.cpp",
       "source": "Hacker News",
-      "date": "2026-12-18T13:33:32",
+      "date": "2026-12-18T19:57:18",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Long Live Anna's Archive",
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
           "publisher": "Hacker News",
-          "url": "https://murugappan.com/long-live-annas-archive/"
+          "url": "https://github.com/V3sr/chonk.cpp"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "description": "Comments",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "url": "https://github.com/emberian/swarmholler",
       "source": "Hacker News",
-      "date": "2026-12-18T16:04:39",
+      "date": "2026-12-18T18:04:36",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
           "publisher": "Hacker News",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Gemini Helium",
-      "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Hacker News",
-      "date": "2026-12-18T16:33:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Gemini Helium",
-          "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "description": "Comments",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "source": "Hacker News",
-      "date": "2026-12-18T14:10:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Contabo got pwned. How bad is it? They'd like to know too",
-          "publisher": "Hacker News",
-          "url": "https://chalmovsky.com/posts/contabo"
+          "url": "https://github.com/emberian/swarmholler"
         }
       ],
       "faculty_summary": "Comments"
