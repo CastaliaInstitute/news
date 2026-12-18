@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:04:25.425162",
+  "generated_at": "2026-12-18T00:09:28.206924",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.044693953532653395,
+      "relevance_score": 0.04440078426307015,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -83,7 +83,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.03669172618759099,
+      "relevance_score": 0.03602959513660264,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -130,7 +130,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.029405308845895175,
+      "relevance_score": 0.029891593423768088,
       "sources": [
         {
           "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
@@ -164,7 +164,7 @@
     },
     {
       "type": "article",
-      "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
       "description": "Comments",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "source": "Hacker News",
@@ -177,7 +177,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+          "title": "Keycloak authentication bypass/account takeover vulnerability",
           "publisher": "Hacker News",
           "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
         }
@@ -208,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Google Search now forcing login after 30 results",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "description": "Comments",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News",
-      "date": "2026-12-17T00:17:40",
+      "date": "2026-12-17T15:01:06",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google Search now forcing login after 30 results",
+          "title": "Goodbye Electron: Native desktop and web on Rune",
           "publisher": "Hacker News",
-          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+          "url": "https://opencode.ai/changelog/v2.6.0"
         }
       ],
       "faculty_summary": "Comments"
