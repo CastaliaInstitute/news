@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:04:58.341982",
+  "generated_at": "2026-12-18T22:04:44.118181",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.057694454753823635,
+      "relevance_score": 0.05728714332132143,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -39,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.05413543656776763,
+      "relevance_score": 0.05610740446090373,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04977778028172217,
+      "relevance_score": 0.050827375936200285,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +83,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04215104753557126,
+      "relevance_score": 0.04178648452555201,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.030288825283064164,
+      "relevance_score": 0.03133397118220072,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -149,7 +149,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.021683870014798722,
+      "relevance_score": 0.022867729686307257,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "description": "Comments",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "Hacker News",
+      "date": "2026-12-18T20:56:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+          "publisher": "Hacker News",
+          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "description": "Comments",
       "url": "https://github.com/V3sr/chonk.cpp",
@@ -199,28 +221,6 @@
           "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
           "publisher": "Hacker News",
           "url": "https://github.com/V3sr/chonk.cpp"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "description": "Comments",
-      "url": "https://github.com/emberian/swarmholler",
-      "source": "Hacker News",
-      "date": "2026-12-18T18:04:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "publisher": "Hacker News",
-          "url": "https://github.com/emberian/swarmholler"
         }
       ],
       "faculty_summary": "Comments"
