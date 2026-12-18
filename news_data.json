@@ -1,71 +1,31 @@
 {
-  "generated_at": "2026-12-18T10:06:15.518231",
+  "generated_at": "2026-12-18T11:05:04.033676",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "source": "Hacker News",
-      "date": "2026-12-18T07:55:04",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "description": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Ob...",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "source": "arXiv",
+      "date": "2026-12-18T05:00:00",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.17420980688442983,
-      "sources": [
-        {
-          "title": "What Should Students of Machine Learning Still Learn?",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.28743"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning",
-      "source": "Hugging Face",
-      "date": "2026-12-18T10:02:38.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "lfm2",
-          "text-generation",
-          "conversational",
-          "dataset:TeichAI/gpt-5-codex-1000x",
-          "dataset:TeichAI/gpt-5.1-codex-max-1000x",
-          "dataset:TeichAI/gpt-5.1-high-reasoning-1000x",
-          "dataset:Roman1111111/gpt-5.4-step-by-step-reasoning",
-          "dataset:empero-ai/gpt-5.6-luna-sft-900x",
-          "dataset:techfren/pelican-astra-trace",
-          "arxiv:2511.23404",
-          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
-          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
-          "license:other",
-          "endpoints_compatible",
-          "region:us"
-        ],
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "G. Niklas Nor\\'en, Jos\\'e Antonio Maza Larrea, Jim W. Barrett",
+        "source_excerpt": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classification is deterministic, assessing first non-independence, then same-case identity. In VigiBase, the WHO global database of adverse event reports, precision was assessed using 50 human-labelled pairs flagged by vigiMatch, and recall in three held-out duplicate reference sets: FDA Gold (n=29), FDA Silver (n=84) and MHRA (n=100). Structured Case-Level Examination assessed method behaviour and reference-label uncertainty. Results: Adjudication increased observed precision from 78% (39/50; 95% CI 65-87%) to 90% (36/40; 77-96%), excluding 7 of 11 nominal false positives while retaining 36 of 39 nominal true positives. Six of seven nominal errors had possibly incorrect reference labels and one was genuinely ambiguous. No reviewed correct classifications in this set had apparent reference-label issues. End-to-end recall was unchanged for FDA Gold (52%) and FDA Silver (39%), and fell from 47% to 45% for MHRA. Applied to all reference pairs, vigiTwin recognised 69%, 70% and 74% of duplicates, respectively. Of 17 sampled vigiTwin false negatives, 10 were genuinely ambiguous in VigiBase and four possibly incorrectly labelled. Conclusions: Second-stage adjudication improved precision while retaining 92% of nominal true positives. Combining vigiTwin with more sensitive screening may improve end-to-end recall.",
         "matched_keywords": [
-          "reasoning"
+          "assessment"
         ]
       },
-      "relevance_score": 0.09950936178821884,
+      "relevance_score": 0.055675060093133874,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/WithinUsAI/LFM2.5-1.2B-Thinking.CodexReasoning"
+          "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27260"
         }
       ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
+      "faculty_summary": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Ob..."
     },
     {
       "type": "article",
@@ -79,7 +39,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03965772421907529,
+      "relevance_score": 0.041779597174213666,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -101,7 +61,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.031002821102681623,
+      "relevance_score": 0.03394032431346582,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -110,6 +70,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "description": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence...",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv",
+      "date": "2026-12-18T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu",
+        "source_excerpt": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse."
+      },
+      "relevance_score": 0.026607528088953412,
+      "sources": [
+        {
+          "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27408"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence..."
     },
     {
       "type": "article",
@@ -151,6 +133,28 @@
           "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
           "publisher": "Hacker News",
           "url": "https://github.com/jonathanmuller/NoModem"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "description": "Comments",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "date": "2026-12-18T08:44:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "publisher": "Hacker News",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
         }
       ],
       "faculty_summary": "Comments"
@@ -217,28 +221,6 @@
           "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
           "publisher": "Hacker News",
           "url": "https://github.com/web-casa/divemakeup"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "description": "Comments",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "Hacker News",
-      "date": "2026-12-18T08:44:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Lies, Damned Lies, and AI Benchmarks",
-          "publisher": "Hacker News",
-          "url": "https://hamel.dev/blog/posts/benchmarks/"
         }
       ],
       "faculty_summary": "Comments"
