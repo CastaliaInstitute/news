@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:05:37.507188",
+  "generated_at": "2026-12-18T17:05:15.247400",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.0549994158641256,
+      "relevance_score": 0.053718784163000695,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -61,7 +61,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.03526077014498136,
+      "relevance_score": 0.03282607602129718,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Gemini Helium",
+      "description": "Comments",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "date": "2026-12-18T16:33:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Gemini Helium",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Long Live Anna's Archive",
       "description": "Comments",
       "url": "https://murugappan.com/long-live-annas-archive/",
@@ -111,6 +133,50 @@
           "title": "Long Live Anna's Archive",
           "publisher": "Hacker News",
           "url": "https://murugappan.com/long-live-annas-archive/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "description": "Comments",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News",
+      "date": "2026-12-18T16:04:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+          "publisher": "Hacker News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anthropic's Rattle Language",
+      "description": "Comments",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Hacker News",
+      "date": "2026-12-18T16:15:01",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic's Rattle Language",
+          "publisher": "Hacker News",
+          "url": "https://github.com/anthropics/rattle"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "title": "The Future of Libjpeg-Turbo",
       "description": "Comments",
-      "url": "https://jessewaites.com/blog/post/robert-johnson",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
       "source": "Hacker News",
-      "date": "2026-12-18T15:15:43",
+      "date": "2026-12-18T14:18:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,75 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+          "title": "The Future of Libjpeg-Turbo",
           "publisher": "Hacker News",
-          "url": "https://jessewaites.com/blog/post/robert-johnson"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "description": "Comments",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "source": "Hacker News",
-      "date": "2026-12-18T13:52:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Using Apple's foundation models in Wolfram Language sessions",
-          "publisher": "Hacker News",
-          "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "description": "Comments",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "Hacker News",
-      "date": "2026-12-18T08:44:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Lies, Damned Lies, and AI Benchmarks",
-          "publisher": "Hacker News",
-          "url": "https://hamel.dev/blog/posts/benchmarks/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "IP address retention by ISPs approved in Germany",
-      "description": "Comments",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "source": "Hacker News",
-      "date": "2026-12-18T11:30:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "IP address retention by ISPs approved in Germany",
-          "publisher": "Hacker News",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+          "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
         }
       ],
       "faculty_summary": "Comments"
