@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:07:14.929720",
+  "generated_at": "2026-12-18T08:06:57.194249",
   "total_items": 10,
   "items": [
     {
@@ -70,6 +70,28 @@
     },
     {
       "type": "article",
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "description": "Comments",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Hacker News",
+      "date": "2026-12-18T05:40:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "publisher": "Hacker News",
+          "url": "https://github.com/jonathanmuller/NoModem"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Mistral 5 Nano and Flash",
       "description": "Comments",
       "url": "https://mistral.ai/news/mistral-5/",
@@ -86,28 +108,6 @@
           "title": "Mistral 5 Nano and Flash",
           "publisher": "Hacker News",
           "url": "https://mistral.ai/news/mistral-5/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Bill C-22's passage is a generational mistake",
-      "description": "Comments",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "source": "Hacker News",
-      "date": "2026-12-17T14:24:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Bill C-22's passage is a generational mistake",
-          "publisher": "Hacker News",
-          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "Bill C-22's passage is a generational mistake",
+      "description": "Comments",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "Hacker News",
+      "date": "2026-12-17T14:24:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "publisher": "Hacker News",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
       "description": "Comments",
       "url": "https://support.google.com/mail/answer/17101213?hl=en",
@@ -158,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "title": "Internet Friends",
       "description": "Comments",
-      "url": "https://github.com/jonathanmuller/NoModem",
+      "url": "https://xkcd.com/3338/",
       "source": "Hacker News",
-      "date": "2026-12-18T05:40:48",
+      "date": "2026-12-16T18:53:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "title": "Internet Friends",
           "publisher": "Hacker News",
-          "url": "https://github.com/jonathanmuller/NoModem"
+          "url": "https://xkcd.com/3338/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Goodbye Electron: Native desktop and web on Rune",
           "publisher": "Hacker News",
           "url": "https://opencode.ai/changelog/v2.6.0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "description": "Comments",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "source": "Hacker News",
-      "date": "2026-12-17T20:44:55",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Keycloak authentication bypass/account takeover vulnerability",
-          "publisher": "Hacker News",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
         }
       ],
       "faculty_summary": "Comments"
