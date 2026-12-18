@@ -1,7 +1,50 @@
 {
-  "generated_at": "2026-12-18T11:05:04.033676",
+  "generated_at": "2026-12-18T12:06:02.535823",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ITLL/LFM2.5-1.2B-Thinking-GGUF",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/ITLL/LFM2.5-1.2B-Thinking-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-18T12:04:17.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "gguf",
+          "liquid",
+          "lfm2.5",
+          "edge",
+          "llama.cpp",
+          "text-generation",
+          "en",
+          "ar",
+          "zh",
+          "fr",
+          "de",
+          "ja",
+          "ko",
+          "es",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:quantized:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ]
+      },
+      "relevance_score": 0.10458487018135501,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ITLL/LFM2.5-1.2B-Thinking-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ITLL/LFM2.5-1.2B-Thinking-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -17,7 +60,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.055675060093133874,
+      "relevance_score": 0.05524575947300503,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -39,7 +82,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.041779597174213666,
+      "relevance_score": 0.041966728920682594,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -61,7 +104,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.03394032431346582,
+      "relevance_score": 0.034092343782155685,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -83,7 +126,7 @@
         "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu",
         "source_excerpt": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse."
       },
-      "relevance_score": 0.026607528088953412,
+      "relevance_score": 0.026726703800000716,
       "sources": [
         {
           "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
@@ -92,6 +135,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence..."
+    },
+    {
+      "type": "article",
+      "title": "IP address retention by ISPs approved in Germany",
+      "description": "Comments",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "Hacker News",
+      "date": "2026-12-18T11:30:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "IP address retention by ISPs approved in Germany",
+          "publisher": "Hacker News",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -111,28 +176,6 @@
           "title": "The Hacker News community in your city",
           "publisher": "Hacker News",
           "url": "https://meet.hn"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "description": "Comments",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "Hacker News",
-      "date": "2026-12-18T05:40:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-          "publisher": "Hacker News",
-          "url": "https://github.com/jonathanmuller/NoModem"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +204,28 @@
     },
     {
       "type": "article",
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "description": "Comments",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Hacker News",
+      "date": "2026-12-18T05:40:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "publisher": "Hacker News",
+          "url": "https://github.com/jonathanmuller/NoModem"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Mistral 5 Nano and Flash",
       "description": "Comments",
       "url": "https://mistral.ai/news/mistral-5/",
@@ -177,50 +242,6 @@
           "title": "Mistral 5 Nano and Flash",
           "publisher": "Hacker News",
           "url": "https://mistral.ai/news/mistral-5/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Bill C-22's passage is a generational mistake",
-      "description": "Comments",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "source": "Hacker News",
-      "date": "2026-12-17T14:24:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Bill C-22's passage is a generational mistake",
-          "publisher": "Hacker News",
-          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "description": "Comments",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "date": "2026-12-18T05:30:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-          "publisher": "Hacker News",
-          "url": "https://github.com/web-casa/divemakeup"
         }
       ],
       "faculty_summary": "Comments"
