@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:04:59.799506",
+  "generated_at": "2026-12-19T17:04:31.265172",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07691425476977697,
+      "relevance_score": 0.0779265938684182,
       "sources": [
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -124,7 +124,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019826953348013373,
+      "relevance_score": 0.019891494652551526,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -133,6 +133,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+      "description": "Comments",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "date": "2026-12-19T16:14:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+          "publisher": "Hacker News",
+          "url": "https://github.com/the-shop/mitnc"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -158,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "The Wastefulness of Tech",
+      "title": "Low Tech Webring Directory",
       "description": "Comments",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "url": "https://emreed.net/LowTech_Directory",
       "source": "Hacker News",
-      "date": "2026-12-19T13:30:02",
+      "date": "2026-12-19T16:16:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Wastefulness of Tech",
+          "title": "Low Tech Webring Directory",
           "publisher": "Hacker News",
-          "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+          "url": "https://emreed.net/LowTech_Directory"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50962809"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Lisperati 1000 DIY handheld computer",
-      "description": "Comments",
-      "url": "https://github.com/drcode/lisperati-1000-diy",
-      "source": "Hacker News",
-      "date": "2026-12-18T15:05:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Lisperati 1000 DIY handheld computer",
-          "publisher": "Hacker News",
-          "url": "https://github.com/drcode/lisperati-1000-diy"
         }
       ],
       "faculty_summary": "Comments"
