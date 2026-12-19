@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-19T21:04:25.868662",
+  "generated_at": "2026-12-19T22:04:29.625017",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B",
+      "source": "Hugging Face",
+      "date": "2026-12-19T22:01:36.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "lfm2",
+          "text-generation",
+          "conversational",
+          "dataset:TeichAI/claude-sonnet-4.5-high-reasoning-250x",
+          "dataset:TeichAI/claude-4.5-opus-high-reasoning-250x",
+          "dataset:TeichAI/Claude-Opus-4.6-Reasoning-887x",
+          "dataset:TeichAI/Claude-Sonnet-4.6-Reasoning-1100x",
+          "dataset:TeichAI/lordx64-claude-opus-4.7-max-cleaned",
+          "dataset:armand0e/claude-opus-4.8-pi-traces",
+          "arxiv:2511.23404",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.09938070816963793,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -14,7 +54,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07541499669073612,
+      "relevance_score": 0.07575408888169273,
       "sources": [
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -36,7 +76,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.049730295750392006,
+      "relevance_score": 0.0499539005462932,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -58,7 +98,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04347982462994361,
+      "relevance_score": 0.043675325122460223,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -80,7 +120,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03892390624462537,
+      "relevance_score": 0.03909892173528707,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -102,7 +142,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026874931746680753,
+      "relevance_score": 0.026995770835558035,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -124,7 +164,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019826953348013373,
+      "relevance_score": 0.0199161022619667,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -158,11 +198,11 @@
     },
     {
       "type": "article",
-      "title": "Brilliant computer chip Din\u00e9 weaving",
+      "title": "What code looks like when you're blind",
       "description": "Comments",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "source": "Hacker News",
-      "date": "2026-12-19T17:58:06",
+      "date": "2026-12-19T14:10:05",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +211,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Brilliant computer chip Din\u00e9 weaving",
+          "title": "What code looks like when you're blind",
           "publisher": "Hacker News",
-          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+          "url": "https://quin.fyi/posts/what-code-looks-like.html"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "title": "City Wikis could make the internet kinda fun again",
       "description": "Comments",
-      "url": "https://github.com/the-shop/mitnc",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "source": "Hacker News",
-      "date": "2026-12-19T16:14:51",
+      "date": "2026-12-18T18:47:10",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +233,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "title": "City Wikis could make the internet kinda fun again",
           "publisher": "Hacker News",
-          "url": "https://github.com/the-shop/mitnc"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "description": "Comments",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "Hacker News",
-      "date": "2026-12-19T15:15:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "1Password to stop using Linux devices after fake job interview led to breach",
-          "publisher": "Hacker News",
-          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
         }
       ],
       "faculty_summary": "Comments"
