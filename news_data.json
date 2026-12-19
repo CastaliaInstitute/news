@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:04:23.587468",
+  "generated_at": "2026-12-19T20:04:47.410108",
   "total_items": 10,
   "items": [
     {
@@ -14,34 +14,12 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07726008814921252,
+      "relevance_score": 0.07541499669073612,
       "sources": [
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
           "publisher": "Hacker News",
           "url": "https://twitter.com/mark_k/status/2134189805395120497"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "description": "Comments",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "source": "Hacker News",
-      "date": "2026-12-19T15:58:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.06089516290115407,
-      "sources": [
-        {
-          "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-          "publisher": "Hacker News",
-          "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
         }
       ],
       "faculty_summary": "Comments"
@@ -58,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0499539005462932,
+      "relevance_score": 0.049730295750392006,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -80,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043675325122460223,
+      "relevance_score": 0.04359163815246448,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -102,7 +80,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039301533116770454,
+      "relevance_score": 0.03922353930833175,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -124,7 +102,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026995770835558035,
+      "relevance_score": 0.026874931746680753,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -146,7 +124,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.0199161022619667,
+      "relevance_score": 0.019826953348013373,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -158,7 +136,7 @@
     },
     {
       "type": "article",
-      "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "description": "Comments",
       "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
@@ -171,9 +149,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
           "publisher": "Hacker News",
           "url": "https://github.com/the-shop/mitnc"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "date": "2026-12-19T18:29:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968353"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50968353",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
       "source": "Hacker News",
-      "date": "2026-12-19T18:29:30",
+      "date": "2026-12-19T19:26:41",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50968353"
+          "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
         }
       ],
       "faculty_summary": "Comments"
