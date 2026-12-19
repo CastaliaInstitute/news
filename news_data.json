@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:05:02.214065",
+  "generated_at": "2026-12-19T08:04:50.821937",
   "total_items": 10,
   "items": [
     {
@@ -136,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "description": "Comments",
-      "url": "https://project-elyx.github.io/ATor/",
-      "source": "Hacker News",
-      "date": "2026-12-18T18:06:01",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anna's Archive Torrent Swarm Triage",
-          "publisher": "Hacker News",
-          "url": "https://project-elyx.github.io/ATor/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
       "description": "Comments",
       "url": "https://opendingo.com/research/2026-11-popular-websites",
@@ -180,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "title": "Anna's Archive Torrent Swarm Triage",
       "description": "Comments",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "url": "https://project-elyx.github.io/ATor/",
       "source": "Hacker News",
-      "date": "2026-12-19T01:31:44",
+      "date": "2026-12-18T18:06:01",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,9 +171,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+          "title": "Anna's Archive Torrent Swarm Triage",
           "publisher": "Hacker News",
-          "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+          "url": "https://project-elyx.github.io/ATor/"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "Muse Glimmer 1.5",
           "publisher": "Hacker News",
           "url": "https://dev.meta.ai/models/muse-glimmer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "description": "Comments",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News",
+      "date": "2026-12-19T01:31:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+          "publisher": "Hacker News",
+          "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
         }
       ],
       "faculty_summary": "Comments"
