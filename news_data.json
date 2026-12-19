@@ -1,42 +1,7 @@
 {
-  "generated_at": "2026-12-19T03:05:14.917588",
+  "generated_at": "2026-12-19T04:05:57.586603",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-MLX-6bit",
-      "description": "Downloads: 222 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-MLX-6bit",
-      "source": "Hugging Face",
-      "date": "2026-12-19T03:05:01.000Z",
-      "metadata": {
-        "downloads": 222,
-        "likes": 0,
-        "tags": [
-          "mlx",
-          "safetensors",
-          "qwen3",
-          "quantized",
-          "text-generation",
-          "conversational",
-          "arxiv:2505.09388",
-          "base_model:Qwen/Qwen3-4B-Thinking-2507",
-          "base_model:quantized:Qwen/Qwen3-4B-Thinking-2507",
-          "license:apache-2.0",
-          "6-bit",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.13845460783109012,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-MLX-6bit",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-MLX-6bit"
-        }
-      ],
-      "faculty_summary": "Downloads: 222 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Learning a Distribution Can Be Exponentially Easier Than Learning Its Score",
@@ -49,7 +14,7 @@
         "author": "Kundan Baliga",
         "source_excerpt": "arXiv:2612.27425v1 Announce Type: new \nAbstract: Diffusion models learn a distribution through scores. We compare the samples needed to learn a law $p$ on $\\mathbb{R}^d$ and its score $\\nabla \\log p$, the gradient of the log-density of the data law itself. For laws whose log-density has bounded curvature and whose posterior given a Gaussian-noised sample has bounded covariance, and for every large degree $m$, the score to total squared error $d/m$, the law to squared total variation (TV) $d/m^2$ below a small constant, and, for $m \\leq d$, the law to squared Wasserstein error $d/m^3$ each cost $\\binom{d+m}{m}^{\\Theta(1)}$ samples. The score of a law in the class with squared error $\\delta^2$ certifies a KL error $O(\\delta^2)$; at this matched accuracy and constant $\\delta$, the score costs $e^{\\Theta(d)}$ samples, the law in TV $d^{\\Theta(\\sqrt{d})}$. Nearly Gaussian, strongly log-concave laws attain the lower bounds. The exponential cost lies at small noise: the integrated score error that controls a diffusion sampler costs $d^{\\Theta(\\sqrt{d})}$ samples, as much as the law."
       },
-      "relevance_score": 0.0840881249380963,
+      "relevance_score": 0.08773244378624713,
       "sources": [
         {
           "title": "Learning a Distribution Can Be Exponentially Easier Than Learning Its Score",
@@ -58,28 +23,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.27425v1 Announce Type: new \nAbstract: Diffusion models learn a distribution through scores. We compare the samples needed to learn a law $p$ on $\\mathbb{R}^d$ and its score $\\nabla \\log p$, the gradient of the log-density of the data law itself. For laws whose log-density has bounded c..."
-    },
-    {
-      "type": "article",
-      "title": "Landau theory of regularized neural networks: critical exponents and initialization",
-      "description": "arXiv:2612.27377v1 Announce Type: new \nAbstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transi...",
-      "url": "https://arxiv.org/abs/2612.27377",
-      "source": "arXiv",
-      "date": "2026-12-18T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Joydeep Chakravarty, Diksha Jain, Ioanna Kourkoulou, Alexander Maloney",
-        "source_excerpt": "arXiv:2612.27377v1 Announce Type: new \nAbstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transition depending on the degree of the regularizer relative to the network depth. Continuous phase transitions occur when the degree of the regularizer equals depth, and related scaling exponents can be derived using mean-field theory and confirmed experimentally. This mean-field theory provides a novel approach to weight initialization, in some cases leading to faster and more effective training."
-      },
-      "relevance_score": 0.07775553170150672,
-      "sources": [
-        {
-          "title": "Landau theory of regularized neural networks: critical exponents and initialization",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.27377"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.27377v1 Announce Type: new \nAbstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transi..."
     },
     {
       "type": "article",
@@ -93,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0761326896738211,
+      "relevance_score": 0.08009715206489926,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -118,7 +61,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.07571430595821504,
+      "relevance_score": 0.0791969745709209,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -130,25 +73,25 @@
     },
     {
       "type": "article",
-      "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
-      "description": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, pr...",
-      "url": "https://arxiv.org/abs/2612.27266",
+      "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+      "description": "arXiv:2612.27377v1 Announce Type: new \nAbstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transi...",
+      "url": "https://arxiv.org/abs/2612.27377",
       "source": "arXiv",
       "date": "2026-12-18T05:00:00",
       "metadata": {
         "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Jiansheng Wu, Xing Zhang, Xiaoli Luo",
-        "source_excerpt": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating any individual learner. Base regressors are selected round-robin from a heterogeneous pool of five ELM variants to enrich feature representation. Validated on 888 months of rainfall data from Guangxi, China, DBW-ELM outperforms ELM-AdaBoost, Voting-ELM, XGBoost and LSTM, reducing the testing RMSE by 44.1\\% with an NSE of 0.9466 at Liuzhou station and achieving consistent improvements at Guilin and Nanning stations. It also markedly outperforms the climatology and seasonal persistence reference forecasts. DBW-ELM is an accurate, robust and efficient method for operational monthly rainfall forecasting."
+        "author": "Joydeep Chakravarty, Diksha Jain, Ioanna Kourkoulou, Alexander Maloney",
+        "source_excerpt": "arXiv:2612.27377v1 Announce Type: new \nAbstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transition depending on the degree of the regularizer relative to the network depth. Continuous phase transitions occur when the degree of the regularizer equals depth, and related scaling exponents can be derived using mean-field theory and confirmed experimentally. This mean-field theory provides a novel approach to weight initialization, in some cases leading to faster and more effective training."
       },
-      "relevance_score": 0.06691813493588529,
+      "relevance_score": 0.07648839815851538,
       "sources": [
         {
-          "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+          "title": "Landau theory of regularized neural networks: critical exponents and initialization",
           "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.27266"
+          "url": "https://arxiv.org/abs/2612.27377"
         }
       ],
-      "faculty_summary": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, pr..."
+      "faculty_summary": "arXiv:2612.27377v1 Announce Type: new \nAbstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transi..."
     },
     {
       "type": "article",
@@ -162,7 +105,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.06575670650735672,
+      "relevance_score": 0.07344777702157256,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -171,6 +114,28 @@
         }
       ],
       "faculty_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "type": "article",
+      "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+      "description": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, pr...",
+      "url": "https://arxiv.org/abs/2612.27266",
+      "source": "arXiv",
+      "date": "2026-12-18T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Jiansheng Wu, Xing Zhang, Xiaoli Luo",
+        "source_excerpt": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating any individual learner. Base regressors are selected round-robin from a heterogeneous pool of five ELM variants to enrich feature representation. Validated on 888 months of rainfall data from Guangxi, China, DBW-ELM outperforms ELM-AdaBoost, Voting-ELM, XGBoost and LSTM, reducing the testing RMSE by 44.1\\% with an NSE of 0.9466 at Liuzhou station and achieving consistent improvements at Guilin and Nanning stations. It also markedly outperforms the climatology and seasonal persistence reference forecasts. DBW-ELM is an accurate, robust and efficient method for operational monthly rainfall forecasting."
+      },
+      "relevance_score": 0.0700320575875709,
+      "sources": [
+        {
+          "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27266"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, pr..."
     },
     {
       "type": "article",
@@ -184,7 +149,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05538361228027764,
+      "relevance_score": 0.05527186074817841,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -206,7 +171,7 @@
         "author": "Jaejin Lee, Woosang Cho, Kabsoo Jang, George Runger",
         "source_excerpt": "arXiv:2612.27419v1 Announce Type: new \nAbstract: Lithography scheduling in semiconductor manufacturing requires efficiently pairing machines and reticles to minimize makespan under dual-resource constraints (DRC), where sequence-dependent transfer and setup penalties further complicate the problem. Exact methods such as mixed integer programming and constraint programming perform well on small and medium instances but fail to scale within realistic time spans for industrial-size problems. We propose a graph reinforcement learning framework that learns a dispatching policy delivering high-quality makespan solutions within a realistic time frame. A heterogeneous Graph Attention Network over job, machine, and reticle nodes is trained via Heuristic-Anchored parallel episodic rollout, which generates diverse trajectories by anchoring each episode's initial dispatch to different heuristic rules. A reticle-edge pruning strategy restricts reticle-reticle edges to only those relevant to pending decisions, enabling scalability to hundreds of reticles. Experiments show competitive solution quality on small and medium instances with significantly faster inference, and superior quality and efficiency on industrial-size instances. Rollout with beam search under the same time budget widens the performance gap further."
       },
-      "relevance_score": 0.04775630472260673,
+      "relevance_score": 0.049187203692682036,
       "sources": [
         {
           "title": "Heterogeneous Graph Reinforcement Learning with Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling",
@@ -228,7 +193,7 @@
         "author": "Ghazaleh Khodabandelou, Marius George Linguraru, Syed Muhammad Anwar",
         "source_excerpt": "arXiv:2612.27307v1 Announce Type: new \nAbstract: Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency features to assign each recording window to four banks of eight learned prototypes. A signal-dependent gate weights the contribution of each bank. We show that these weighted affinities define a bipartite graph between windows and prototypes. The overlap between the gate weights bounds the similarity of two windows. The resulting window and channel kernels are positive semidefinite with rank at most 32, so channel similarities can be computed without constructing a full window similarity matrix. On an internal patient-disjoint split of Omni-iEEG, channel localization yielded an area under the receiver operating characteristic curve (AUROC) of 0.855 for SMANet and 0.740 for a raw waveform baseline. The corresponding areas under the precision-recall curve were 0.460 and 0.300. Across the three sources with channel labels, the AUROC differences ranged from 0.115 to 0.120. A separate outcome head conditioned on the recorded resection yielded an AUROC of 0.775 for Engel class I. These single-run results describe discrimination within the study cohort. The graph formulation identifies how prototype selection constrains similarity across recordings."
       },
-      "relevance_score": 0.04746522992862217,
+      "relevance_score": 0.04741156874460722,
       "sources": [
         {
           "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
@@ -237,6 +202,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.27307v1 Announce Type: new \nAbstract: Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency fe..."
+    },
+    {
+      "type": "article",
+      "title": "$\\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \\& ensemble deep Randomized Learning",
+      "description": "arXiv:2612.27321v1 Announce Type: new \nAbstract: RVFL networks enable efficient training by keeping the random input-to-hidden weights fixed and estimating only the output weights using standard ridge regularization. The output layer of RVFL combines the hidden features with the original inputs, ...",
+      "url": "https://arxiv.org/abs/2612.27321",
+      "source": "arXiv",
+      "date": "2026-12-18T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "A. Rahaman, M. Sajid, M. Tanveer",
+        "source_excerpt": "arXiv:2612.27321v1 Announce Type: new \nAbstract: RVFL networks enable efficient training by keeping the random input-to-hidden weights fixed and estimating only the output weights using standard ridge regularization. The output layer of RVFL combines the hidden features with the original inputs, which reach it through the direct link. However, extreme hidden activations in RVFL networks can influence the model's predictions, and direct links can carry redundant information from correlated inputs, which can hinder prediction. Standard ridge regularization also penalizes output weights individually, even when the corresponding features are strongly related.} To address these limitations, we propose the $\\mathbf{Core}$ $\\mathbf{E\\!x}$tension of RVFL ($\\mathbf{CoreX}$-RVFL), a unified framework {with three complementary modules.} $(i)$ $\\mathbf{CoreX}$-RVFL-S (\\textit{Stabilization Module}) {uses the mean of the non-extreme activations of each hidden feature and centers all activations of that feature using this mean, so that extreme activations have less influence on the center used for the output layer.} $(ii)$ $\\mathbf{CoreX}$-RVFL-B (\\textit{Balancing Module}) {uses signed Pearson correlation to select input features for the direct link and thereby limit the redundant information passed to the output layer.} $(iii)$ $\\mathbf{CoreX}$-RVFL-G (\\textit{Graph Structuring Module}) {incorporates relationships among the combined input and hidden features into output-weight estimation. It connects pairs of features in an undirected graph when their absolute Pearson correlation exceeds a threshold. The resulting graph Laplacian penalizes differences between the output-weight vectors of connected features.} We further introduce $\\mathbf{CoreX}$- ensemble deep RVFL ($\\mathbf{CoreX}$-edRVFL), which {applies the same modules at each layer of an ensemble deep network and combines the layer predictions by majority voting."
+      },
+      "relevance_score": 0.046358232499539985,
+      "sources": [
+        {
+          "title": "$\\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \\& ensemble deep Randomized Learning",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27321"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.27321v1 Announce Type: new \nAbstract: RVFL networks enable efficient training by keeping the random input-to-hidden weights fixed and estimating only the output weights using standard ridge regularization. The output layer of RVFL combines the hidden features with the original inputs, ..."
     }
   ]
 }
