@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:05:02.083453",
+  "generated_at": "2026-12-19T00:08:26.558379",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05904525411070604,
+      "relevance_score": 0.05714164701850982,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -39,7 +39,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.05604720932931698,
+      "relevance_score": 0.055368302645757525,
       "sources": [
         {
           "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.05036791269994323,
+      "relevance_score": 0.05150504799922788,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +83,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.041565796074409966,
+      "relevance_score": 0.04280764765048544,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.03133397118220072,
+      "relevance_score": 0.030341970683098192,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -127,7 +127,7 @@
         "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu",
         "source_excerpt": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse."
       },
-      "relevance_score": 0.026748010084299376,
+      "relevance_score": 0.02705380343023374,
       "sources": [
         {
           "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
@@ -149,7 +149,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.022867729686307257,
+      "relevance_score": 0.02422509851052732,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -183,7 +183,7 @@
     },
     {
       "type": "article",
-      "title": "Muse Glimmer 30B",
+      "title": "Muse Glimmer 1.5",
       "description": "Comments",
       "url": "https://dev.meta.ai/models/muse-glimmer",
       "source": "Hacker News",
@@ -196,7 +196,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Muse Glimmer 30B",
+          "title": "Muse Glimmer 1.5",
           "publisher": "Hacker News",
           "url": "https://dev.meta.ai/models/muse-glimmer"
         }
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
       "description": "Comments",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
-      "date": "2026-12-18T20:56:56",
+      "date": "2026-12-18T23:17:24",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
           "publisher": "Hacker News",
-          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
         }
       ],
       "faculty_summary": "Comments"
