@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:04:53.704265",
+  "generated_at": "2026-12-19T10:04:36.426264",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04962623695738356,
+      "relevance_score": 0.04988223683118514,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04345650504800834,
+      "relevance_score": 0.04349530963793988,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.038779617384926766,
+      "relevance_score": 0.03934306287302803,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: How can one help improve open models?",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50960937",
+      "url": "https://portwatch-vi.xyz/",
       "source": "Hacker News",
-      "date": "2026-12-19T03:07:18",
+      "date": "2026-12-18T21:47:17",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: How can one help improve open models?",
+          "title": "GTA VI Now Playable at 30 FPS on Linux",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50960937"
+          "url": "https://portwatch-vi.xyz/"
         }
       ],
       "faculty_summary": "Comments"
