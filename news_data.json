@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:04:31.265172",
+  "generated_at": "2026-12-19T18:04:58.332126",
   "total_items": 10,
   "items": [
     {
@@ -14,12 +14,34 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.0779265938684182,
+      "relevance_score": 0.07726008814921252,
       "sources": [
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
           "publisher": "Hacker News",
           "url": "https://twitter.com/mark_k/status/2134189805395120497"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "description": "Comments",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "source": "Hacker News",
+      "date": "2026-12-19T15:58:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.06089516290115407,
+      "sources": [
+        {
+          "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+          "publisher": "Hacker News",
+          "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
         }
       ],
       "faculty_summary": "Comments"
@@ -36,7 +58,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.049730295750392006,
+      "relevance_score": 0.0499539005462932,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -58,7 +80,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04351247877454345,
+      "relevance_score": 0.043675325122460223,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -80,7 +102,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03892390624462537,
+      "relevance_score": 0.039301533116770454,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -102,7 +124,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026874931746680753,
+      "relevance_score": 0.026995770835558035,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -124,7 +146,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019891494652551526,
+      "relevance_score": 0.0199161022619667,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -196,28 +218,6 @@
           "title": "Low Tech Webring Directory",
           "publisher": "Hacker News",
           "url": "https://emreed.net/LowTech_Directory"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "date": "2026-12-19T08:04:59",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50962809"
         }
       ],
       "faculty_summary": "Comments"
