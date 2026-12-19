@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:04:50.821937",
+  "generated_at": "2026-12-19T09:04:53.704265",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Expanding our safeguards on AI research",
-      "description": "Comments",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "date": "2026-12-19T01:45:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.05516270498143826,
-      "sources": [
-        {
-          "title": "Expanding our safeguards on AI research",
-          "publisher": "Hacker News",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04450254237018791,
+      "relevance_score": 0.04962623695738356,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -45,28 +23,6 @@
         }
       ],
       "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-    },
-    {
-      "type": "article",
-      "title": "How scientists really use AI, according to new data",
-      "description": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI Blog",
-      "date": "2026-12-15T15:00:00",
-      "metadata": {
-        "feed_url": "https://blog.google/technology/ai/rss/",
-        "author": "Juan Mateos-Garcia",
-        "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
-      },
-      "relevance_score": 0.03912708744271731,
-      "sources": [
-        {
-          "title": "How scientists really use AI, according to new data",
-          "publisher": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-        }
-      ],
-      "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
     },
     {
       "type": "article",
@@ -80,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.03895716344991439,
+      "relevance_score": 0.04345650504800834,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -89,6 +45,28 @@
         }
       ],
       "faculty_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "type": "article",
+      "title": "How scientists really use AI, according to new data",
+      "description": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T15:00:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Juan Mateos-Garcia",
+        "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
+      },
+      "relevance_score": 0.038779617384926766,
+      "sources": [
+        {
+          "title": "How scientists really use AI, according to new data",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+        }
+      ],
+      "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
     },
     {
       "type": "article",
@@ -102,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.023972535434337465,
+      "relevance_score": 0.026778399463565566,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -124,7 +102,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.017657228378262165,
+      "relevance_score": 0.019768502565183015,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -133,28 +111,6 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-    },
-    {
-      "type": "article",
-      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-      "description": "Comments",
-      "url": "https://opendingo.com/research/2026-11-popular-websites",
-      "source": "Hacker News",
-      "date": "2026-12-19T05:17:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-          "publisher": "Hacker News",
-          "url": "https://opendingo.com/research/2026-11-popular-websites"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -218,6 +174,50 @@
           "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
           "publisher": "Hacker News",
           "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Gemini Helium",
+      "description": "Comments",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "date": "2026-12-18T16:33:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Gemini Helium",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: How can one help improve open models?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "date": "2026-12-19T03:07:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: How can one help improve open models?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50960937"
         }
       ],
       "faculty_summary": "Comments"
