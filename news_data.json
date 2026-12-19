@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:04:47.410108",
+  "generated_at": "2026-12-19T21:04:25.868662",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04359163815246448,
+      "relevance_score": 0.04347982462994361,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -80,7 +80,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03922353930833175,
+      "relevance_score": 0.03892390624462537,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -136,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "description": "Comments",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "date": "2026-12-19T16:14:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "publisher": "Hacker News",
-          "url": "https://github.com/the-shop/mitnc"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50968353",
@@ -180,7 +158,7 @@
     },
     {
       "type": "article",
-      "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+      "title": "Brilliant computer chip Din\u00e9 weaving",
       "description": "Comments",
       "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
       "source": "Hacker News",
@@ -193,7 +171,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+          "title": "Brilliant computer chip Din\u00e9 weaving",
           "publisher": "Hacker News",
           "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
         }
@@ -202,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "description": "Comments",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
-      "date": "2026-12-19T19:26:41",
+      "date": "2026-12-19T16:14:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
           "publisher": "Hacker News",
-          "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
+          "url": "https://github.com/the-shop/mitnc"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "description": "Comments",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "Hacker News",
+      "date": "2026-12-19T15:15:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "1Password to stop using Linux devices after fake job interview led to breach",
+          "publisher": "Hacker News",
+          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
         }
       ],
       "faculty_summary": "Comments"
