@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:05:35.352874",
+  "generated_at": "2026-12-19T07:05:02.214065",
   "total_items": 10,
   "items": [
     {
@@ -158,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "description": "Comments",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "source": "Hacker News",
+      "date": "2026-12-19T05:17:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+          "publisher": "Hacker News",
+          "url": "https://opendingo.com/research/2026-11-popular-websites"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "description": "Comments",
       "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
@@ -196,28 +218,6 @@
           "title": "Muse Glimmer 1.5",
           "publisher": "Hacker News",
           "url": "https://dev.meta.ai/models/muse-glimmer"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: How can one help improve open models?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "source": "Hacker News",
-      "date": "2026-12-19T03:07:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: How can one help improve open models?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50960937"
         }
       ],
       "faculty_summary": "Comments"
