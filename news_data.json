@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:08:26.558379",
+  "generated_at": "2026-12-19T01:05:18.794783",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.05150504799922788,
+      "relevance_score": 0.053000399602723354,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +83,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.04280764765048544,
+      "relevance_score": 0.043048830033597975,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -105,7 +105,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.030341970683098192,
+      "relevance_score": 0.030395396818503128,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -161,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "description": "Comments",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "date": "2026-12-18T23:17:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "publisher": "Hacker News",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Anna's Archive Torrent Swarm Triage",
       "description": "Comments",
       "url": "https://project-elyx.github.io/ATor/",
@@ -199,28 +221,6 @@
           "title": "Muse Glimmer 1.5",
           "publisher": "Hacker News",
           "url": "https://dev.meta.ai/models/muse-glimmer"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "description": "Comments",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "Hacker News",
-      "date": "2026-12-18T23:17:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "publisher": "Hacker News",
-          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
         }
       ],
       "faculty_summary": "Comments"
