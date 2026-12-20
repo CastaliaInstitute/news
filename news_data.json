@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T03:05:04.081156",
+  "generated_at": "2026-12-20T04:05:32.551379",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B",
+      "source": "Hugging Face",
+      "date": "2026-12-20T04:03:11.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "lfm2",
+          "text-generation",
+          "conversational",
+          "dataset:TeichAI/claude-sonnet-4.5-high-reasoning-250x",
+          "dataset:TeichAI/claude-4.5-opus-high-reasoning-250x",
+          "dataset:TeichAI/Claude-Opus-4.6-Reasoning-887x",
+          "dataset:TeichAI/Claude-Sonnet-4.6-Reasoning-1100x",
+          "dataset:TeichAI/lordx64-claude-opus-4.7-max-cleaned",
+          "dataset:armand0e/claude-opus-4.8-pi-traces",
+          "dataset:greghavens/fable-5-coding-and-debugging-traces",
+          "dataset:lordx64/agentic-distill-fable-5-sft",
+          "dataset:armand0e/Fable-5-Chat",
+          "dataset:AlinCiocan/fable-5-claude-code-traces",
+          "dataset:drkylj/prophet-claude-traces",
+          "dataset:atmike/fable-5.1-premium",
+          "arxiv:2511.23404",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.0989358579632723,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -14,7 +60,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04976385790016485,
+      "relevance_score": 0.049730295750392006,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +82,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043286926162918606,
+      "relevance_score": 0.04347982462994361,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +104,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.038751220133098535,
+      "relevance_score": 0.03892390624462537,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +126,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026755700972880294,
+      "relevance_score": 0.026874931746680753,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -102,7 +148,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019738990966859375,
+      "relevance_score": 0.019826953348013373,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -111,28 +157,6 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-    },
-    {
-      "type": "article",
-      "title": "Don't pay Claude API rates",
-      "description": "Comments",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "date": "2026-12-19T22:47:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Don't pay Claude API rates",
-          "publisher": "Hacker News",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -152,6 +176,28 @@
           "title": "Claudnt: A chatbot that refuses every request",
           "publisher": "Hacker News",
           "url": "https://www.daniellitt.com/research-preview/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Don't pay Claude API rates",
+      "description": "Comments",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "date": "2026-12-19T22:47:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Don't pay Claude API rates",
+          "publisher": "Hacker News",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +242,6 @@
           "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
           "publisher": "Hacker News",
           "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What code looks like when you're blind",
-      "description": "Comments",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "source": "Hacker News",
-      "date": "2026-12-19T14:10:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What code looks like when you're blind",
-          "publisher": "Hacker News",
-          "url": "https://quin.fyi/posts/what-code-looks-like.html"
         }
       ],
       "faculty_summary": "Comments"
