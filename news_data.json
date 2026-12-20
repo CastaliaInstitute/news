@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:05:19.438063",
+  "generated_at": "2026-12-20T14:04:45.661470",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0495096670358883,
+      "relevance_score": 0.049929341670436965,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043398243624168054,
+      "relevance_score": 0.043286926162918606,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039078582479223245,
+      "relevance_score": 0.03880453515530873,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026778399463565566,
+      "relevance_score": 0.026798323215423952,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "The reconstructed Simula 1986 standard is now available",
+      "title": "40C3 \u2013 Schedule Calendar",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50929628",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
       "source": "Hacker News",
-      "date": "2026-12-17T02:15:52",
+      "date": "2026-12-20T10:20:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The reconstructed Simula 1986 standard is now available",
+          "title": "40C3 \u2013 Schedule Calendar",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50929628"
+          "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
         }
       ],
       "faculty_summary": "Comments"
