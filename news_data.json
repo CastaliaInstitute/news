@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:06:51.125201",
+  "generated_at": "2026-12-20T23:04:25.561367",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0501422397946723,
+      "relevance_score": 0.04988223683118514,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04345650504800834,
+      "relevance_score": 0.0435691393315933,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03900996850927354,
+      "relevance_score": 0.03931433492112924,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -114,7 +114,7 @@
     },
     {
       "type": "article",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "description": "Comments",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "source": "Hacker News",
@@ -127,31 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "title": "I got a live feed of everyone's Gemini chat titles",
           "publisher": "Hacker News",
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "description": "Comments",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "source": "Hacker News",
-      "date": "2026-12-20T18:22:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "3FS: High Performance Distributed Filesystem",
-          "publisher": "Hacker News",
-          "url": "https://github.com/deepseek-ai/3fs"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "A 17 year old macOS bug",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
       "description": "Comments",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
       "source": "Hacker News",
-      "date": "2026-12-20T18:11:16",
+      "date": "2026-12-17T14:00:17",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A 17 year old macOS bug",
+          "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
           "publisher": "Hacker News",
-          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+          "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "description": "Comments",
+      "url": "https://github.com/wojfil/iskierka",
+      "source": "Hacker News",
+      "date": "2026-12-20T20:53:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Iskierka \u2013 programming language for synthetic data generation",
+          "publisher": "Hacker News",
+          "url": "https://github.com/wojfil/iskierka"
         }
       ],
       "faculty_summary": "Comments"
