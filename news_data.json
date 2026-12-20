@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:06:45.415984",
+  "generated_at": "2026-12-20T09:05:01.886514",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03887994859137921,
+      "relevance_score": 0.038908629994419734,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026755700972880294,
+      "relevance_score": 0.026778399463565566,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -136,6 +136,50 @@
     },
     {
       "type": "article",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "source": "Hacker News",
+      "date": "2026-12-17T02:15:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The reconstructed Simula 1986 standard is now available",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50929628"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "description": "Comments",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "Hacker News",
+      "date": "2026-12-20T07:48:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "publisher": "Hacker News",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50968353",
@@ -174,50 +218,6 @@
           "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
           "publisher": "Hacker News",
           "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "source": "Hacker News",
-      "date": "2026-12-17T02:15:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The reconstructed Simula 1986 standard is now available",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50929628"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Don't pay Claude API rates",
-      "description": "Comments",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "date": "2026-12-19T22:47:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Don't pay Claude API rates",
-          "publisher": "Hacker News",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ],
       "faculty_summary": "Comments"
