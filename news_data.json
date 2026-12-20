@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:05:58.097953",
+  "generated_at": "2026-12-20T19:04:50.663328",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0495096670358883,
+      "relevance_score": 0.04976385790016485,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043398243624168054,
+      "relevance_score": 0.043286926162918606,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03910408138275958,
+      "relevance_score": 0.038933797445196594,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -114,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "It's already too late",
+      "title": "3FS: High Performance Distributed Filesystem",
       "description": "Comments",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "url": "https://github.com/deepseek-ai/3fs",
       "source": "Hacker News",
-      "date": "2026-12-20T16:41:00",
+      "date": "2026-12-20T18:22:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +127,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "It's already too late",
+          "title": "3FS: High Performance Distributed Filesystem",
           "publisher": "Hacker News",
-          "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+          "url": "https://github.com/deepseek-ai/3fs"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mistral 5 Architecture Notes",
+      "description": "Comments",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": "Hacker News",
+      "date": "2026-12-18T14:51:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mistral 5 Architecture Notes",
+          "publisher": "Hacker News",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News",
+      "date": "2026-12-20T15:06:01",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What are your predictions for 2027?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50977627"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Block Anthropic traffic from your websites",
+      "title": "A 17 year old macOS bug",
       "description": "Comments",
-      "url": "https://github.com/LEXUGE/robotic",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "source": "Hacker News",
-      "date": "2026-12-20T12:37:23",
+      "date": "2026-12-20T18:11:16",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,53 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Block Anthropic traffic from your websites",
+          "title": "A 17 year old macOS bug",
           "publisher": "Hacker News",
-          "url": "https://github.com/LEXUGE/robotic"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "description": "Comments",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "source": "Hacker News",
-      "date": "2026-12-20T07:48:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "publisher": "Hacker News",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "description": "Comments",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-20T15:23:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
         }
       ],
       "faculty_summary": "Comments"
