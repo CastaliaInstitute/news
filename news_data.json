@@ -1,53 +1,7 @@
 {
-  "generated_at": "2026-12-20T01:04:55.200310",
+  "generated_at": "2026-12-20T02:05:15.859078",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B",
-      "source": "Hugging Face",
-      "date": "2026-12-20T01:04:46.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "lfm2",
-          "text-generation",
-          "conversational",
-          "dataset:TeichAI/claude-sonnet-4.5-high-reasoning-250x",
-          "dataset:TeichAI/claude-4.5-opus-high-reasoning-250x",
-          "dataset:TeichAI/Claude-Opus-4.6-Reasoning-887x",
-          "dataset:TeichAI/Claude-Sonnet-4.6-Reasoning-1100x",
-          "dataset:TeichAI/lordx64-claude-opus-4.7-max-cleaned",
-          "dataset:armand0e/claude-opus-4.8-pi-traces",
-          "dataset:greghavens/fable-5-coding-and-debugging-traces",
-          "dataset:lordx64/agentic-distill-fable-5-sft",
-          "dataset:armand0e/Fable-5-Chat",
-          "dataset:AlinCiocan/fable-5-claude-code-traces",
-          "dataset:drkylj/prophet-claude-traces",
-          "dataset:atmike/fable-5.1-premium",
-          "arxiv:2511.23404",
-          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
-          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
-          "license:other",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.09938070816963793,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -60,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07575408888169273,
+      "relevance_score": 0.07541499669073612,
       "sources": [
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -82,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0502103721792905,
+      "relevance_score": 0.049985619359180514,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -104,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043675325122460223,
+      "relevance_score": 0.04347982462994361,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -126,7 +80,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03909892173528707,
+      "relevance_score": 0.03892390624462537,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -148,7 +102,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026995770835558035,
+      "relevance_score": 0.026874931746680753,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -170,7 +124,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.0199161022619667,
+      "relevance_score": 0.019826953348013373,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -242,6 +196,28 @@
           "title": "What code looks like when you're blind",
           "publisher": "Hacker News",
           "url": "https://quin.fyi/posts/what-code-looks-like.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "description": "Comments",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "source": "Hacker News",
+      "date": "2026-12-19T03:48:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+          "publisher": "Hacker News",
+          "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
         }
       ],
       "faculty_summary": "Comments"
