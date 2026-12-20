@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:09:41.162572",
+  "generated_at": "2026-12-20T07:05:17.120686",
   "total_items": 10,
   "items": [
     {
@@ -180,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "description": "Comments",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "source": "Hacker News",
-      "date": "2026-12-20T03:36:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "AMD's Venice SoC: Navigating the Data Canals",
-          "publisher": "Hacker News",
-          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Don't pay Claude API rates",
       "description": "Comments",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -218,6 +196,28 @@
           "title": "Don't pay Claude API rates",
           "publisher": "Hacker News",
           "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "description": "Comments",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "source": "Hacker News",
+      "date": "2026-12-20T03:36:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AMD's Venice SoC: Navigating the Data Canals",
+          "publisher": "Hacker News",
+          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
         }
       ],
       "faculty_summary": "Comments"
