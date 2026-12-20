@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:04:50.663328",
+  "generated_at": "2026-12-20T20:04:25.808392",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043286926162918606,
+      "relevance_score": 0.043398243624168054,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.038933797445196594,
+      "relevance_score": 0.03923637056264828,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -158,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "A 17 year old macOS bug",
+      "description": "Comments",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "source": "Hacker News",
+      "date": "2026-12-20T18:11:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A 17 year old macOS bug",
+          "publisher": "Hacker News",
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Ask HN: What are your predictions for 2027?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50977627",
@@ -196,28 +218,6 @@
           "title": "Show HN: A web browser for going down rabbit holes",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50975131"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A 17 year old macOS bug",
-      "description": "Comments",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "source": "Hacker News",
-      "date": "2026-12-20T18:11:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A 17 year old macOS bug",
-          "publisher": "Hacker News",
-          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
         }
       ],
       "faculty_summary": "Comments"
