@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:05:06.855949",
+  "generated_at": "2026-12-20T16:05:17.628052",
   "total_items": 10,
   "items": [
     {
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "We Still Need to Memorise",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "description": "Comments",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
       "source": "Hacker News",
-      "date": "2026-12-18T00:31:00",
+      "date": "2026-12-19T14:15:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "We Still Need to Memorise",
+          "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
           "publisher": "Hacker News",
-          "url": "https://www.dcaulfield.com/memorisation-chatgpt"
+          "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
         }
       ],
       "faculty_summary": "Comments"
