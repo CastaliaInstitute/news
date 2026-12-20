@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:04:44.229127",
+  "generated_at": "2026-12-20T22:06:51.125201",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04988223683118514,
+      "relevance_score": 0.0501422397946723,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.0435691393315933,
+      "relevance_score": 0.04345650504800834,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039210612164847385,
+      "relevance_score": 0.03900996850927354,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026778399463565566,
+      "relevance_score": 0.026755700972880294,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -111,6 +111,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "description": "Comments",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "date": "2026-12-20T19:52:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "publisher": "Hacker News",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -174,28 +196,6 @@
           "title": "Ask HN: What are your predictions for 2027?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50977627"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "description": "Comments",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "date": "2026-12-20T19:52:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "publisher": "Hacker News",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
         }
       ],
       "faculty_summary": "Comments"
