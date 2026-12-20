@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:05:17.628052",
+  "generated_at": "2026-12-20T17:04:55.017894",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043286926162918606,
+      "relevance_score": 0.04349530963793988,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03880453515530873,
+      "relevance_score": 0.03936908335731998,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "It's (Already) Too Late",
+      "description": "Comments",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "source": "Hacker News",
+      "date": "2026-12-20T16:41:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "It's (Already) Too Late",
+          "publisher": "Hacker News",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: A web browser for going down rabbit holes",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50975131",
@@ -196,28 +218,6 @@
           "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
           "publisher": "Hacker News",
           "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "description": "Comments",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "source": "Hacker News",
-      "date": "2026-12-19T14:15:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-          "publisher": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
         }
       ],
       "faculty_summary": "Comments"
