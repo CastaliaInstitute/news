@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:04:50.734234",
+  "generated_at": "2026-12-20T00:08:43.410357",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04347982462994361,
+      "relevance_score": 0.04358909116351661,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -158,7 +158,7 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
@@ -171,7 +171,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50968353"
         }
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "title": "City Wikis could make the internet kinda fun again",
       "description": "Comments",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "source": "Hacker News",
-      "date": "2026-12-19T20:02:01",
+      "date": "2026-12-18T18:47:10",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+          "title": "City Wikis could make the internet kinda fun again",
           "publisher": "Hacker News",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
         }
       ],
       "faculty_summary": "Comments"
