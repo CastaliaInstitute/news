@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:04:45.661470",
+  "generated_at": "2026-12-20T15:05:06.855949",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.049929341670436965,
+      "relevance_score": 0.0495096670358883,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -180,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "description": "Comments",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "source": "Hacker News",
+      "date": "2026-12-17T15:51:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+          "publisher": "Hacker News",
+          "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "We Still Need to Memorise",
       "description": "Comments",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
@@ -196,28 +218,6 @@
           "title": "We Still Need to Memorise",
           "publisher": "Hacker News",
           "url": "https://www.dcaulfield.com/memorisation-chatgpt"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "40C3 \u2013 Schedule Calendar",
-      "description": "Comments",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "source": "Hacker News",
-      "date": "2026-12-20T10:20:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "40C3 \u2013 Schedule Calendar",
-          "publisher": "Hacker News",
-          "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
         }
       ],
       "faculty_summary": "Comments"
