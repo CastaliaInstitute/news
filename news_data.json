@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:04:55.017894",
+  "generated_at": "2026-12-20T18:05:58.097953",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04349530963793988,
+      "relevance_score": 0.043398243624168054,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03936908335731998,
+      "relevance_score": 0.03910408138275958,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -114,29 +114,7 @@
     },
     {
       "type": "article",
-      "title": "Block Anthropic traffic from your websites",
-      "description": "Comments",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "date": "2026-12-20T12:37:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Block Anthropic traffic from your websites",
-          "publisher": "Hacker News",
-          "url": "https://github.com/LEXUGE/robotic"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "It's (Already) Too Late",
+      "title": "It's already too late",
       "description": "Comments",
       "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
       "source": "Hacker News",
@@ -149,7 +127,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "It's (Already) Too Late",
+          "title": "It's already too late",
           "publisher": "Hacker News",
           "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
         }
@@ -180,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "Block Anthropic traffic from your websites",
+      "description": "Comments",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "date": "2026-12-20T12:37:23",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Block Anthropic traffic from your websites",
+          "publisher": "Hacker News",
+          "url": "https://github.com/LEXUGE/robotic"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "description": "Comments",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "description": "Comments",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "source": "Hacker News",
-      "date": "2026-12-17T15:51:17",
+      "date": "2026-12-20T15:23:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+          "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
           "publisher": "Hacker News",
-          "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
+          "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
         }
       ],
       "faculty_summary": "Comments"
