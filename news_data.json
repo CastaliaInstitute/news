@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:05:20.136109",
+  "generated_at": "2026-12-21T14:05:33.004620",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.13293929405732646,
+      "relevance_score": 0.12992743162893775,
       "sources": [
         {
           "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
@@ -39,7 +39,7 @@
         "author": "Carlota Garc\\'ia-Fern\\'andez, Jose Gonz\\'alez-Abad, Jorge Ba\\~no-Medina, Jos\\'e Manuel Guti\\'errez",
         "source_excerpt": "arXiv:2612.29482v1 Announce Type: new \nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling."
       },
-      "relevance_score": 0.10501958088033775,
+      "relevance_score": 0.10499527076843007,
       "sources": [
         {
           "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
@@ -64,7 +64,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.09399738985221105,
+      "relevance_score": 0.09402228561025953,
       "sources": [
         {
           "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
@@ -86,7 +86,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0800711365293548,
+      "relevance_score": 0.07916793249685988,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -108,7 +108,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.0646037640163548,
+      "relevance_score": 0.06279029339386094,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -130,7 +130,7 @@
         "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
         "source_excerpt": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate."
       },
-      "relevance_score": 0.060310362069378745,
+      "relevance_score": 0.05784674436087354,
       "sources": [
         {
           "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
@@ -152,7 +152,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.055497504542417884,
+      "relevance_score": 0.0543496219785015,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -177,7 +177,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.053982592164571346,
+      "relevance_score": 0.054060025896771745,
       "sources": [
         {
           "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
@@ -202,7 +202,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05229458009102503,
+      "relevance_score": 0.05228722804136688,
       "sources": [
         {
           "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
@@ -224,7 +224,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.045334059995467496,
+      "relevance_score": 0.04681652689599768,
       "sources": [
         {
           "title": "Market beyond your means",
