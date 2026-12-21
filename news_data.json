@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:09:03.917685",
+  "generated_at": "2026-12-21T10:07:08.429115",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043507868921810855,
+      "relevance_score": 0.043395707934949825,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039173027869059254,
+      "relevance_score": 0.038843306261574236,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026852222454503617,
+      "relevance_score": 0.02682933588007708,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -111,6 +111,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Formal Methods Theater",
+      "description": "Comments",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "source": "Hacker News",
+      "date": "2026-12-18T14:58:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Formal Methods Theater",
+          "publisher": "Hacker News",
+          "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -152,28 +174,6 @@
           "title": "Ask HN: What are your predictions for 2027?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50977627"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Formal Methods Theater",
-      "description": "Comments",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "source": "Hacker News",
-      "date": "2026-12-18T14:58:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Formal Methods Theater",
-          "publisher": "Hacker News",
-          "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
         }
       ],
       "faculty_summary": "Comments"
