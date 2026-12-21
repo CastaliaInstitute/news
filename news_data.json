@@ -1,54 +1,7 @@
 {
-  "generated_at": "2026-12-21T01:09:29.551781",
+  "generated_at": "2026-12-21T02:06:03.102845",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.GPT6.Thinking.1B",
-      "description": "Downloads: 712 | Likes: 0",
-      "url": "https://huggingface.co/WithinUsAI/Liquid.GPT6.Thinking.1B",
-      "source": "Hugging Face",
-      "date": "2026-12-21T01:09:05.000Z",
-      "metadata": {
-        "downloads": 712,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "lfm2",
-          "text-generation",
-          "conversational",
-          "dataset:TeichAI/gpt-5-codex-1000x",
-          "dataset:TeichAI/gpt-5.1-codex-max-1000x",
-          "dataset:TeichAI/gpt-5.1-high-reasoning-1000x",
-          "dataset:Roman1111111/gpt-5.4-step-by-step-reasoning",
-          "dataset:empero-ai/gpt-5.6-luna-sft-900x",
-          "dataset:techfren/pelican-astra-trace",
-          "dataset:greghavens/gpt-5.6-sol-coding-and-debugging-traces",
-          "dataset:Kazuki1450/pb-traj-astra_6_3_xhigh",
-          "dataset:Kazuki1450/pb-traj-astra_6_3_high",
-          "dataset:zai-org/AgentInstruct",
-          "dataset:Kazuki1450/pb-traj-astra_6_3_medium",
-          "dataset:FlaneAI/GPT-6.1-Sol-Problem-solving-Reasoning-Distilled",
-          "dataset:FVLabs/tiny-gpt6.2sol-distill-math",
-          "arxiv:2511.23404",
-          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
-          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
-          "license:other",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.09228009598324131,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.GPT6.Thinking.1B",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/WithinUsAI/Liquid.GPT6.Thinking.1B"
-        }
-      ],
-      "faculty_summary": "Downloads: 712 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -61,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.050644074987485285,
+      "relevance_score": 0.05024900461571401,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -83,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043650159205258394,
+      "relevance_score": 0.0435691393315933,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -105,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039053208352376356,
+      "relevance_score": 0.039181258254623756,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -127,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026874931746680753,
+      "relevance_score": 0.026755700972880294,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -149,7 +102,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019856596458148565,
+      "relevance_score": 0.019768502565183015,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -158,28 +111,6 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-    },
-    {
-      "type": "article",
-      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
-      "description": "Comments",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "source": "Hacker News",
-      "date": "2026-12-20T23:18:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
-          "publisher": "Hacker News",
-          "url": "https://www.petervijeh.com/projects/hacks-and-outages"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -199,6 +130,28 @@
           "title": "I got a live feed of everyone's Gemini chat titles",
           "publisher": "Hacker News",
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "description": "Comments",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News",
+      "date": "2026-12-21T00:22:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "publisher": "Hacker News",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
         }
       ],
       "faculty_summary": "Comments"
@@ -243,6 +196,28 @@
           "title": "Ask HN: What are your predictions for 2027?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50977627"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "description": "Comments",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News",
+      "date": "2026-12-21T00:50:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
         }
       ],
       "faculty_summary": "Comments"
