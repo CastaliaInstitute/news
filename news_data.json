@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-21T10:07:08.429115",
+  "generated_at": "2026-12-21T11:05:01.393568",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "description": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which ra...",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "source": "arXiv",
+      "date": "2026-12-21T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
+        "source_excerpt": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.1235375185624408,
+      "sources": [
+        {
+          "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29747"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which ra..."
+    },
+    {
+      "type": "article",
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "description": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute ...",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "source": "arXiv",
+      "date": "2026-12-21T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
+        "source_excerpt": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn \\tau^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.08324455056603539,
+      "sources": [
+        {
+          "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29759"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute ..."
+    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -14,7 +64,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04976385790016485,
+      "relevance_score": 0.05732071018775001,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +86,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043395707934949825,
+      "relevance_score": 0.04945333963839486,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +108,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.038843306261574236,
+      "relevance_score": 0.04220100124237734,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +130,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.02682933588007708,
+      "relevance_score": 0.03155416188350538,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -102,7 +152,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019738990966859375,
+      "relevance_score": 0.023960952363747783,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -111,6 +161,28 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "description": "Comments",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "source": "Hacker News",
+      "date": "2026-12-21T09:47:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Working on Servo and improving the web platform for everyone",
+          "publisher": "Hacker News",
+          "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -136,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "description": "Comments",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "source": "Hacker News",
-      "date": "2026-12-21T00:22:16",
+      "date": "2026-12-21T09:32:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,75 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
           "publisher": "Hacker News",
-          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "source": "Hacker News",
-      "date": "2026-12-20T15:06:01",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are your predictions for 2027?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50977627"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mistral 5 Architecture Notes",
-      "description": "Comments",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "source": "Hacker News",
-      "date": "2026-12-18T14:51:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mistral 5 Architecture Notes",
-          "publisher": "Hacker News",
-          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Unexpected goal drift during use of an internal model",
-      "description": "Comments",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "source": "Hacker News",
-      "date": "2026-12-20T23:00:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Unexpected goal drift during use of an internal model",
-          "publisher": "Hacker News",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739"
         }
       ],
       "faculty_summary": "Comments"
