@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-21T16:06:12.285848",
+  "generated_at": "2026-12-21T17:05:12.602982",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-21T17:03:11.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "gguf",
+          "quantized",
+          "llama.cpp",
+          "ollama",
+          "lmstudio",
+          "text-generation",
+          "imatrix",
+          "iq4_nl",
+          "thinking",
+          "reasoning",
+          "instruct",
+          "heretic",
+          "uncensored",
+          "abliterated",
+          "Claude4.5-Opus",
+          "creative",
+          "creative writing",
+          "fiction writing",
+          "en",
+          "fr",
+          "de",
+          "es",
+          "it",
+          "pt",
+          "zh",
+          "ja",
+          "dataset:TeichAI/claude-4.5-opus-high-reasoning-250x",
+          "base_model:DavidAU/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning",
+          "base_model:quantized:DavidAU/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.16333921816310246,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
@@ -17,7 +77,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.132490743876785,
+      "relevance_score": 0.12583261634269421,
       "sources": [
         {
           "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
@@ -39,7 +99,7 @@
         "author": "Carlota Garc\\'ia-Fern\\'andez, Jose Gonz\\'alez-Abad, Jorge Ba\\~no-Medina, Jos\\'e Manuel Guti\\'errez",
         "source_excerpt": "arXiv:2612.29482v1 Announce Type: new \nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling."
       },
-      "relevance_score": 0.10612943005424338,
+      "relevance_score": 0.10464920822202162,
       "sources": [
         {
           "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
@@ -64,7 +124,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.09665367362038947,
+      "relevance_score": 0.08585044509944552,
       "sources": [
         {
           "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
@@ -86,7 +146,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.08469637415724542,
+      "relevance_score": 0.08215349167471807,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -108,7 +168,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.06527422460755519,
+      "relevance_score": 0.06334338497371973,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -130,7 +190,7 @@
         "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
         "source_excerpt": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate."
       },
-      "relevance_score": 0.05998883152514247,
+      "relevance_score": 0.059035042191650115,
       "sources": [
         {
           "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
@@ -152,7 +212,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05503278176972389,
+      "relevance_score": 0.05472601146235656,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -177,7 +237,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05482204910566994,
+      "relevance_score": 0.048406842020821794,
       "sources": [
         {
           "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
@@ -202,7 +262,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05365357062833315,
+      "relevance_score": 0.047338628711897236,
       "sources": [
         {
           "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
@@ -211,28 +271,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.29580v1 Announce Type: new \nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At b..."
-    },
-    {
-      "type": "article",
-      "title": "Market beyond your means",
-      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "date": "2026-12-18T00:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      },
-      "relevance_score": 0.04643402031278449,
-      "sources": [
-        {
-          "title": "Market beyond your means",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/market-beyond-your-means"
-        }
-      ],
-      "faculty_summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
     }
   ]
 }
