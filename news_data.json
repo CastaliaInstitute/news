@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:04:25.561367",
+  "generated_at": "2026-12-21T00:08:37.923892",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04988223683118514,
+      "relevance_score": 0.05024900461571401,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.0435691393315933,
+      "relevance_score": 0.043667359162839064,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03931433492112924,
+      "relevance_score": 0.03968182831413605,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026755700972880294,
+      "relevance_score": 0.02682933588007708,
       "sources": [
         {
           "title": "Market beyond your means",
