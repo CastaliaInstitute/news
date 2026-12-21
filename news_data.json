@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:09:11.598623",
+  "generated_at": "2026-12-21T07:05:54.192618",
   "total_items": 10,
   "items": [
     {
@@ -102,7 +102,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019833047108280592,
+      "relevance_score": 0.019768502565183015,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -158,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "description": "Comments",
+      "url": "https://mitncpulse.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-21T05:59:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+          "publisher": "Hacker News",
+          "url": "https://mitncpulse.dev/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "description": "Comments",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -196,28 +218,6 @@
           "title": "I got a live feed of everyone's Gemini chat titles",
           "publisher": "Hacker News",
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "description": "Comments",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "source": "Hacker News",
-      "date": "2026-12-21T00:22:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "publisher": "Hacker News",
-          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
         }
       ],
       "faculty_summary": "Comments"
