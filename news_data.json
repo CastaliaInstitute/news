@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:05:20.659484",
+  "generated_at": "2026-12-21T20:05:23.700503",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.12992743162893775,
+      "relevance_score": 0.12739077830478163,
       "sources": [
         {
           "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
@@ -108,7 +108,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.06279029339386094,
+      "relevance_score": 0.06308727540308542,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -130,7 +130,7 @@
         "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
         "source_excerpt": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate."
       },
-      "relevance_score": 0.05851956950628041,
+      "relevance_score": 0.058540145052722654,
       "sources": [
         {
           "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
@@ -152,7 +152,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05291509931576675,
+      "relevance_score": 0.05348501109304288,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -177,7 +177,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.05271178423097339,
+      "relevance_score": 0.052745305340660194,
       "sources": [
         {
           "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
