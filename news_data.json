@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:06:55.769403",
+  "generated_at": "2026-12-21T06:09:11.598623",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0501422397946723,
+      "relevance_score": 0.04988223683118514,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -180,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "description": "Comments",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "source": "Hacker News",
-      "date": "2026-12-21T03:14:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-          "publisher": "Hacker News",
-          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I got a live feed of everyone's Gemini chat titles",
       "description": "Comments",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
@@ -218,6 +196,28 @@
           "title": "I got a live feed of everyone's Gemini chat titles",
           "publisher": "Hacker News",
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "description": "Comments",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News",
+      "date": "2026-12-21T00:22:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "publisher": "Hacker News",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
         }
       ],
       "faculty_summary": "Comments"
