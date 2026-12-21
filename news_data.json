@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:08:47.973365",
+  "generated_at": "2026-12-21T09:09:03.917685",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.04988223683118514,
+      "relevance_score": 0.04976385790016485,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.043398243624168054,
+      "relevance_score": 0.043507868921810855,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -102,7 +102,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019768502565183015,
+      "relevance_score": 0.019738990966859375,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -111,28 +111,6 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-    },
-    {
-      "type": "article",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "description": "Comments",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "date": "2026-12-20T19:52:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "publisher": "Hacker News",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -180,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "title": "Formal Methods Theater",
       "description": "Comments",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
       "source": "Hacker News",
-      "date": "2026-12-21T01:30:52",
+      "date": "2026-12-18T14:58:17",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,9 +171,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "title": "Formal Methods Theater",
           "publisher": "Hacker News",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+          "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "Mistral 5 Architecture Notes",
           "publisher": "Hacker News",
           "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Unexpected goal drift during use of an internal model",
+      "description": "Comments",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News",
+      "date": "2026-12-20T23:00:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Unexpected goal drift during use of an internal model",
+          "publisher": "Hacker News",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
         }
       ],
       "faculty_summary": "Comments"
