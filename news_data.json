@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T17:05:12.602982",
+  "generated_at": "2026-12-21T18:05:31.502342",
   "total_items": 10,
   "items": [
     {
       "type": "model_release",
-      "title": "\ud83e\udd16 New Model: ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+      "title": "\ud83e\udd16 New Model: ggufvault/Qwen3-4B-Thinking-2507-GGUF",
       "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+      "url": "https://huggingface.co/ggufvault/Qwen3-4B-Thinking-2507-GGUF",
       "source": "Hugging Face",
-      "date": "2026-12-21T17:03:11.000Z",
+      "date": "2026-12-21T18:04:42.000Z",
       "metadata": {
         "downloads": 0,
         "likes": 0,
@@ -20,44 +20,27 @@
           "ollama",
           "lmstudio",
           "text-generation",
-          "imatrix",
-          "iq4_nl",
-          "thinking",
-          "reasoning",
-          "instruct",
-          "heretic",
-          "uncensored",
-          "abliterated",
-          "Claude4.5-Opus",
-          "creative",
-          "creative writing",
-          "fiction writing",
-          "en",
-          "fr",
-          "de",
-          "es",
-          "it",
-          "pt",
-          "zh",
-          "ja",
-          "dataset:TeichAI/claude-4.5-opus-high-reasoning-250x",
-          "base_model:DavidAU/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning",
-          "base_model:quantized:DavidAU/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning",
+          "q8_0",
+          "q6_k",
+          "q5_k_m",
+          "q4_k_m",
+          "qwen3",
+          "conversational",
+          "eval-results",
+          "qwen3-4b-thinking-2507",
+          "base_model:Qwen/Qwen3-4B-Thinking-2507",
+          "base_model:quantized:Qwen/Qwen3-4B-Thinking-2507",
           "license:apache-2.0",
           "endpoints_compatible",
-          "region:us",
-          "conversational"
-        ],
-        "matched_keywords": [
-          "reasoning"
+          "region:us"
         ]
       },
-      "relevance_score": 0.16333921816310246,
+      "relevance_score": 0.14114058079889266,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF",
+          "title": "\ud83e\udd16 New Model: ggufvault/Qwen3-4B-Thinking-2507-GGUF",
           "publisher": "Hugging Face",
-          "url": "https://huggingface.co/ggufvault/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF"
+          "url": "https://huggingface.co/ggufvault/Qwen3-4B-Thinking-2507-GGUF"
         }
       ],
       "faculty_summary": "Downloads: 0 | Likes: 0"
@@ -77,7 +60,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.12583261634269421,
+      "relevance_score": 0.12454615923563542,
       "sources": [
         {
           "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
@@ -99,7 +82,7 @@
         "author": "Carlota Garc\\'ia-Fern\\'andez, Jose Gonz\\'alez-Abad, Jorge Ba\\~no-Medina, Jos\\'e Manuel Guti\\'errez",
         "source_excerpt": "arXiv:2612.29482v1 Announce Type: new \nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling."
       },
-      "relevance_score": 0.10464920822202162,
+      "relevance_score": 0.0957061935748432,
       "sources": [
         {
           "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
@@ -124,7 +107,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.08585044509944552,
+      "relevance_score": 0.08815523758973495,
       "sources": [
         {
           "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
@@ -146,7 +129,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.08215349167471807,
+      "relevance_score": 0.07920766502782949,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -168,7 +151,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.06334338497371973,
+      "relevance_score": 0.05908558913444605,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -190,7 +173,7 @@
         "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
         "source_excerpt": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate."
       },
-      "relevance_score": 0.059035042191650115,
+      "relevance_score": 0.054080434368009356,
       "sources": [
         {
           "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
@@ -212,7 +195,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.05472601146235656,
+      "relevance_score": 0.04998442234213378,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -221,31 +204,6 @@
         }
       ],
       "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
-    },
-    {
-      "type": "article",
-      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-      "description": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smal...",
-      "url": "https://arxiv.org/abs/2612.29452",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley",
-        "source_excerpt": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.048406842020821794,
-      "sources": [
-        {
-          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29452"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smal..."
     },
     {
       "type": "article",
@@ -262,7 +220,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.047338628711897236,
+      "relevance_score": 0.04993333534156625,
       "sources": [
         {
           "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
@@ -271,6 +229,31 @@
         }
       ],
       "faculty_summary": "arXiv:2612.29580v1 Announce Type: new \nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At b..."
+    },
+    {
+      "type": "article",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "description": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smal...",
+      "url": "https://arxiv.org/abs/2612.29452",
+      "source": "arXiv",
+      "date": "2026-12-21T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley",
+        "source_excerpt": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.04943656005320209,
+      "sources": [
+        {
+          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29452"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smal..."
     }
   ]
 }
