@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:05:37.167963",
+  "generated_at": "2026-12-21T04:05:45.683907",
   "total_items": 10,
   "items": [
     {
@@ -102,7 +102,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019768502565183015,
+      "relevance_score": 0.019833047108280592,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -158,50 +158,6 @@
     },
     {
       "type": "article",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "description": "Comments",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "date": "2026-12-20T19:52:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "publisher": "Hacker News",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "description": "Comments",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "source": "Hacker News",
-      "date": "2026-12-21T00:22:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "publisher": "Hacker News",
-          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "description": "Comments",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -218,6 +174,50 @@
           "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
           "publisher": "Hacker News",
           "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "description": "Comments",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "source": "Hacker News",
+      "date": "2026-12-21T03:14:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "publisher": "Hacker News",
+          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "description": "Comments",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "date": "2026-12-20T19:52:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "publisher": "Hacker News",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
         }
       ],
       "faculty_summary": "Comments"
