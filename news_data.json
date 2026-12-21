@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:06:03.102845",
+  "generated_at": "2026-12-21T03:05:37.167963",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05024900461571401,
+      "relevance_score": 0.04988223683118514,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.0435691393315933,
+      "relevance_score": 0.043580843815179744,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -58,7 +58,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.039181258254623756,
+      "relevance_score": 0.03957912279435629,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -80,7 +80,7 @@
         "author": "",
         "source_excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
-      "relevance_score": 0.026755700972880294,
+      "relevance_score": 0.026778399463565566,
       "sources": [
         {
           "title": "Market beyond your means",
@@ -111,6 +111,50 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "type": "article",
+      "title": "Goodbye, Anthropic",
+      "description": "Comments",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News",
+      "date": "2026-12-20T23:50:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Goodbye, Anthropic",
+          "publisher": "Hacker News",
+          "url": "https://verne.sh/goodbye-anthropic/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "description": "Comments",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News",
+      "date": "2026-12-21T00:41:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "publisher": "Hacker News",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -158,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Mistral 5 Architecture Notes",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "description": "Comments",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "source": "Hacker News",
-      "date": "2026-12-18T14:51:24",
+      "date": "2026-12-21T01:58:31",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,53 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mistral 5 Architecture Notes",
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
           "publisher": "Hacker News",
-          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "source": "Hacker News",
-      "date": "2026-12-20T15:06:01",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are your predictions for 2027?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50977627"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "description": "Comments",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "source": "Hacker News",
-      "date": "2026-12-21T00:50:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
         }
       ],
       "faculty_summary": "Comments"
