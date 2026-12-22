@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:08:39.379925",
+  "generated_at": "2026-12-22T07:07:08.132039",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05268238460957743,
+      "relevance_score": 0.05280987307624741,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "description": "Comments",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "date": "2026-12-22T06:05:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "publisher": "Hacker News",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "\"I can't give you that tokenizer\"",
       "description": "Comments",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
@@ -196,28 +218,6 @@
           "title": "Kimi K3.2 Flash",
           "publisher": "Hacker News",
           "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "description": "Comments",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "date": "2026-12-21T19:36:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "publisher": "Hacker News",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "faculty_summary": "Comments"
