@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-22T11:06:11.323218",
+  "generated_at": "2026-12-22T12:07:21.477036",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ggufvault/Phi-4-mini-reasoning-GGUF",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/ggufvault/Phi-4-mini-reasoning-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-22T12:04:47.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "gguf",
+          "quantized",
+          "llama.cpp",
+          "ollama",
+          "lmstudio",
+          "text-generation",
+          "q8_0",
+          "q6_k",
+          "nlp",
+          "math",
+          "code",
+          "phi3",
+          "conversational",
+          "en",
+          "phi-4-mini-reasoning",
+          "base_model:microsoft/Phi-4-mini-reasoning",
+          "base_model:quantized:microsoft/Phi-4-mini-reasoning",
+          "license:mit",
+          "endpoints_compatible",
+          "region:us"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.10170384277998326,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ggufvault/Phi-4-mini-reasoning-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ggufvault/Phi-4-mini-reasoning-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -14,7 +61,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05280987307624741,
+      "relevance_score": 0.0552253829399786,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -36,7 +83,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.044959603360404526,
+      "relevance_score": 0.05018574799990812,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -58,7 +105,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.03907163125419469,
+      "relevance_score": 0.04341481389248706,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -80,7 +127,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.038639948557392494,
+      "relevance_score": 0.038247544479831266,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -89,28 +136,6 @@
         }
       ],
       "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
-    },
-    {
-      "type": "article",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "description": "Comments",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News",
-      "date": "2026-12-21T19:52:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.03654760020267244,
-      "sources": [
-        {
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "publisher": "Hacker News",
-          "url": "https://commontraces.org/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -124,7 +149,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.017963308666606215,
+      "relevance_score": 0.020082332938311413,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
