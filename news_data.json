@@ -1,45 +1,7 @@
 {
-  "generated_at": "2026-12-22T10:06:49.291260",
+  "generated_at": "2026-12-22T11:06:11.323218",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-NVFP4",
-      "description": "Downloads: 386 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-NVFP4",
-      "source": "Hugging Face",
-      "date": "2026-12-22T10:04:10.000Z",
-      "metadata": {
-        "downloads": 386,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3",
-          "text-generation",
-          "nvfp4",
-          "modelopt",
-          "quantized",
-          "conversational",
-          "base_model:Qwen/Qwen3-4B-Thinking-2507",
-          "base_model:quantized:Qwen/Qwen3-4B-Thinking-2507",
-          "license:apache-2.0",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "8-bit",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.09336784566500805,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-NVFP4",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-NVFP4"
-        }
-      ],
-      "faculty_summary": "Downloads: 386 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -52,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.055225382939978584,
+      "relevance_score": 0.05280987307624741,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -74,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05018574799990811,
+      "relevance_score": 0.044959603360404526,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -96,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04341481389248705,
+      "relevance_score": 0.03907163125419469,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -118,7 +80,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03824754447983126,
+      "relevance_score": 0.038639948557392494,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -127,6 +89,28 @@
         }
       ],
       "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
+    },
+    {
+      "type": "article",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "description": "Comments",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "date": "2026-12-21T19:52:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.03654760020267244,
+      "sources": [
+        {
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "publisher": "Hacker News",
+          "url": "https://commontraces.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -140,7 +124,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.020082332938311406,
+      "relevance_score": 0.017963308666606215,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -196,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News",
+      "date": "2026-12-22T09:36:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51004044"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "description": "Comments",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
@@ -212,28 +218,6 @@
           "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
           "publisher": "Hacker News",
           "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "Hacker News",
-      "date": "2026-12-22T07:21:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Where did you move to from Claude Code",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51002896"
         }
       ],
       "faculty_summary": "Comments"
