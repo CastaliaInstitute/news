@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:06:15.560958",
+  "generated_at": "2026-12-22T06:08:39.379925",
   "total_items": 10,
   "items": [
     {
@@ -158,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "Kimi K3.2 Flash",
-      "description": "Comments",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "source": "Hacker News",
-      "date": "2026-12-22T02:10:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Kimi K3.2 Flash",
-          "publisher": "Hacker News",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "description": "Comments",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
@@ -202,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Sitting Congress members have ties to Anthropic",
+      "title": "Kimi K3.2 Flash",
       "description": "Comments",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": "Hacker News",
-      "date": "2026-12-22T03:33:41",
+      "date": "2026-12-22T02:10:43",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Sitting Congress members have ties to Anthropic",
+          "title": "Kimi K3.2 Flash",
           "publisher": "Hacker News",
-          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "description": "Comments",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "date": "2026-12-21T19:36:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "publisher": "Hacker News",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "faculty_summary": "Comments"
