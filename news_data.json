@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-22T13:06:40.761945",
+  "generated_at": "2026-12-22T14:05:41.486238",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-      "description": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "date": "2026-12-21T00:00:00",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "description": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated scre...",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "source": "arXiv",
+      "date": "2026-12-22T05:00:00",
       "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Hengwei Luan, Ying Li, Hengtong Bu",
+        "source_excerpt": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, including multi-electron interactions, Ising model, atomic cluster optimization, crystal structure prediction, structure reconstruction, polymer conformation, and composition and processing parameters optimization. These problems are across electronic, atomic and macroscopic scales, indicating the wide span of AI-resistance in materials science. Further, the implications of AI-resistance for experiments and AI for materials science are discussed. AI-resistance may function like a ch\\^ateau fort and give the experimental sciences lasting significance against the impact of AI."
       },
-      "relevance_score": 0.05507541809357001,
+      "relevance_score": 0.0860975785679628,
       "sources": [
         {
-          "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+          "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31364"
         }
       ],
-      "faculty_summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      "faculty_summary": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated scre..."
     },
     {
       "type": "article",
@@ -36,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.049962649096590504,
+      "relevance_score": 0.057529108227295386,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -45,6 +45,28 @@
         }
       ],
       "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    },
+    {
+      "type": "article",
+      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "description": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "date": "2026-12-21T00:00:00",
+      "metadata": {
+        "feed_url": "https://openai.com/blog/rss.xml",
+        "author": "",
+        "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      },
+      "relevance_score": 0.053888439932786344,
+      "sources": [
+        {
+          "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ],
+      "faculty_summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
     },
     {
       "type": "article",
@@ -58,7 +80,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04322181492857464,
+      "relevance_score": 0.050682137176861736,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -67,6 +89,28 @@
         }
       ],
       "faculty_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "type": "article",
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "description": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media del...",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "source": "arXiv",
+      "date": "2026-12-22T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Borja G. Leon, Johnny Venables",
+        "source_excerpt": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of any particular inhabitant is likely to be mundane. Foundation models are bringing capabilities that, for the first time, lead towards experiences whose contract joins narrative significance with the participant's freedom. We call them inhabitable stories. This emerging medium can be captured by a formal framework we describe as directed open-endedness (DOE), in which a director continuously steers interesting events into a participant's experience in pursuit of a creator's direction, while keeping its steering indistinguishable from the world's own workings. Just as writing a film differs from writing a novel, inhabitable stories ask their creators for a new craft, authoring what a story commits to rather than how it unfolds."
+      },
+      "relevance_score": 0.04055178566910751,
+      "sources": [
+        {
+          "title": "Directed open-endedness: a framework for inhabitable stories",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31511"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media del..."
     },
     {
       "type": "article",
@@ -80,7 +124,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.03807751642270123,
+      "relevance_score": 0.03734493469072483,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -89,6 +133,72 @@
         }
       ],
       "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
+    },
+    {
+      "type": "article",
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "description": "arXiv:2612.31562v1 Announce Type: new \nAbstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their ...",
+      "url": "https://arxiv.org/abs/2612.31562",
+      "source": "arXiv",
+      "date": "2026-12-22T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Joseph Killian Jr., Youssef Ait Alama, Razvan Bunescu, Tomek Strzalkowski",
+        "source_excerpt": "arXiv:2612.31562v1 Announce Type: new \nAbstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America (PoA) fills this gap by providing an open-source framework for evaluating backbone models and their harnesses in a complex and customizable naval environment. PoA encompasses a simulator that supports two rival teams competing to complete various tasks, and the infrastructure for testing models and harnesses in both single-player and adversarial scenarios, using both single- and multi-agent harnesses. This work presents the simulator's specifications, a suite of baseline harnesses, and results across multiple predefined game scenarios. We additionally utilize a rule extraction method that distills interpretable strategies from past traces of agent decision-making, which are then leveraged to improve performance in subsequent runs. Experimental evaluations surface failure modes that illustrate the importance of evaluating backbone LLMs in tandem with, and not separate from, the various harness components steering their agentic behavior. Overall, PoA offers a general-purpose platform for benchmarking agentic systems as new models, harnesses, and model capabilities emerge. Supplemental material, benchmark environment, and harnesses are available at https://github.com/yaitalam/Pirates-of-America."
+      },
+      "relevance_score": 0.02756393546708425,
+      "sources": [
+        {
+          "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31562"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.31562v1 Announce Type: new \nAbstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their ..."
+    },
+    {
+      "type": "article",
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "description": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive be...",
+      "url": "https://arxiv.org/abs/2612.31537",
+      "source": "arXiv",
+      "date": "2026-12-22T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Ruiheng Yu, James H. Bray, Yunqi Liu, Xinyu Qin, Lu Wang",
+        "source_excerpt": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather than autonomous decision-makers. Our blackboard-based architecture orchestrates specialized agents for screening such as AUDIT (Alcohol Use Disorders Identification Tests) and DAST (Drug Abuse Screening Test), motivational interviewing, and crisis response, achieving 97.2% protocol accuracy and 98.8% crisis detection recall on 500 simulated profiles. We address data se- curity through a Hybrid Privacy Architecture combining server- side zero-retention design (RAM-only processing, no persistent storage on our infrastructure) with optional client-side encrypted state, supported by an explicit threat model and auditable en- gineering controls. To support therapeutic alliance, we integrate a Large Avatar Model providing synchronized non-verbal cues as a presentation layer. This work demonstrates an auditable architectural approach to protocol-constrained behavioral health interaction; clinical efficacy is reserved for future human-subjects studies."
+      },
+      "relevance_score": 0.025888037523656263,
+      "sources": [
+        {
+          "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31537"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive be..."
+    },
+    {
+      "type": "article",
+      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+      "description": "arXiv:2612.31555v1 Announce Type: new \nAbstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroim...",
+      "url": "https://arxiv.org/abs/2612.31555",
+      "source": "arXiv",
+      "date": "2026-12-22T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Ruiheng Yu, Martin Katzman, Alexandria Greifenberger, Elssa Toumeh, Sachinthya Lokuge, Tia Sternat, Xinyu Qin, Lu Wang",
+        "source_excerpt": "arXiv:2612.31555v1 Announce Type: new \nAbstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep quality, anxiety, age) for depression screening. Using the Cam-CAN cohort (N=652; $\\sim$15\\% reporting depression requiring treatment), we compare graph neural network (GNN) architectures and fusion policies under 5-fold cross-validation with nested validation. A Graph Isomorphism Network with Risk-Union Fusion (RUF) achieves AUC of 0.85 with 62\\% sensitivity at 90\\% specificity, supporting sensitivity-oriented first-stage screening by flagging risk detected by either modality. Integrated Gradients identifies connectivity biomarkers localizing predominantly to temporal and cingulate regions. These results support interpretable multimodal integration for population-based depression screening."
+      },
+      "relevance_score": 0.024131611797850987,
+      "sources": [
+        {
+          "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31555"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.31555v1 Announce Type: new \nAbstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroim..."
     },
     {
       "type": "article",
@@ -102,7 +212,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.019993057663294993,
+      "relevance_score": 0.024083533810755932,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -111,116 +221,6 @@
         }
       ],
       "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
-    },
-    {
-      "type": "article",
-      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "description": "Comments",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News",
-      "date": "2026-12-22T06:05:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-          "publisher": "Hacker News",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "source": "Hacker News",
-      "date": "2026-12-22T09:36:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51004044"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "\"I can't give you that tokenizer\"",
-      "description": "Comments",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "Hacker News",
-      "date": "2026-12-21T23:34:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "\"I can't give you that tokenizer\"",
-          "publisher": "Hacker News",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "description": "Comments",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Hacker News",
-      "date": "2026-12-22T02:18:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-          "publisher": "Hacker News",
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "description": "Comments",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "source": "Hacker News",
-      "date": "2026-12-22T11:36:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Bosch launches official heat pump APIs for local and remote access",
-          "publisher": "Hacker News",
-          "url": "https://developer.bosch-homecomfortgroup.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
     }
   ]
 }
