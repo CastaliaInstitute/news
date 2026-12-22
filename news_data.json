@@ -1,79 +1,7 @@
 {
-  "generated_at": "2026-12-22T04:05:36.757934",
+  "generated_at": "2026-12-22T05:06:15.560958",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-      "description": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which ra...",
-      "url": "https://arxiv.org/abs/2612.29747",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
-        "source_excerpt": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.13398941711970308,
-      "sources": [
-        {
-          "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29747"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which ra..."
-    },
-    {
-      "type": "article",
-      "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-      "description": "arXiv:2612.29482v1 Announce Type: new \nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperpara...",
-      "url": "https://arxiv.org/abs/2612.29482",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Carlota Garc\\'ia-Fern\\'andez, Jose Gonz\\'alez-Abad, Jorge Ba\\~no-Medina, Jos\\'e Manuel Guti\\'errez",
-        "source_excerpt": "arXiv:2612.29482v1 Announce Type: new \nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling."
-      },
-      "relevance_score": 0.104672860037165,
-      "sources": [
-        {
-          "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29482"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.29482v1 Announce Type: new \nAbstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperpara..."
-    },
-    {
-      "type": "article",
-      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-      "description": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute ...",
-      "url": "https://arxiv.org/abs/2612.29759",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
-        "source_excerpt": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn \\tau^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.09319756024768722,
-      "sources": [
-        {
-          "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29759"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute ..."
-    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -86,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.07678376437097077,
+      "relevance_score": 0.05268238460957743,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -108,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.07598090083035416,
+      "relevance_score": 0.044959603360404526,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -117,28 +45,6 @@
         }
       ],
       "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-    },
-    {
-      "type": "article",
-      "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-      "description": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whe...",
-      "url": "https://arxiv.org/abs/2612.29461",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
-        "source_excerpt": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate."
-      },
-      "relevance_score": 0.06086433105778848,
-      "sources": [
-        {
-          "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29461"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.29461v1 Announce Type: new \nAbstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whe..."
     },
     {
       "type": "article",
@@ -152,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.05852164691963324,
+      "relevance_score": 0.03876694059418063,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -161,6 +67,28 @@
         }
       ],
       "faculty_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "type": "article",
+      "title": "How scientists really use AI, according to new data",
+      "description": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T15:00:00",
+      "metadata": {
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Juan Mateos-Garcia",
+        "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
+      },
+      "relevance_score": 0.03766423047576052,
+      "sources": [
+        {
+          "title": "How scientists really use AI, according to new data",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+        }
+      ],
+      "faculty_summary": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
     },
     {
       "type": "article",
@@ -174,7 +102,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.05440493941587865,
+      "relevance_score": 0.03654760020267244,
       "sources": [
         {
           "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -186,53 +114,113 @@
     },
     {
       "type": "article",
-      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-      "description": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smal...",
-      "url": "https://arxiv.org/abs/2612.29452",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "description": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "date": "2026-12-15T17:30:00",
       "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley",
-        "source_excerpt": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
-        "matched_keywords": [
-          "reasoning"
-        ]
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Google DeepMind Science team",
+        "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.05322059335606268,
+      "relevance_score": 0.017963308666606215,
       "sources": [
         {
-          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29452"
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ],
-      "faculty_summary": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smal..."
+      "faculty_summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
     },
     {
       "type": "article",
-      "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
-      "description": "arXiv:2612.29580v1 Announce Type: new \nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At b...",
-      "url": "https://arxiv.org/abs/2612.29580",
-      "source": "arXiv",
-      "date": "2026-12-21T05:00:00",
+      "title": "\"I can't give you that tokenizer\"",
+      "description": "Comments",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "date": "2026-12-21T23:34:20",
       "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Yingzhe Qin, Ming Shao",
-        "source_excerpt": "arXiv:2612.29580v1 Announce Type: new \nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which stalls updates smaller than half a unit in the last place (0.5 ULP). The Gated DeltaNet models we study lose state decay in their slowest heads, while Nemotron's Mamba-2 models lose small writes. We reproduce the failure in fp32 by skipping only the stalled updates and reverse it in bf16 by rounding only those updates stochastically. In our main experiments, bf16 with stochastic rounding matches fp32, as does our deterministic fp32-scale format on Gated DeltaNet. In practice, heavy load can mask the failure because vLLM rebuilds the state from tokens after preemption.",
-        "matched_keywords": [
-          "reasoning"
-        ]
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
       },
-      "relevance_score": 0.05281156188417898,
+      "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29580"
+          "title": "\"I can't give you that tokenizer\"",
+          "publisher": "Hacker News",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
         }
       ],
-      "faculty_summary": "arXiv:2612.29580v1 Announce Type: new \nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At b..."
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Kimi K3.2 Flash",
+      "description": "Comments",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "date": "2026-12-22T02:10:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Kimi K3.2 Flash",
+          "publisher": "Hacker News",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "description": "Comments",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "date": "2026-12-22T02:18:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "publisher": "Hacker News",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "description": "Comments",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "source": "Hacker News",
+      "date": "2026-12-22T03:33:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Sitting Congress members have ties to Anthropic",
+          "publisher": "Hacker News",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+        }
+      ],
+      "faculty_summary": "Comments"
     }
   ]
 }
