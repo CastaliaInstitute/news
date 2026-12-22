@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:05:32.659158",
+  "generated_at": "2026-12-22T18:05:46.124094",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Hengwei Luan, Ying Li, Hengtong Bu",
         "source_excerpt": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, including multi-electron interactions, Ising model, atomic cluster optimization, crystal structure prediction, structure reconstruction, polymer conformation, and composition and processing parameters optimization. These problems are across electronic, atomic and macroscopic scales, indicating the wide span of AI-resistance in materials science. Further, the implications of AI-resistance for experiments and AI for materials science are discussed. AI-resistance may function like a ch\\^ateau fort and give the experimental sciences lasting significance against the impact of AI."
       },
-      "relevance_score": 0.14822650598537726,
+      "relevance_score": 0.13549312938136174,
       "sources": [
         {
           "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
@@ -36,7 +36,7 @@
         "author": "Arunselvan Ramaswamy, Anton Linder",
         "source_excerpt": "arXiv:2612.31470v1 Announce Type: new \nAbstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for online DQL. We calculate the rate at which the two policies, with and without a target network, diverge. We show that the rate is governed by the average Euclidean distance between the state-actions explored by the two versions. We also found that dropping the target network after some initial training does not affect the quality of the policy found. Surprisingly, we found that dropping the target network reduces training variance, boosting numerical stability in the later training stages. A target network is used by Double Deep Q-Learning (DDQL), a popular variant of DQL, to mitigate the overestimation (of the Q-function) problem. We show that this mitigation is only transient, and they both have identical asymptotic performance. To summarize, our analyses suggest that a target network only contributes to numerical stability, not towards finding an optimal policy or in mitigating the overestimation problem."
       },
-      "relevance_score": 0.13560613978132927,
+      "relevance_score": 0.12381594551071187,
       "sources": [
         {
           "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
@@ -45,28 +45,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.31470v1 Announce Type: new \nAbstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically comp..."
-    },
-    {
-      "type": "article",
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "description": "Comments",
-      "url": "https://lwn.net/Articles/1115634/",
-      "source": "Hacker News",
-      "date": "2026-12-22T13:37:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.09760728783089923,
-      "sources": [
-        {
-          "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-          "publisher": "Hacker News",
-          "url": "https://lwn.net/Articles/1115634/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -80,7 +58,7 @@
         "author": "Zhiyong Jin",
         "source_excerpt": "arXiv:2612.31557v1 Announce Type: new \nAbstract: Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use. Knowledge-preserving fine-tuning methods keep a single fine-tuning run from erasing pretrained knowledge by placing low-rank adapters in directions that pretraining-like data does not use. Safety-preserving methods keep fine-tuning from undoing alignment by steering updates away from directions that refusal behavior depends on. All three estimate a protected subspace from some reference data and then keep parameter-efficient updates out of it. This survey organizes these methods along five design axes: the data that defines what is protected, the space in which protection is expressed (activations, gradients, weights, or adapter parameters), how it is enforced (initialization, architecture, hard or soft projection, post-hoc correction), how the protected subspace evolves over time, and which parameters it covers. The unified view exposes a shared and under-reported cost. Every protected direction reduces plasticity, and because most methods only add directions, the cost grows with the length of the task sequence. We argue that evaluations should report the accuracy at which each task was learned alongside final accuracy and forgetting, separate data-free from data-storing methods, and include long task sequences. A case study with standard baselines on RoBERTa-base and 3, 4 and 15 tasks illustrates each point. We close with open problems: budgets for the protected subspace, the choice of reference data, task-agnostic inference, and guarantees beyond first order."
       },
-      "relevance_score": 0.08049598019012641,
+      "relevance_score": 0.07904874917872909,
       "sources": [
         {
           "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
@@ -102,7 +80,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.07710459292920933,
+      "relevance_score": 0.07520741083269539,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -111,6 +89,28 @@
         }
       ],
       "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    },
+    {
+      "type": "article",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "description": "Comments",
+      "url": "https://lwn.net/Articles/1115634/",
+      "source": "Hacker News",
+      "date": "2026-12-22T13:37:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.07181579241494038,
+      "sources": [
+        {
+          "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/Articles/1115634/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -124,7 +124,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.07221254224825834,
+      "relevance_score": 0.06616240823735094,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -146,7 +146,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.0651160956663558,
+      "relevance_score": 0.0651630195850571,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -168,7 +168,7 @@
         "author": "Borja G. Leon, Johnny Venables",
         "source_excerpt": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of any particular inhabitant is likely to be mundane. Foundation models are bringing capabilities that, for the first time, lead towards experiences whose contract joins narrative significance with the participant's freedom. We call them inhabitable stories. This emerging medium can be captured by a formal framework we describe as directed open-endedness (DOE), in which a director continuously steers interesting events into a participant's experience in pursuit of a creator's direction, while keeping its steering indistinguishable from the world's own workings. Just as writing a film differs from writing a novel, inhabitable stories ask their creators for a new craft, authoring what a story commits to rather than how it unfolds."
       },
-      "relevance_score": 0.06350186723262494,
+      "relevance_score": 0.05650233978368606,
       "sources": [
         {
           "title": "Directed open-endedness: a framework for inhabitable stories",
@@ -177,28 +177,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media del..."
-    },
-    {
-      "type": "article",
-      "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
-      "description": "arXiv:2612.31531v1 Announce Type: new \nAbstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly sample...",
-      "url": "https://arxiv.org/abs/2612.31531",
-      "source": "arXiv",
-      "date": "2026-12-22T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.LG",
-        "author": "Franki Nguimatsia Tiofack, Theotime Le Hellard, Fabian Schramm, Justin Carpentier",
-        "source_excerpt": "arXiv:2612.31531v1 Announce Type: new \nAbstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly samples from a distribution over goals that is rarely made explicit. We formalize it as the posterior-averaged goal occupancy measure and introduce Kerl, an actor-critic method grounded in its kernel mean embedding. Kerl approximates this embedding in finite dimensions by regressing the critic onto random Fourier features of the relabeled goals. These approximations converge uniformly to their true counterparts and preserve the ranking of actions with high probability. Being explicit, the Kerl embedding can be decoded into the goals the critic expects to follow a single state-action pair, showing that deeper networks encode goals farther ahead, along the structure of the environment. This longer-range foresight yields up to $100\\times$ gains over shallow Kerl and unlocks new behaviors in deeper Kerl agents. Kerl outperforms scaled baselines on 7 of the 10 hardest JaxGCRL tasks and, unlike all baselines, successfully navigates humanoid-hardest-maze, where it keeps scaling with compute. Code at https://github.com/Simple-Robotics/kerl"
-      },
-      "relevance_score": 0.04975740755296881,
-      "sources": [
-        {
-          "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.31531"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.31531v1 Announce Type: new \nAbstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly sample..."
     },
     {
       "type": "article",
@@ -212,7 +190,7 @@
         "author": "Chensheng Wang, Yunfan Li, Boyun Li, Peng Hu, Yuanbiao Gou, Xi Peng",
         "source_excerpt": "arXiv:2612.31430v1 Announce Type: new \nAbstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whether they reveal a shared underlying dynamical structure. To answer this question, we propose UniTra, a transition-centric representation learning framework for latent world models. UniTra represents an interaction as a state transition and learns a unified representation across different dynamical formulations. By combining masked-transition prediction with cross-formulation consistency, UniTra encourages the learned representations to capture the underlying dynamical structure shared across different formulations. The resulting representation supports multiple dynamics readouts, including forward prediction, inverse action inference, and backward state inference. Extensive experiments provide empirical evidence for a shared, learnable dynamical structure across these formulations and demonstrate the effectiveness of UniTra in latent world modeling and goal-conditioned planning. Code will be available on GitHub."
       },
-      "relevance_score": 0.04820645069210612,
+      "relevance_score": 0.044706445457424665,
       "sources": [
         {
           "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
@@ -221,6 +199,28 @@
         }
       ],
       "faculty_summary": "arXiv:2612.31430v1 Announce Type: new \nAbstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and b..."
+    },
+    {
+      "type": "article",
+      "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+      "description": "arXiv:2612.31531v1 Announce Type: new \nAbstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly sample...",
+      "url": "https://arxiv.org/abs/2612.31531",
+      "source": "arXiv",
+      "date": "2026-12-22T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Franki Nguimatsia Tiofack, Theotime Le Hellard, Fabian Schramm, Justin Carpentier",
+        "source_excerpt": "arXiv:2612.31531v1 Announce Type: new \nAbstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly samples from a distribution over goals that is rarely made explicit. We formalize it as the posterior-averaged goal occupancy measure and introduce Kerl, an actor-critic method grounded in its kernel mean embedding. Kerl approximates this embedding in finite dimensions by regressing the critic onto random Fourier features of the relabeled goals. These approximations converge uniformly to their true counterparts and preserve the ranking of actions with high probability. Being explicit, the Kerl embedding can be decoded into the goals the critic expects to follow a single state-action pair, showing that deeper networks encode goals farther ahead, along the structure of the environment. This longer-range foresight yields up to $100\\times$ gains over shallow Kerl and unlocks new behaviors in deeper Kerl agents. Kerl outperforms scaled baselines on 7 of the 10 hardest JaxGCRL tasks and, unlike all baselines, successfully navigates humanoid-hardest-maze, where it keeps scaling with compute. Code at https://github.com/Simple-Robotics/kerl"
+      },
+      "relevance_score": 0.04470046288353778,
+      "sources": [
+        {
+          "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31531"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.31531v1 Announce Type: new \nAbstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly sample..."
     }
   ]
 }
