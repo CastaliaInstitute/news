@@ -1,54 +1,7 @@
 {
-  "generated_at": "2026-12-22T12:07:21.477036",
+  "generated_at": "2026-12-22T13:06:40.761945",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: ggufvault/Phi-4-mini-reasoning-GGUF",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/ggufvault/Phi-4-mini-reasoning-GGUF",
-      "source": "Hugging Face",
-      "date": "2026-12-22T12:04:47.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "gguf",
-          "quantized",
-          "llama.cpp",
-          "ollama",
-          "lmstudio",
-          "text-generation",
-          "q8_0",
-          "q6_k",
-          "nlp",
-          "math",
-          "code",
-          "phi3",
-          "conversational",
-          "en",
-          "phi-4-mini-reasoning",
-          "base_model:microsoft/Phi-4-mini-reasoning",
-          "base_model:quantized:microsoft/Phi-4-mini-reasoning",
-          "license:mit",
-          "endpoints_compatible",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.10170384277998326,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: ggufvault/Phi-4-mini-reasoning-GGUF",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/ggufvault/Phi-4-mini-reasoning-GGUF"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -61,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.0552253829399786,
+      "relevance_score": 0.05507541809357001,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -83,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05018574799990812,
+      "relevance_score": 0.049962649096590504,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -105,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04341481389248706,
+      "relevance_score": 0.04322181492857464,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -127,7 +80,7 @@
         "author": "Juan Mateos-Garcia",
         "source_excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text \u201cGoogle AI & Economy. AI in Science: Early insights.\u201d"
       },
-      "relevance_score": 0.038247544479831266,
+      "relevance_score": 0.03807751642270123,
       "sources": [
         {
           "title": "How scientists really use AI, according to new data",
@@ -149,7 +102,7 @@
         "author": "Google DeepMind Science team",
         "source_excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
       },
-      "relevance_score": 0.020082332938311413,
+      "relevance_score": 0.019993057663294993,
       "sources": [
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -183,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "\"I can't give you that tokenizer\"",
-      "description": "Comments",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "Hacker News",
-      "date": "2026-12-21T23:34:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "\"I can't give you that tokenizer\"",
-          "publisher": "Hacker News",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51004044",
@@ -227,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "\"I can't give you that tokenizer\"",
+      "description": "Comments",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "date": "2026-12-21T23:34:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "\"I can't give you that tokenizer\"",
+          "publisher": "Hacker News",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "description": "Comments",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
@@ -243,6 +196,28 @@
           "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
           "publisher": "Hacker News",
           "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "description": "Comments",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "source": "Hacker News",
+      "date": "2026-12-22T11:36:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Bosch launches official heat pump APIs for local and remote access",
+          "publisher": "Hacker News",
+          "url": "https://developer.bosch-homecomfortgroup.com/"
         }
       ],
       "faculty_summary": "Comments"
