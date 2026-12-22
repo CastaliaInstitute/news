@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:06:42.742006",
+  "generated_at": "2026-12-22T09:06:17.296845",
   "total_items": 10,
   "items": [
     {
@@ -136,7 +136,7 @@
     },
     {
       "type": "article",
-      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "description": "Comments",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News",
@@ -149,7 +149,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
           "publisher": "Hacker News",
           "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
         }
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Kimi K3.2 Flash",
+      "title": "Ask HN: Where did you move to from Claude Code",
       "description": "Comments",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "Hacker News",
-      "date": "2026-12-22T02:10:43",
+      "date": "2026-12-22T07:21:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Kimi K3.2 Flash",
+          "title": "Ask HN: Where did you move to from Claude Code",
           "publisher": "Hacker News",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          "url": "https://news.ycombinator.com/item?id=51002896"
         }
       ],
       "faculty_summary": "Comments"
