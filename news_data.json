@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T07:05:14.103829",
+  "generated_at": "2026-12-23T08:06:20.513289",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
       "description": "Comments",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "source": "Hacker News",
@@ -17,10 +17,10 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.061368961572269565,
+      "relevance_score": 0.06579021642430295,
       "sources": [
         {
-          "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
           "publisher": "Hacker News",
           "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
         }
@@ -83,7 +83,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04829102407952429,
+      "relevance_score": 0.04791590298191611,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -186,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "title": "Moonshot Kimi 3.2 Flash",
       "description": "Comments",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "source": "Hacker News",
-      "date": "2026-12-22T15:58:09",
+      "date": "2026-12-23T06:27:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,16 +199,16 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "title": "Moonshot Kimi 3.2 Flash",
           "publisher": "Hacker News",
-          "url": "https://mistral.ai/news/mistral-discovery/"
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "title": "Verified ZDR",
       "description": "Comments",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "source": "Hacker News",
@@ -221,7 +221,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenRouter Introduces \"Verified ZDR\"",
+          "title": "Verified ZDR",
           "publisher": "Hacker News",
           "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
         }
