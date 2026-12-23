@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:05:07.508193",
+  "generated_at": "2026-12-23T22:05:34.207451",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.056133833617419776,
+      "relevance_score": 0.05613555354147465,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -36,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05398221342457294,
+      "relevance_score": 0.054254062456929895,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -83,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.025077786851823766,
+      "relevance_score": 0.02507824032081407,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -139,7 +139,29 @@
     },
     {
       "type": "article",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "title": "We are entering the software singularity",
+      "description": "Comments",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News",
+      "date": "2026-12-22T00:22:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "We are entering the software singularity",
+          "publisher": "Hacker News",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "description": "Comments",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "source": "Hacker News",
@@ -152,9 +174,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
           "publisher": "Hacker News",
           "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Paged Out Issue #10 [pdf]",
+      "description": "Comments",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-23T20:57:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Paged Out Issue #10 [pdf]",
+          "publisher": "Hacker News",
+          "url": "https://pagedout.institute/download/PagedOut_010.pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "Beating optimized CUDA with ordinary Rust",
           "publisher": "Hacker News",
           "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "description": "Comments",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "date": "2026-12-23T13:43:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "publisher": "Hacker News",
-          "url": "https://github.com/erfanzar/inferrex"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What happened to SkyMall's IP addresses?",
-      "description": "Comments",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "source": "Hacker News",
-      "date": "2026-12-23T17:58:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What happened to SkyMall's IP addresses?",
-          "publisher": "Hacker News",
-          "url": "https://quin.fyi/posts/skymall.html"
         }
       ],
       "faculty_summary": "Comments"
