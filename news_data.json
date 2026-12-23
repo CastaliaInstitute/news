@@ -1,32 +1,7 @@
 {
-  "generated_at": "2026-12-23T10:06:13.614449",
+  "generated_at": "2026-12-23T11:05:24.573923",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
-      "description": "Comments",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "Hacker News",
-      "date": "2026-12-23T06:40:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments",
-        "matched_keywords": [
-          "assessment"
-        ]
-      },
-      "relevance_score": 0.06579021642430295,
-      "sources": [
-        {
-          "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
-          "publisher": "Hacker News",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.056793992407336055,
+      "relevance_score": 0.05653488722518683,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -61,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05474066063547313,
+      "relevance_score": 0.0544909231501561,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -83,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04791590298191611,
+      "relevance_score": 0.04771739013028307,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -108,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02541619655857499,
+      "relevance_score": 0.02530024295222139,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -142,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "date": "2026-12-23T08:07:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51019938"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Starship Caught",
       "description": "Comments",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
@@ -158,28 +155,6 @@
           "title": "Starship Caught",
           "publisher": "Hacker News",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "description": "Comments",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "source": "Hacker News",
-      "date": "2026-12-23T04:44:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "publisher": "Hacker News",
-          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
         }
       ],
       "faculty_summary": "Comments"
@@ -208,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Baldur's Gate II",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "description": "Comments",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
       "source": "Hacker News",
-      "date": "2026-12-23T07:10:24",
+      "date": "2026-12-23T04:44:21",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Baldur's Gate II",
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
           "publisher": "Hacker News",
-          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
+          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The PhD System in Mathematics",
+      "description": "Comments",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "source": "Hacker News",
+      "date": "2026-12-23T09:36:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The PhD System in Mathematics",
+          "publisher": "Hacker News",
+          "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
         }
       ],
       "faculty_summary": "Comments"
