@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-23T15:05:18.001175",
+  "generated_at": "2026-12-23T16:06:22.108235",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-GGUF",
+      "description": "Downloads: 617 | Likes: 3",
+      "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-23T16:04:19.000Z",
+      "metadata": {
+        "downloads": 617,
+        "likes": 3,
+        "tags": [
+          "gguf",
+          "openllm-france",
+          "text-generation",
+          "fr",
+          "en",
+          "base_model:OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1",
+          "base_model:quantized:OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ]
+      },
+      "relevance_score": 0.07857154221376134,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 617 | Likes: 3"
+    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -14,7 +48,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05632202311232016,
+      "relevance_score": 0.0546153228270696,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -36,7 +70,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05476561089617512,
+      "relevance_score": 0.05423160502238287,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -58,7 +92,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04751550489060877,
+      "relevance_score": 0.047522147014494635,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +117,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02530024295222139,
+      "relevance_score": 0.02539570008122487,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -139,28 +173,6 @@
     },
     {
       "type": "article",
-      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-      "description": "Comments",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "source": "Hacker News",
-      "date": "2026-12-23T14:52:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-          "publisher": "Hacker News",
-          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Tell HN: Claude Is Stopping My Everything",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51019938",
@@ -183,11 +195,11 @@
     },
     {
       "type": "article",
-      "title": "Mark Cuban's $150-a-month primary care proposal",
+      "title": "GLM-5.4 Weights Released",
       "description": "Comments",
-      "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
       "source": "Hacker News",
-      "date": "2026-12-23T14:40:50",
+      "date": "2026-12-23T14:42:01",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +208,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mark Cuban's $150-a-month primary care proposal",
+          "title": "GLM-5.4 Weights Released",
           "publisher": "Hacker News",
-          "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G"
+          "url": "https://huggingface.co/zai-org/GLM-5.4"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
       "description": "Comments",
-      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
       "source": "Hacker News",
-      "date": "2026-12-23T12:36:47",
+      "date": "2026-12-23T12:33:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +230,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Companies Race to Make Their Cochlear Implants Invisible",
+          "title": "The UK Web Archive: continuing our work behind the scenes",
           "publisher": "Hacker News",
-          "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
+          "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes"
         }
       ],
       "faculty_summary": "Comments"
