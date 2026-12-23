@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:05:41.816272",
+  "generated_at": "2026-12-23T15:05:18.001175",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.0544909231501561,
+      "relevance_score": 0.05476561089617512,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "Hacker News",
-      "date": "2026-12-23T08:07:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Claude Is Stopping My Everything",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51019938"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Undocumented Hacker News Features",
       "description": "Comments",
       "url": "https://github.com/minimaxir/hacker-news-undocumented",
@@ -161,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Moonshot Kimi 3.2 Flash",
+      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
       "description": "Comments",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
       "source": "Hacker News",
-      "date": "2026-12-23T06:27:34",
+      "date": "2026-12-23T14:52:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +152,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Moonshot Kimi 3.2 Flash",
+          "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
           "publisher": "Hacker News",
-          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "title": "Tell HN: Claude Is Stopping My Everything",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51020354",
+      "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "Hacker News",
-      "date": "2026-12-23T08:57:45",
+      "date": "2026-12-23T08:07:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +174,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "title": "Tell HN: Claude Is Stopping My Everything",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51020354"
+          "url": "https://news.ycombinator.com/item?id=51019938"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Mark Cuban's $150-a-month primary care proposal",
+      "description": "Comments",
+      "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G",
+      "source": "Hacker News",
+      "date": "2026-12-23T14:40:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Mark Cuban's $150-a-month primary care proposal",
+          "publisher": "Hacker News",
+          "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G"
         }
       ],
       "faculty_summary": "Comments"
