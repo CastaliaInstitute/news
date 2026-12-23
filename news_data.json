@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:06:04.201528",
+  "generated_at": "2026-12-23T13:05:27.769997",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05653488722518683,
+      "relevance_score": 0.05632202311232016,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04788462808950039,
+      "relevance_score": 0.04751550489060877,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Upvote interesting stories on /newest",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51008888",
+      "url": "https://news.ycombinator.com/item?id=51020354",
       "source": "Hacker News",
-      "date": "2026-12-22T16:16:01",
+      "date": "2026-12-23T08:57:45",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +152,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Upvote interesting stories on /newest",
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51008888"
+          "url": "https://news.ycombinator.com/item?id=51020354"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The PhD System in Mathematics",
+      "description": "Comments",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "source": "Hacker News",
+      "date": "2026-12-23T09:36:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The PhD System in Mathematics",
+          "publisher": "Hacker News",
+          "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,28 +199,6 @@
           "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
           "publisher": "Hacker News",
           "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News",
-      "date": "2026-12-23T08:57:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51020354"
         }
       ],
       "faculty_summary": "Comments"
