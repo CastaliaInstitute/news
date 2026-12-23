@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:05:27.769997",
+  "generated_at": "2026-12-23T14:05:41.816272",
   "total_items": 10,
   "items": [
     {
@@ -117,6 +117,50 @@
     },
     {
       "type": "article",
+      "title": "Undocumented Hacker News Features",
+      "description": "Comments",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News",
+      "date": "2026-12-23T13:18:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Undocumented Hacker News Features",
+          "publisher": "Hacker News",
+          "url": "https://github.com/minimaxir/hacker-news-undocumented"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "description": "Comments",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "date": "2026-12-23T13:43:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "publisher": "Hacker News",
+          "url": "https://github.com/erfanzar/inferrex"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Moonshot Kimi 3.2 Flash",
       "description": "Comments",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
@@ -161,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "The PhD System in Mathematics",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
       "description": "Comments",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
       "source": "Hacker News",
-      "date": "2026-12-23T09:36:47",
+      "date": "2026-12-23T12:36:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The PhD System in Mathematics",
+          "title": "Companies Race to Make Their Cochlear Implants Invisible",
           "publisher": "Hacker News",
-          "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "description": "Comments",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "source": "Hacker News",
-      "date": "2026-12-23T04:44:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "publisher": "Hacker News",
-          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Baldur's Gate II",
-      "description": "Comments",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "source": "Hacker News",
-      "date": "2026-12-23T07:10:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Baldur's Gate II",
-          "publisher": "Hacker News",
-          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
+          "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
         }
       ],
       "faculty_summary": "Comments"
