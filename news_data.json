@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:05:09.773512",
+  "generated_at": "2026-12-23T10:06:13.614449",
   "total_items": 10,
   "items": [
     {
@@ -83,7 +83,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04812106032537118,
+      "relevance_score": 0.04791590298191611,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -108,7 +108,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02545292038004568,
+      "relevance_score": 0.02541619655857499,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,6 +117,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "description": "Comments",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "Hacker News",
+      "date": "2026-12-23T06:27:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Moonshot Kimi 3.2 Flash",
+          "publisher": "Hacker News",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -164,28 +186,6 @@
     },
     {
       "type": "article",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "description": "Comments",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "source": "Hacker News",
-      "date": "2026-12-23T06:27:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Moonshot Kimi 3.2 Flash",
-          "publisher": "Hacker News",
-          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Tell HN: Upvote interesting stories on /newest",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51008888",
@@ -208,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Microsoft's 1.4B Buildings",
+      "title": "Baldur's Gate II",
       "description": "Comments",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
       "source": "Hacker News",
-      "date": "2026-12-23T07:44:01",
+      "date": "2026-12-23T07:10:24",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Microsoft's 1.4B Buildings",
+          "title": "Baldur's Gate II",
           "publisher": "Hacker News",
-          "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
+          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
         }
       ],
       "faculty_summary": "Comments"
