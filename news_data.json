@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:05:34.207451",
+  "generated_at": "2026-12-23T23:05:09.066644",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.054254062456929895,
+      "relevance_score": 0.05398221342457294,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "description": "Comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "date": "2026-12-23T17:46:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "We are entering the software singularity",
       "description": "Comments",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
@@ -155,6 +133,28 @@
           "title": "We are entering the software singularity",
           "publisher": "Hacker News",
           "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "description": "Comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "date": "2026-12-23T17:46:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "publisher": "Hacker News",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Beating optimized CUDA with ordinary Rust",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "description": "Comments",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "Hacker News",
-      "date": "2026-12-23T16:29:20",
+      "date": "2026-12-23T19:26:21",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Beating optimized CUDA with ordinary Rust",
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
           "publisher": "Hacker News",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+          "url": "https://news.ycombinator.com/item?id=51027707"
         }
       ],
       "faculty_summary": "Comments"
