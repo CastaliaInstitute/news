@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:06:01.155416",
+  "generated_at": "2026-12-23T21:05:07.508193",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05483628724480639,
+      "relevance_score": 0.056133833617419776,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04873544401008133,
+      "relevance_score": 0.04804913826123788,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02505219098510264,
+      "relevance_score": 0.025077786851823766,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "description": "Comments",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "source": "Hacker News",
+      "date": "2026-12-23T20:02:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+          "publisher": "Hacker News",
+          "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Beating optimized CUDA with ordinary Rust",
       "description": "Comments",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
@@ -161,50 +183,6 @@
     },
     {
       "type": "article",
-      "title": "No human or AI has collected our security bounty yet",
-      "description": "Comments",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "source": "Hacker News",
-      "date": "2026-12-23T18:20:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "No human or AI has collected our security bounty yet",
-          "publisher": "Hacker News",
-          "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "description": "Comments",
-      "url": "https://gpumart.com/listings",
-      "source": "Hacker News",
-      "date": "2026-12-23T19:34:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-          "publisher": "Hacker News",
-          "url": "https://gpumart.com/listings"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "description": "Comments",
       "url": "https://github.com/erfanzar/inferrex",
@@ -221,6 +199,28 @@
           "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "publisher": "Hacker News",
           "url": "https://github.com/erfanzar/inferrex"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What happened to SkyMall's IP addresses?",
+      "description": "Comments",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "source": "Hacker News",
+      "date": "2026-12-23T17:58:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What happened to SkyMall's IP addresses?",
+          "publisher": "Hacker News",
+          "url": "https://quin.fyi/posts/skymall.html"
         }
       ],
       "faculty_summary": "Comments"
