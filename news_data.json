@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:05:22.747247",
+  "generated_at": "2026-12-23T06:06:58.333416",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04771739013028307,
+      "relevance_score": 0.04790152273746236,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -111,6 +111,28 @@
           "title": "Starship Caught",
           "publisher": "Hacker News",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "description": "Comments",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "Hacker News",
+      "date": "2026-12-23T04:44:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "publisher": "Hacker News",
+          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "description": "Comments",
-      "url": "https://mistral.ai/pricing/",
-      "source": "Hacker News",
-      "date": "2026-12-22T22:02:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "publisher": "Hacker News",
-          "url": "https://mistral.ai/pricing/"
         }
       ],
       "faculty_summary": "Comments"
