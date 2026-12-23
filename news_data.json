@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:05:24.081116",
+  "generated_at": "2026-12-23T19:04:54.023121",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05490761898030906,
+      "relevance_score": 0.05496364093555914,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.047893199517458414,
+      "relevance_score": 0.04858573605408125,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -111,6 +111,28 @@
           "title": "Shellvetica",
           "publisher": "Hacker News",
           "url": "https://eieio.games/shellvetica/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "description": "Comments",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "date": "2026-12-23T17:46:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "publisher": "Hacker News",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "title": "What the hell happened to SkyMall's IP addresses?",
       "description": "Comments",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "url": "https://quin.fyi/posts/skymall.html",
       "source": "Hacker News",
-      "date": "2026-12-23T13:19:20",
+      "date": "2026-12-23T17:58:39",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title": "What the hell happened to SkyMall's IP addresses?",
           "publisher": "Hacker News",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Undocumented Hacker News Features",
-      "description": "Comments",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "source": "Hacker News",
-      "date": "2026-12-23T13:18:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Undocumented Hacker News Features",
-          "publisher": "Hacker News",
-          "url": "https://github.com/minimaxir/hacker-news-undocumented"
+          "url": "https://quin.fyi/posts/skymall.html"
         }
       ],
       "faculty_summary": "Comments"
