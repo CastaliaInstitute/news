@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:05:29.217966",
+  "generated_at": "2026-12-24T12:06:03.589326",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.06355460126862977,
+      "relevance_score": 0.06489735995611147,
       "sources": [
         {
           "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05813659040864844,
+      "relevance_score": 0.058169948380361144,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -86,7 +86,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.021028294700242228,
+      "relevance_score": 0.021075591977368496,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -98,11 +98,11 @@
     },
     {
       "type": "article",
-      "title": "Shellvetica",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "description": "Comments",
-      "url": "https://eieio.games/shellvetica/",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News",
-      "date": "2026-12-23T17:13:48",
+      "date": "2026-12-24T11:33:09",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -111,9 +111,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Shellvetica",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
           "publisher": "Hacker News",
-          "url": "https://eieio.games/shellvetica/"
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "description": "Comments",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "source": "Hacker News",
+      "date": "2026-12-24T11:07:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "publisher": "Hacker News",
+          "url": "https://mackgrenfell.com/berlin-wall"
         }
       ],
       "faculty_summary": "Comments"
@@ -142,6 +164,50 @@
     },
     {
       "type": "article",
+      "title": "Shellvetica",
+      "description": "Comments",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "date": "2026-12-23T17:13:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Shellvetica",
+          "publisher": "Hacker News",
+          "url": "https://eieio.games/shellvetica/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "description": "Comments",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source": "Hacker News",
+      "date": "2026-12-24T10:20:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "publisher": "Hacker News",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "We are entering the software singularity",
       "description": "Comments",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
@@ -158,72 +224,6 @@
           "title": "We are entering the software singularity",
           "publisher": "Hacker News",
           "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "New Inkling Interaction Model",
-      "description": "Comments",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "source": "Hacker News",
-      "date": "2026-12-22T19:03:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "New Inkling Interaction Model",
-          "publisher": "Hacker News",
-          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The PalmPilot was a software wonderland\u2013no app store required",
-      "description": "Comments",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "source": "Hacker News",
-      "date": "2026-12-22T17:40:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The PalmPilot was a software wonderland\u2013no app store required",
-          "publisher": "Hacker News",
-          "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "description": "Comments",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "source": "Hacker News",
-      "date": "2026-12-23T23:51:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-          "publisher": "Hacker News",
-          "url": "https://devin.ai/blog/neon-vs-opus"
         }
       ],
       "faculty_summary": "Comments"
