@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:05:48.156541",
+  "generated_at": "2026-12-24T09:06:05.278021",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06254004731657282,
+      "relevance_score": 0.0628523812945456,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.058453391618266216,
+      "relevance_score": 0.05824447980244378,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -95,6 +95,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+      "description": "Comments",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "source": "Hacker News",
+      "date": "2026-12-24T07:52:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+          "publisher": "Hacker News",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -202,28 +224,6 @@
           "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
           "publisher": "Hacker News",
           "url": "https://devin.ai/blog/neon-vs-opus"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "description": "Comments",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "date": "2026-12-23T23:53:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "publisher": "Hacker News",
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
         }
       ],
       "faculty_summary": "Comments"
