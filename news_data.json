@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:09:07.926881",
+  "generated_at": "2026-12-24T01:05:58.337278",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05613555354147465,
+      "relevance_score": 0.05594170702765326,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -36,7 +36,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.05398221342457294,
+      "relevance_score": 0.054254062456929895,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04817149416755107,
+      "relevance_score": 0.047690693321895225,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -83,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02507824032081407,
+      "relevance_score": 0.025016483655488635,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -92,6 +92,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "description": "Comments",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "date": "2026-12-23T23:53:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "publisher": "Hacker News",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -161,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "description": "Comments",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
-      "date": "2026-12-23T20:02:11",
+      "date": "2026-12-23T23:51:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
           "publisher": "Hacker News",
-          "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
+          "url": "https://devin.ai/blog/neon-vs-opus"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Paged Out Issue #10 [pdf]",
+      "title": "I Stand with ASML",
       "description": "Comments",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "url": "https://lithowar.com/stand-with-asml/",
       "source": "Hacker News",
-      "date": "2026-12-23T20:57:30",
+      "date": "2026-12-23T23:10:10",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Paged Out Issue #10 [pdf]",
+          "title": "I Stand with ASML",
           "publisher": "Hacker News",
-          "url": "https://pagedout.institute/download/PagedOut_010.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "source": "Hacker News",
-      "date": "2026-12-23T19:26:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51027707"
+          "url": "https://lithowar.com/stand-with-asml/"
         }
       ],
       "faculty_summary": "Comments"
