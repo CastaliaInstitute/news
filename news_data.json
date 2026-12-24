@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:05:09.066644",
+  "generated_at": "2026-12-24T00:09:07.926881",
   "total_items": 10,
   "items": [
     {
@@ -58,7 +58,7 @@
         "author": "",
         "source_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
-      "relevance_score": 0.04804913826123788,
+      "relevance_score": 0.04817149416755107,
       "sources": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Shellvetica",
-      "description": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "date": "2026-12-23T17:13:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Shellvetica",
-          "publisher": "Hacker News",
-          "url": "https://eieio.games/shellvetica/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "We are entering the software singularity",
       "description": "Comments",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
@@ -133,6 +111,28 @@
           "title": "We are entering the software singularity",
           "publisher": "Hacker News",
           "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Shellvetica",
+      "description": "Comments",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "date": "2026-12-23T17:13:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Shellvetica",
+          "publisher": "Hacker News",
+          "url": "https://eieio.games/shellvetica/"
         }
       ],
       "faculty_summary": "Comments"
