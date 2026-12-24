@@ -1,82 +1,7 @@
 {
-  "generated_at": "2026-12-24T20:05:29.200056",
+  "generated_at": "2026-12-24T21:04:52.124565",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-DEEPX",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-DEEPX",
-      "source": "Hugging Face",
-      "date": "2026-12-24T20:03:46.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "dxrt",
-          "deepx",
-          "dx-m1",
-          "dxnn",
-          "qwen3",
-          "reasoning",
-          "edge-npu",
-          "text-generation",
-          "arxiv:2505.09388",
-          "base_model:Qwen/Qwen3-4B-Thinking-2507",
-          "base_model:quantized:Qwen/Qwen3-4B-Thinking-2507",
-          "license:apache-2.0",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.09681568562279952,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-DEEPX",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-DEEPX"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-mini-reasoning-DEEPX",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Phi-4-mini-reasoning-DEEPX",
-      "source": "Hugging Face",
-      "date": "2026-12-24T20:05:03.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "dxrt",
-          "deepx",
-          "dx-m1",
-          "dxnn",
-          "phi-4",
-          "reasoning",
-          "edge-npu",
-          "text-generation",
-          "arxiv:2504.21233",
-          "base_model:microsoft/Phi-4-mini-reasoning",
-          "base_model:quantized:microsoft/Phi-4-mini-reasoning",
-          "license:mit",
-          "region:us"
-        ],
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.08812325957476574,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-mini-reasoning-DEEPX",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Phi-4-mini-reasoning-DEEPX"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -89,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06054705607134611,
+      "relevance_score": 0.06954817936124255,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -111,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05814896419296562,
+      "relevance_score": 0.062112764865907624,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -120,6 +45,94 @@
         }
       ],
       "faculty_summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+    },
+    {
+      "type": "article",
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "description": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectu...",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Mats Ole Kurz, Raphael Schwinger, Sven Tomforde",
+        "source_excerpt": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47)."
+      },
+      "relevance_score": 0.044054360204135765,
+      "sources": [
+        {
+          "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37926"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectu..."
+    },
+    {
+      "type": "article",
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "description": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such int...",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss",
+        "source_excerpt": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely, perceived thirst accelerated returns to remembered water, and perceived need increased the persistence of spatial memories even under identical external observations. Model-free reinforcement learning can thus give rise to a minimal world model that supports bodily regulation and is itself shaped by the needs it helps satisfy."
+      },
+      "relevance_score": 0.040805941131641994,
+      "sources": [
+        {
+          "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37772"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such int..."
+    },
+    {
+      "type": "article",
+      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+      "description": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable t...",
+      "url": "https://arxiv.org/abs/2612.37880",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Andreas Hirnsperger, Bertram Taetz",
+        "source_excerpt": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test F1@5 in both full-sequence and final-stage continual evaluation. Neither the learned halt-continue head nor a confidence rule showed a clear F1 gain over one cycle in paired test-sequence resampling. With frozen weights and the same decoder, overlapping attention windows improved the local Transformer from 0.8096 to 0.8162 IID F1@5 and raised recall near the original window edges, at about 31% higher forward latency. In shared-output domain-incremental evaluation, the window midpoint alone achieved 0.400 macro-F1@5, highlighting a positional prior in the annotation-defined task."
+      },
+      "relevance_score": 0.03735679364739672,
+      "sources": [
+        {
+          "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37880"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable t..."
+    },
+    {
+      "type": "article",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "description": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explor...",
+      "url": "https://arxiv.org/abs/2612.37874",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Idriss Malek, Abdessalam Ed-dib",
+        "source_excerpt": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for Combinatorial Optimization (NCA-CO), in which each variable updates its state based on its neighbors' states using a small neural network shared across the graph. To train this neural rule without labels, we optimize the expected objective value at the end of a multi-step rollout, allowing worsening moves that contribute to a lower final energy. Across seven benchmarks, NCA-CO achieves the best or joint-best result in 20 of 21 time-matched comparisons with the baselines. The learned rule also transfers better to unseen graph families than other neural solvers. Code and pretrained models: https://github.com/Idriss-Malek/NCACO"
+      },
+      "relevance_score": 0.029562771662504324,
+      "sources": [
+        {
+          "title": "Neural Cellular Automata for Combinatorial Optimization",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37874"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explor..."
     },
     {
       "type": "article",
@@ -136,7 +149,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.020810417886426645,
+      "relevance_score": 0.026657164275052766,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -170,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "description": "Comments",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "url": "https://github.com/openai/codex/issues/70477",
       "source": "Hacker News",
-      "date": "2026-12-24T15:42:51",
+      "date": "2026-12-24T20:02:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -183,9 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
           "publisher": "Hacker News",
-          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+          "url": "https://github.com/openai/codex/issues/70477"
         }
       ],
       "faculty_summary": "Comments"
@@ -208,50 +221,6 @@
           "title": "Getting Started with Open Models",
           "publisher": "Hacker News",
           "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "description": "Comments",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "source": "Hacker News",
-      "date": "2026-12-24T17:05:01",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-          "publisher": "Hacker News",
-          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "An Ode to Header Files",
-      "description": "Comments",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "source": "Hacker News",
-      "date": "2026-12-24T18:33:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "An Ode to Header Files",
-          "publisher": "Hacker News",
-          "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
         }
       ],
       "faculty_summary": "Comments"
