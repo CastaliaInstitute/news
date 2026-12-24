@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:05:53.802382",
+  "generated_at": "2026-12-24T05:05:03.370976",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05907394218906772,
+      "relevance_score": 0.05804036207427292,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -70,6 +70,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "A sonnet for another machine",
+      "description": "Comments",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "Hacker News",
+      "date": "2026-12-24T02:13:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A sonnet for another machine",
+          "publisher": "Hacker News",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -117,50 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "description": "Comments",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "date": "2026-12-23T23:53:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "publisher": "Hacker News",
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I Stand with ASML",
-      "description": "Comments",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "source": "Hacker News",
-      "date": "2026-12-23T23:10:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I Stand with ASML",
-          "publisher": "Hacker News",
-          "url": "https://lithowar.com/stand-with-asml/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The PalmPilot was a software wonderland\u2013no app store required",
       "description": "Comments",
       "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
@@ -177,6 +155,28 @@
           "title": "The PalmPilot was a software wonderland\u2013no app store required",
           "publisher": "Hacker News",
           "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "description": "Comments",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "date": "2026-12-23T23:53:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "publisher": "Hacker News",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "A Sonnet for Another Machine",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "description": "Comments",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
-      "date": "2026-12-24T02:13:48",
+      "date": "2026-12-23T17:46:50",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A Sonnet for Another Machine",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
           "publisher": "Hacker News",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
         }
       ],
       "faculty_summary": "Comments"
