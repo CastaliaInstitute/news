@@ -1,32 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:05:06.554046",
+  "generated_at": "2026-12-24T18:05:46.811565",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "description": "Comments",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "source": "Hacker News",
-      "date": "2026-12-24T06:01:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.06432525856055771,
-      "sources": [
-        {
-          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "publisher": "Hacker News",
-          "url": "https://www.fermionresearch.com/research/neutrino-2/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -39,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.060260824507622615,
+      "relevance_score": 0.06008012551807629,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -61,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05770189441986353,
+      "relevance_score": 0.057300307629289844,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -86,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02079506397017058,
+      "relevance_score": 0.02482863002136842,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -98,11 +73,11 @@
     },
     {
       "type": "article",
-      "title": "Judge bans Meta glasses in the Netherlands",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "description": "Comments",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
-      "date": "2026-12-24T11:35:41",
+      "date": "2026-12-24T15:42:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -111,9 +86,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Judge bans Meta glasses in the Netherlands",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
           "publisher": "Hacker News",
-          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "description": "Comments",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "source": "Hacker News",
+      "date": "2026-12-24T17:05:01",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "publisher": "Hacker News",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "description": "Comments",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "Hacker News",
+      "date": "2026-12-24T11:23:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "publisher": "Hacker News",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
         }
       ],
       "faculty_summary": "Comments"
@@ -142,29 +161,7 @@
     },
     {
       "type": "article",
-      "title": "The Hackintosh Is Back",
-      "description": "Comments",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "date": "2026-12-24T15:42:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Hackintosh Is Back",
-          "publisher": "Hacker News",
-          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Merry Christmas!",
+      "title": "Tell HN: Merry Christmas",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51039205",
       "source": "Hacker News",
@@ -177,7 +174,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Merry Christmas!",
+          "title": "Tell HN: Merry Christmas",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51039205"
         }
@@ -186,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Meta Glasses Banned in the Netherlands",
+      "title": "Shellvetica",
       "description": "Comments",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
-      "date": "2026-12-24T11:45:46",
+      "date": "2026-12-23T17:13:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -199,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Meta Glasses Banned in the Netherlands",
+          "title": "Shellvetica",
           "publisher": "Hacker News",
-          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+          "url": "https://eieio.games/shellvetica/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51039208",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
       "source": "Hacker News",
-      "date": "2026-12-24T15:58:39",
+      "date": "2026-12-24T10:20:46",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -221,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51039208"
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
         }
       ],
       "faculty_summary": "Comments"
