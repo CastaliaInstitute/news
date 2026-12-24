@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-24T12:06:03.589326",
+  "generated_at": "2026-12-24T13:05:07.323092",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ggufvault/LFM2.5-1.2B-Thinking-GGUF",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/ggufvault/LFM2.5-1.2B-Thinking-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-24T13:04:23.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "gguf",
+          "quantized",
+          "llama.cpp",
+          "ollama",
+          "lmstudio",
+          "text-generation",
+          "q8_0",
+          "q6_k",
+          "q5_k_m",
+          "q4_k_m",
+          "liquid",
+          "lfm2.5",
+          "edge",
+          "lfm2",
+          "conversational",
+          "en",
+          "ar",
+          "zh",
+          "fr",
+          "de",
+          "ja",
+          "ko",
+          "es",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:quantized:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.10015510863814711,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ggufvault/LFM2.5-1.2B-Thinking-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ggufvault/LFM2.5-1.2B-Thinking-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -17,7 +69,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.06489735995611147,
+      "relevance_score": 0.06519768634997612,
       "sources": [
         {
           "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -39,7 +91,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06254004731657282,
+      "relevance_score": 0.06252031717360787,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -61,7 +113,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.058169948380361144,
+      "relevance_score": 0.05840562989747855,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -86,7 +138,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.021075591977368496,
+      "relevance_score": 0.021146608514911604,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -95,6 +147,50 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "description": "Comments",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "source": "Hacker News",
+      "date": "2026-12-24T11:35:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+          "publisher": "Hacker News",
+          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "description": "Comments",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "source": "Hacker News",
+      "date": "2026-12-24T11:45:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Meta Glasses Banned in the Netherlands",
+          "publisher": "Hacker News",
+          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -158,72 +254,6 @@
           "title": "Samsung moves SmartThings API access behind paywall",
           "publisher": "Hacker News",
           "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Shellvetica",
-      "description": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "date": "2026-12-23T17:13:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Shellvetica",
-          "publisher": "Hacker News",
-          "url": "https://eieio.games/shellvetica/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "description": "Comments",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "source": "Hacker News",
-      "date": "2026-12-24T10:20:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-          "publisher": "Hacker News",
-          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "We are entering the software singularity",
-      "description": "Comments",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "source": "Hacker News",
-      "date": "2026-12-22T00:22:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "We are entering the software singularity",
-          "publisher": "Hacker News",
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
         }
       ],
       "faculty_summary": "Comments"
