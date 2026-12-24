@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-24T06:06:58.556618",
+  "generated_at": "2026-12-24T07:05:17.645227",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "description": "Comments",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source": "Hacker News",
+      "date": "2026-12-24T06:01:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.06355460126862977,
+      "sources": [
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "publisher": "Hacker News",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -14,7 +39,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.062356726298493016,
+      "relevance_score": 0.06254004731657282,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +61,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05804036207427292,
+      "relevance_score": 0.05821099351849346,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -61,7 +86,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02496413374026157,
+      "relevance_score": 0.020971845784959146,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -73,11 +98,11 @@
     },
     {
       "type": "article",
-      "title": "A sonnet for another machine",
+      "title": "Shellvetica",
       "description": "Comments",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
-      "date": "2026-12-24T02:13:48",
+      "date": "2026-12-23T17:13:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +111,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A sonnet for another machine",
+          "title": "Shellvetica",
           "publisher": "Hacker News",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          "url": "https://eieio.games/shellvetica/"
         }
       ],
       "faculty_summary": "Comments"
@@ -111,28 +136,6 @@
           "title": "We are entering the software singularity",
           "publisher": "Hacker News",
           "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Shellvetica",
-      "description": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "date": "2026-12-23T17:13:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Shellvetica",
-          "publisher": "Hacker News",
-          "url": "https://eieio.games/shellvetica/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +208,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
       "description": "Comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "url": "https://paulirish.github.io/chromatype/",
       "source": "Hacker News",
-      "date": "2026-12-23T17:46:50",
+      "date": "2026-12-23T00:25:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +221,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title": "ChromaType: Syntax Highlighting Baked into the Font",
           "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+          "url": "https://paulirish.github.io/chromatype/"
         }
       ],
       "faculty_summary": "Comments"
