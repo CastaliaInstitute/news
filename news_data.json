@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:05:46.811565",
+  "generated_at": "2026-12-24T19:05:06.923858",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06008012551807629,
+      "relevance_score": 0.06037238986286668,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.057300307629289844,
+      "relevance_score": 0.05750902556326182,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -61,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02482863002136842,
+      "relevance_score": 0.0247864626278333,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -70,6 +70,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "description": "Comments",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "date": "2026-12-23T19:17:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "publisher": "Hacker News",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -117,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "An Ode to Header Files",
+      "description": "Comments",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "source": "Hacker News",
+      "date": "2026-12-24T18:33:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "An Ode to Header Files",
+          "publisher": "Hacker News",
+          "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "description": "Comments",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
@@ -139,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "title": "The App Store and the end of software scarcity",
       "description": "Comments",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
       "source": "Hacker News",
-      "date": "2026-12-24T11:33:09",
+      "date": "2026-12-24T17:56:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "title": "The App Store and the end of software scarcity",
           "publisher": "Hacker News",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Tell HN: Merry Christmas",
+      "title": "Getting Started with Open Models",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51039205",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News",
-      "date": "2026-12-24T15:58:26",
+      "date": "2026-12-21T14:59:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Merry Christmas",
+          "title": "Getting Started with Open Models",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51039205"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Shellvetica",
-      "description": "Comments",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "date": "2026-12-23T17:13:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Shellvetica",
-          "publisher": "Hacker News",
-          "url": "https://eieio.games/shellvetica/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "description": "Comments",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "source": "Hacker News",
-      "date": "2026-12-24T10:20:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-          "publisher": "Hacker News",
-          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
         }
       ],
       "faculty_summary": "Comments"
