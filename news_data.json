@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:04:58.251966",
+  "generated_at": "2026-12-24T23:04:52.925946",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06433525923755007,
+      "relevance_score": 0.06008012551807629,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05997111725307309,
+      "relevance_score": 0.05746992244928076,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -45,57 +45,6 @@
         }
       ],
       "faculty_summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-    },
-    {
-      "type": "article",
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "description": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question...",
-      "url": "https://arxiv.org/abs/2612.37875",
-      "source": "arXiv",
-      "date": "2026-12-24T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Fahad Deshmukh, Lucy Weggler",
-        "source_excerpt": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable non-full-credit responses and invalid outputs.",
-        "matched_keywords": [
-          "reasoning",
-          "assessment"
-        ]
-      },
-      "relevance_score": 0.04608191449585643,
-      "sources": [
-        {
-          "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.37875"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question..."
-    },
-    {
-      "type": "article",
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "description": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalis...",
-      "url": "https://arxiv.org/abs/2612.37882",
-      "source": "arXiv",
-      "date": "2026-12-24T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Mohammadreza Armandpour, Songfang Han, Iman Mirzadeh, Fartash Faghri, Keivan Alizadeh, Parshin Shojaee, Mohammad Hossein Sekhavat, David Harrison, Duc N. M Hoang, Minsik Cho, Mehrdad Farajtabar",
-        "source_excerpt": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.018547085086348135,
-      "sources": [
-        {
-          "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.37882"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalis..."
     },
     {
       "type": "article",
@@ -112,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.016586802978956122,
+      "relevance_score": 0.024730279534395674,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -121,53 +70,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "description": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ...",
-      "url": "https://arxiv.org/abs/2612.37911",
-      "source": "arXiv",
-      "date": "2026-12-24T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz",
-        "source_excerpt": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.014761226316132811,
-      "sources": [
-        {
-          "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.37911"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ..."
-    },
-    {
-      "type": "article",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "description": "Comments",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "date": "2026-12-24T20:02:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "publisher": "Hacker News",
-          "url": "https://github.com/openai/codex/issues/70477"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -215,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "description": "Comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Hacker News",
+      "date": "2026-12-24T19:48:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "publisher": "Hacker News",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "description": "Comments",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
@@ -231,6 +155,72 @@
           "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
           "publisher": "Hacker News",
           "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Roc is sans-io",
+      "description": "Comments",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "source": "Hacker News",
+      "date": "2026-12-24T20:40:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Roc is sans-io",
+          "publisher": "Hacker News",
+          "url": "https://arjunbajaj.com/roc-is-sans-io/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "description": "Comments",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "date": "2026-12-24T21:42:31",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "publisher": "Hacker News",
+          "url": "https://calif.io/research/airdrop"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "description": "Comments",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "source": "Hacker News",
+      "date": "2026-12-24T17:05:01",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "publisher": "Hacker News",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
         }
       ],
       "faculty_summary": "Comments"
