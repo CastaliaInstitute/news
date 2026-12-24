@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:05:03.370976",
+  "generated_at": "2026-12-24T06:06:58.556618",
   "total_items": 10,
   "items": [
     {
@@ -161,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "description": "Comments",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "date": "2026-12-23T23:53:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "publisher": "Hacker News",
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "description": "Comments",
       "url": "https://devin.ai/blog/neon-vs-opus",
@@ -199,6 +177,28 @@
           "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
           "publisher": "Hacker News",
           "url": "https://devin.ai/blog/neon-vs-opus"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "description": "Comments",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "date": "2026-12-23T23:53:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "publisher": "Hacker News",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
         }
       ],
       "faculty_summary": "Comments"
