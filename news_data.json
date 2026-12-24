@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:05:58.400669",
+  "generated_at": "2026-12-24T03:05:32.049518",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06287011785093198,
+      "relevance_score": 0.06266814474497388,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.059464581276685836,
+      "relevance_score": 0.059514981340125075,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -73,11 +73,11 @@
     },
     {
       "type": "article",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "title": "A Sonnet for Another Machine",
       "description": "Comments",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "Hacker News",
-      "date": "2026-12-23T23:53:32",
+      "date": "2026-12-24T02:13:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,31 +86,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "title": "A Sonnet for Another Machine",
           "publisher": "Hacker News",
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-      "description": "Comments",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "source": "Hacker News",
-      "date": "2026-12-24T00:49:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-          "publisher": "Hacker News",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         }
       ],
       "faculty_summary": "Comments"
@@ -155,6 +133,28 @@
           "title": "Shellvetica",
           "publisher": "Hacker News",
           "url": "https://eieio.games/shellvetica/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "description": "Comments",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "date": "2026-12-23T23:53:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "publisher": "Hacker News",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
         }
       ],
       "faculty_summary": "Comments"
