@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:05:32.049518",
+  "generated_at": "2026-12-24T04:05:53.802382",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06266814474497388,
+      "relevance_score": 0.062356726298493016,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.059514981340125075,
+      "relevance_score": 0.05907394218906772,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -70,28 +70,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "A Sonnet for Another Machine",
-      "description": "Comments",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "source": "Hacker News",
-      "date": "2026-12-24T02:13:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A Sonnet for Another Machine",
-          "publisher": "Hacker News",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -183,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "The PalmPilot was a software wonderland\u2013no app store required",
+      "description": "Comments",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "source": "Hacker News",
+      "date": "2026-12-22T17:40:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The PalmPilot was a software wonderland\u2013no app store required",
+          "publisher": "Hacker News",
+          "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "description": "Comments",
       "url": "https://devin.ai/blog/neon-vs-opus",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "title": "A Sonnet for Another Machine",
       "description": "Comments",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "Hacker News",
-      "date": "2026-12-23T17:46:50",
+      "date": "2026-12-24T02:13:48",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title": "A Sonnet for Another Machine",
           "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         }
       ],
       "faculty_summary": "Comments"
