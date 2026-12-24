@@ -1,7 +1,82 @@
 {
-  "generated_at": "2026-12-24T19:05:06.923858",
+  "generated_at": "2026-12-24T20:05:29.200056",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-DEEPX",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-DEEPX",
+      "source": "Hugging Face",
+      "date": "2026-12-24T20:03:46.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "dxrt",
+          "deepx",
+          "dx-m1",
+          "dxnn",
+          "qwen3",
+          "reasoning",
+          "edge-npu",
+          "text-generation",
+          "arxiv:2505.09388",
+          "base_model:Qwen/Qwen3-4B-Thinking-2507",
+          "base_model:quantized:Qwen/Qwen3-4B-Thinking-2507",
+          "license:apache-2.0",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.09681568562279952,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-DEEPX",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-DEEPX"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-mini-reasoning-DEEPX",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/Xylolabs/Phi-4-mini-reasoning-DEEPX",
+      "source": "Hugging Face",
+      "date": "2026-12-24T20:05:03.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "dxrt",
+          "deepx",
+          "dx-m1",
+          "dxnn",
+          "phi-4",
+          "reasoning",
+          "edge-npu",
+          "text-generation",
+          "arxiv:2504.21233",
+          "base_model:microsoft/Phi-4-mini-reasoning",
+          "base_model:quantized:microsoft/Phi-4-mini-reasoning",
+          "license:mit",
+          "region:us"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.08812325957476574,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-mini-reasoning-DEEPX",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Xylolabs/Phi-4-mini-reasoning-DEEPX"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -14,7 +89,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06037238986286668,
+      "relevance_score": 0.06054705607134611,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -36,7 +111,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05750902556326182,
+      "relevance_score": 0.05814896419296562,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -61,7 +136,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.0247864626278333,
+      "relevance_score": 0.020810417886426645,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,6 +192,28 @@
     },
     {
       "type": "article",
+      "title": "Getting Started with Open Models",
+      "description": "Comments",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "source": "Hacker News",
+      "date": "2026-12-21T14:59:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Getting Started with Open Models",
+          "publisher": "Hacker News",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "description": "Comments",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
@@ -155,72 +252,6 @@
           "title": "An Ode to Header Files",
           "publisher": "Hacker News",
           "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "description": "Comments",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "Hacker News",
-      "date": "2026-12-24T11:23:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "publisher": "Hacker News",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The App Store and the end of software scarcity",
-      "description": "Comments",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "source": "Hacker News",
-      "date": "2026-12-24T17:56:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The App Store and the end of software scarcity",
-          "publisher": "Hacker News",
-          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Getting Started with Open Models",
-      "description": "Comments",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "Hacker News",
-      "date": "2026-12-21T14:59:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Getting Started with Open Models",
-          "publisher": "Hacker News",
-          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
         }
       ],
       "faculty_summary": "Comments"
