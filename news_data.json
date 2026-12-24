@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:05:17.645227",
+  "generated_at": "2026-12-24T08:05:48.156541",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05821099351849346,
+      "relevance_score": 0.058453391618266216,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -86,7 +86,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.020971845784959146,
+      "relevance_score": 0.021002078647512162,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -164,6 +164,28 @@
     },
     {
       "type": "article",
+      "title": "New Inkling Interaction Model",
+      "description": "Comments",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "source": "Hacker News",
+      "date": "2026-12-22T19:03:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "New Inkling Interaction Model",
+          "publisher": "Hacker News",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "description": "Comments",
       "url": "https://devin.ai/blog/neon-vs-opus",
@@ -202,28 +224,6 @@
           "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
           "publisher": "Hacker News",
           "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "description": "Comments",
-      "url": "https://paulirish.github.io/chromatype/",
-      "source": "Hacker News",
-      "date": "2026-12-23T00:25:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "ChromaType: Syntax Highlighting Baked into the Font",
-          "publisher": "Hacker News",
-          "url": "https://paulirish.github.io/chromatype/"
         }
       ],
       "faculty_summary": "Comments"
