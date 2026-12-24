@@ -1,83 +1,57 @@
 {
-  "generated_at": "2026-12-24T13:05:07.323092",
+  "generated_at": "2026-12-24T14:05:20.172583",
   "total_items": 10,
   "items": [
     {
       "type": "model_release",
-      "title": "\ud83e\udd16 New Model: ggufvault/LFM2.5-1.2B-Thinking-GGUF",
+      "title": "\ud83e\udd16 New Model: nassimjp/Qehwa-Reasoning-7B",
       "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/ggufvault/LFM2.5-1.2B-Thinking-GGUF",
+      "url": "https://huggingface.co/nassimjp/Qehwa-Reasoning-7B",
       "source": "Hugging Face",
-      "date": "2026-12-24T13:04:23.000Z",
+      "date": "2026-12-24T14:04:13.000Z",
       "metadata": {
         "downloads": 0,
         "likes": 0,
         "tags": [
           "transformers",
           "gguf",
-          "quantized",
-          "llama.cpp",
-          "ollama",
-          "lmstudio",
+          "qwen2",
           "text-generation",
+          "pashto",
+          "peshawari",
+          "pakistani-pashto",
+          "afghan-pashto",
+          "qwen2.5",
+          "reasoning",
+          "thinking",
+          "sft",
+          "checkpoint",
           "q8_0",
-          "q6_k",
-          "q5_k_m",
-          "q4_k_m",
-          "liquid",
-          "lfm2.5",
-          "edge",
-          "lfm2",
-          "conversational",
+          "unsloth",
+          "trl",
+          "ps",
           "en",
-          "ar",
-          "zh",
-          "fr",
-          "de",
-          "ja",
-          "ko",
-          "es",
-          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
-          "base_model:quantized:LiquidAI/LFM2.5-1.2B-Thinking",
-          "license:other",
+          "ur",
+          "base_model:junaid008/qehwa-pashto-llm",
+          "base_model:quantized:junaid008/qehwa-pashto-llm",
+          "license:apache-2.0",
           "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.10015510863814711,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: ggufvault/LFM2.5-1.2B-Thinking-GGUF",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/ggufvault/LFM2.5-1.2B-Thinking-GGUF"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
-    {
-      "type": "article",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "description": "Comments",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "source": "Hacker News",
-      "date": "2026-12-24T06:01:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments",
+          "region:us",
+          "conversational"
+        ],
         "matched_keywords": [
           "reasoning"
         ]
       },
-      "relevance_score": 0.06519768634997612,
+      "relevance_score": 0.07017554266839422,
       "sources": [
         {
-          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "publisher": "Hacker News",
-          "url": "https://www.fermionresearch.com/research/neutrino-2/"
+          "title": "\ud83e\udd16 New Model: nassimjp/Qehwa-Reasoning-7B",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/nassimjp/Qehwa-Reasoning-7B"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "Downloads: 0 | Likes: 0"
     },
     {
       "type": "article",
@@ -91,7 +65,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06252031717360787,
+      "relevance_score": 0.0612044516557078,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -113,7 +87,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05840562989747855,
+      "relevance_score": 0.058228509634868794,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -122,6 +96,68 @@
         }
       ],
       "faculty_summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-plus-MLX-4bit",
+      "description": "Downloads: 275 | Likes: 0",
+      "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-plus-MLX-4bit",
+      "source": "Hugging Face",
+      "date": "2026-12-24T14:04:55.000Z",
+      "metadata": {
+        "downloads": 275,
+        "likes": 0,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "phi3",
+          "quantized",
+          "text-generation",
+          "conversational",
+          "base_model:microsoft/Phi-4-reasoning-plus",
+          "base_model:quantized:microsoft/Phi-4-reasoning-plus",
+          "license:mit",
+          "4-bit",
+          "region:us"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.05584133411874162,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Xylolabs/Phi-4-reasoning-plus-MLX-4bit",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-plus-MLX-4bit"
+        }
+      ],
+      "faculty_summary": "Downloads: 275 | Likes: 0"
+    },
+    {
+      "type": "article",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "description": "Comments",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source": "Hacker News",
+      "date": "2026-12-24T06:01:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.0496933580658648,
+      "sources": [
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "publisher": "Hacker News",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -138,7 +174,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.021146608514911604,
+      "relevance_score": 0.015830211043354192,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -172,28 +208,6 @@
     },
     {
       "type": "article",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "description": "Comments",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "source": "Hacker News",
-      "date": "2026-12-24T11:45:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Meta Glasses Banned in the Netherlands",
-          "publisher": "Hacker News",
-          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "description": "Comments",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -216,11 +230,11 @@
     },
     {
       "type": "article",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "title": "Meta Glasses Banned in the Netherlands",
       "description": "Comments",
-      "url": "https://mackgrenfell.com/berlin-wall",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
       "source": "Hacker News",
-      "date": "2026-12-24T11:07:04",
+      "date": "2026-12-24T11:45:46",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -229,20 +243,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "title": "Meta Glasses Banned in the Netherlands",
           "publisher": "Hacker News",
-          "url": "https://mackgrenfell.com/berlin-wall"
+          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Samsung moves SmartThings API access behind paywall",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "description": "Comments",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
       "source": "Hacker News",
-      "date": "2026-12-24T08:12:25",
+      "date": "2026-12-24T10:20:46",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -251,9 +265,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Samsung moves SmartThings API access behind paywall",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
           "publisher": "Hacker News",
-          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
         }
       ],
       "faculty_summary": "Comments"
