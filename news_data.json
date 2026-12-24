@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:05:11.897977",
+  "generated_at": "2026-12-24T11:05:29.217966",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.058169948380361144,
+      "relevance_score": 0.05813659040864844,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -86,7 +86,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.021002078647512162,
+      "relevance_score": 0.021028294700242228,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -120,11 +120,11 @@
     },
     {
       "type": "article",
-      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "title": "Samsung moves SmartThings API access behind paywall",
       "description": "Comments",
-      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
       "source": "Hacker News",
-      "date": "2026-12-24T08:26:30",
+      "date": "2026-12-24T08:12:25",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -133,9 +133,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+          "title": "Samsung moves SmartThings API access behind paywall",
           "publisher": "Hacker News",
-          "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid"
+          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
         }
       ],
       "faculty_summary": "Comments"
@@ -164,28 +164,6 @@
     },
     {
       "type": "article",
-      "title": "The PalmPilot was a software wonderland\u2013no app store required",
-      "description": "Comments",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "source": "Hacker News",
-      "date": "2026-12-22T17:40:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The PalmPilot was a software wonderland\u2013no app store required",
-          "publisher": "Hacker News",
-          "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "New Inkling Interaction Model",
       "description": "Comments",
       "url": "https://thinkingmachines.ai/news/inkling-interaction/",
@@ -202,6 +180,28 @@
           "title": "New Inkling Interaction Model",
           "publisher": "Hacker News",
           "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The PalmPilot was a software wonderland\u2013no app store required",
+      "description": "Comments",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "source": "Hacker News",
+      "date": "2026-12-22T17:40:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The PalmPilot was a software wonderland\u2013no app store required",
+          "publisher": "Hacker News",
+          "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
         }
       ],
       "faculty_summary": "Comments"
