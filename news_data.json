@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:05:17.425586",
+  "generated_at": "2026-12-25T20:05:13.635080",
   "total_items": 10,
   "items": [
     {
@@ -40,7 +40,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04587266901849972,
+      "relevance_score": 0.04584554303916783,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -65,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018420462845765772,
+      "relevance_score": 0.018406646129130445,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -115,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014650594334293105,
+      "relevance_score": 0.014666602080457187,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -124,28 +124,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ..."
-    },
-    {
-      "type": "article",
-      "title": "Found a backdoor on my NixOS laptop",
-      "description": "Comments",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "source": "Hacker News",
-      "date": "2026-12-25T14:59:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Found a backdoor on my NixOS laptop",
-          "publisher": "Hacker News",
-          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -193,6 +171,50 @@
     },
     {
       "type": "article",
+      "title": "Jev 1.16 Released",
+      "description": "Comments",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "source": "Hacker News",
+      "date": "2026-12-25T19:15:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Jev 1.16 Released",
+          "publisher": "Hacker News",
+          "url": "https://typesafe.ai/blog/jev-1-16"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Found a backdoor on my NixOS laptop",
+      "description": "Comments",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
+      "date": "2026-12-25T14:59:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Found a backdoor on my NixOS laptop",
+          "publisher": "Hacker News",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The Grug Brained Developer (2022)",
       "description": "Comments",
       "url": "https://grugbrain.dev/",
@@ -209,28 +231,6 @@
           "title": "The Grug Brained Developer (2022)",
           "publisher": "Hacker News",
           "url": "https://grugbrain.dev/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "date": "2026-12-25T15:34:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050528"
         }
       ],
       "faculty_summary": "Comments"
