@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:05:31.254527",
+  "generated_at": "2026-12-25T12:05:49.676919",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06282571030242695,
+      "relevance_score": 0.06433525923755007,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -112,7 +112,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01665388157692171,
+      "relevance_score": 0.01663094261293559,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
