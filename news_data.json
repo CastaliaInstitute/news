@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:05:38.252036",
+  "generated_at": "2026-12-25T19:05:17.425586",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06456725726709853,
+      "relevance_score": 0.06451599882625876,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -40,7 +40,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.045852736081385126,
+      "relevance_score": 0.04587266901849972,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -65,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01842348836767481,
+      "relevance_score": 0.018420462845765772,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -90,7 +90,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01647857542956886,
+      "relevance_score": 0.016469920402658492,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -115,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01462734754011269,
+      "relevance_score": 0.014650594334293105,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -143,6 +143,28 @@
           "title": "Found a backdoor on my NixOS laptop",
           "publisher": "Hacker News",
           "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "description": "Comments",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "date": "2026-12-25T18:01:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+          "publisher": "Hacker News",
+          "url": "https://freenet.org/about/news/freenet-1-0/"
         }
       ],
       "faculty_summary": "Comments"
@@ -209,28 +231,6 @@
           "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050528"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "description": "Comments",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "source": "Hacker News",
-      "date": "2026-12-25T11:12:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "KFC Japan breach exposes up to 17.45M app accounts",
-          "publisher": "Hacker News",
-          "url": "https://japan.kfc.co.jp/news_release/8208"
         }
       ],
       "faculty_summary": "Comments"
