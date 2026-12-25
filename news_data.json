@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:05:46.721726",
+  "generated_at": "2026-12-25T17:05:16.626870",
   "total_items": 10,
   "items": [
     {
@@ -115,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014643279123541937,
+      "relevance_score": 0.01462734754011269,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -149,7 +149,7 @@
     },
     {
       "type": "article",
-      "title": "The Grug Brained Developer",
+      "title": "The Grug Brained Developer (2022)",
       "description": "Comments",
       "url": "https://grugbrain.dev/",
       "source": "Hacker News",
@@ -162,7 +162,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Grug Brained Developer",
+          "title": "The Grug Brained Developer (2022)",
           "publisher": "Hacker News",
           "url": "https://grugbrain.dev/"
         }
@@ -171,11 +171,11 @@
     },
     {
       "type": "article",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "title": "Inference Cooperative is AI under users' control",
       "description": "Comments",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "url": "https://docs.inference.coop/",
       "source": "Hacker News",
-      "date": "2026-12-25T14:59:14",
+      "date": "2026-12-25T15:49:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -184,31 +184,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Grug Brained AI-Developer: An LLM Appendix",
+          "title": "Inference Cooperative is AI under users' control",
           "publisher": "Hacker News",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "description": "Comments",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "source": "Hacker News",
-      "date": "2026-12-25T11:12:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "KFC Japan breach exposes up to 17.45M app accounts",
-          "publisher": "Hacker News",
-          "url": "https://japan.kfc.co.jp/news_release/8208"
+          "url": "https://docs.inference.coop/"
         }
       ],
       "faculty_summary": "Comments"
@@ -231,6 +209,28 @@
           "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050528"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "description": "Comments",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "source": "Hacker News",
+      "date": "2026-12-25T11:12:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "KFC Japan breach exposes up to 17.45M app accounts",
+          "publisher": "Hacker News",
+          "url": "https://japan.kfc.co.jp/news_release/8208"
         }
       ],
       "faculty_summary": "Comments"
