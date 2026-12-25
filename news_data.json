@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:05:49.676919",
+  "generated_at": "2026-12-25T13:05:43.972525",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06433525923755007,
+      "relevance_score": 0.06282571030242695,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -171,6 +171,28 @@
     },
     {
       "type": "article",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "description": "Comments",
+      "url": "https://yle.fi/a/74-20264001",
+      "source": "Hacker News",
+      "date": "2026-12-25T11:44:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+          "publisher": "Hacker News",
+          "url": "https://yle.fi/a/74-20264001"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "description": "Comments",
       "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
@@ -209,28 +231,6 @@
           "title": "Getting Started with Open Models",
           "publisher": "Hacker News",
           "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What's New in Ruby 4.1",
-      "description": "Comments",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "source": "Hacker News",
-      "date": "2026-12-25T02:58:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What's New in Ruby 4.1",
-          "publisher": "Hacker News",
-          "url": "https://nithinbekal.com/posts/ruby-4-1/"
         }
       ],
       "faculty_summary": "Comments"
