@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:04:59.998236",
+  "generated_at": "2026-12-25T10:05:13.709485",
   "total_items": 10,
   "items": [
     {
@@ -62,7 +62,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04608915141038885,
+      "relevance_score": 0.046095812915653525,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -87,7 +87,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018550131556438327,
+      "relevance_score": 0.018552935859020327,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -112,7 +112,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01665388157692171,
+      "relevance_score": 0.016662002574854638,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -137,7 +137,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014762761986546111,
+      "relevance_score": 0.014764175339513696,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -193,28 +193,6 @@
     },
     {
       "type": "article",
-      "title": "What's New in Ruby 4.1",
-      "description": "Comments",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "source": "Hacker News",
-      "date": "2026-12-25T02:58:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What's New in Ruby 4.1",
-          "publisher": "Hacker News",
-          "url": "https://nithinbekal.com/posts/ruby-4-1/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Getting Started with Open Models",
       "description": "Comments",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
@@ -231,6 +209,28 @@
           "title": "Getting Started with Open Models",
           "publisher": "Hacker News",
           "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What's New in Ruby 4.1",
+      "description": "Comments",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "source": "Hacker News",
+      "date": "2026-12-25T02:58:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What's New in Ruby 4.1",
+          "publisher": "Hacker News",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/"
         }
       ],
       "faculty_summary": "Comments"
