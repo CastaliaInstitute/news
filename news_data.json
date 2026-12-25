@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:07:03.432591",
+  "generated_at": "2026-12-25T07:05:12.875291",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Demis Hassabis",
         "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06310998371081965,
+      "relevance_score": 0.06282571030242695,
       "sources": [
         {
           "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
@@ -171,6 +171,28 @@
     },
     {
       "type": "article",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "description": "Comments",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "source": "Hacker News",
+      "date": "2026-12-25T05:34:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "What's New in Ruby 4.1",
       "description": "Comments",
       "url": "https://nithinbekal.com/posts/ruby-4-1/",
@@ -209,28 +231,6 @@
           "title": "Getting Started with Open Models",
           "publisher": "Hacker News",
           "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "description": "Comments",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Hacker News",
-      "date": "2026-12-24T19:48:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "publisher": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
         }
       ],
       "faculty_summary": "Comments"
