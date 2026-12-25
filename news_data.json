@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:05:16.626870",
+  "generated_at": "2026-12-25T18:05:38.252036",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06451599882625876,
+      "relevance_score": 0.06456725726709853,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -65,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018378036938853648,
+      "relevance_score": 0.01842348836767481,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -149,28 +149,6 @@
     },
     {
       "type": "article",
-      "title": "The Grug Brained Developer (2022)",
-      "description": "Comments",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News",
-      "date": "2026-12-25T13:35:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Grug Brained Developer (2022)",
-          "publisher": "Hacker News",
-          "url": "https://grugbrain.dev/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Inference Cooperative is AI under users' control",
       "description": "Comments",
       "url": "https://docs.inference.coop/",
@@ -187,6 +165,28 @@
           "title": "Inference Cooperative is AI under users' control",
           "publisher": "Hacker News",
           "url": "https://docs.inference.coop/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The Grug Brained Developer (2022)",
+      "description": "Comments",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-25T13:35:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Grug Brained Developer (2022)",
+          "publisher": "Hacker News",
+          "url": "https://grugbrain.dev/"
         }
       ],
       "faculty_summary": "Comments"
