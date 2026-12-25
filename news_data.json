@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:05:13.709485",
+  "generated_at": "2026-12-25T11:05:31.254527",
   "total_items": 10,
   "items": [
     {
@@ -62,7 +62,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.046095812915653525,
+      "relevance_score": 0.04608915141038885,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -87,7 +87,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018552935859020327,
+      "relevance_score": 0.018550131556438327,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -112,7 +112,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.016662002574854638,
+      "relevance_score": 0.01665388157692171,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -137,7 +137,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014764175339513696,
+      "relevance_score": 0.014762761986546111,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
