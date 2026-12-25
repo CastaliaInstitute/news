@@ -1,56 +1,28 @@
 {
-  "generated_at": "2026-12-25T03:05:25.602124",
+  "generated_at": "2026-12-25T04:05:56.708374",
   "total_items": 10,
   "items": [
     {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Axyndra-Research/Axyndra-4B-R2",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Axyndra-Research/Axyndra-4B-R2",
-      "source": "Hugging Face",
-      "date": "2026-12-25T03:04:12.000Z",
+      "type": "article",
+      "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "date": "2026-12-18T16:00:00",
       "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3",
-          "text-generation",
-          "reasoning",
-          "math",
-          "code",
-          "catalyzed-finetuning",
-          "rlvr",
-          "grpo",
-          "dapo",
-          "model-soup",
-          "axyndra",
-          "consumer-hardware",
-          "conversational",
-          "en",
-          "dataset:nvidia/OpenMathReasoning",
-          "dataset:open-r1/Mixture-of-Thoughts",
-          "dataset:aimar00/OpenFrontier-10K",
-          "arxiv:2612.34081",
-          "base_model:Qwen/Qwen3-4B",
-          "base_model:finetune:Qwen/Qwen3-4B",
-          "license:apache-2.0",
-          "model-index",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "region:us"
-        ]
+        "feed_url": "https://blog.google/technology/ai/rss/",
+        "author": "Demis Hassabis",
+        "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
       },
-      "relevance_score": 0.06225370550192079,
+      "relevance_score": 0.06611260729785048,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: Axyndra-Research/Axyndra-4B-R2",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Axyndra-Research/Axyndra-4B-R2"
+          "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
         }
       ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
+      "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
     },
     {
       "type": "article",
@@ -64,7 +36,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.05578059074324024,
+      "relevance_score": 0.062063053809431674,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -76,25 +48,91 @@
     },
     {
       "type": "article",
-      "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
-      "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "date": "2026-12-18T16:00:00",
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "description": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectu...",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
       "metadata": {
-        "feed_url": "https://blog.google/technology/ai/rss/",
-        "author": "Demis Hassabis",
-        "source_excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Mats Ole Kurz, Raphael Schwinger, Sven Tomforde",
+        "source_excerpt": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47)."
       },
-      "relevance_score": 0.05199106015410642,
+      "relevance_score": 0.04406184546736824,
       "sources": [
         {
-          "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
-          "publisher": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+          "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37926"
         }
       ],
-      "faculty_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+      "faculty_summary": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectu..."
+    },
+    {
+      "type": "article",
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "description": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such int...",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss",
+        "source_excerpt": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely, perceived thirst accelerated returns to remembered water, and perceived need increased the persistence of spatial memories even under identical external observations. Model-free reinforcement learning can thus give rise to a minimal world model that supports bodily regulation and is itself shaped by the needs it helps satisfy."
+      },
+      "relevance_score": 0.041317868959777675,
+      "sources": [
+        {
+          "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37772"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such int..."
+    },
+    {
+      "type": "article",
+      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+      "description": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable t...",
+      "url": "https://arxiv.org/abs/2612.37880",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Andreas Hirnsperger, Bertram Taetz",
+        "source_excerpt": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test F1@5 in both full-sequence and final-stage continual evaluation. Neither the learned halt-continue head nor a confidence rule showed a clear F1 gain over one cycle in paired test-sequence resampling. With frozen weights and the same decoder, overlapping attention windows improved the local Transformer from 0.8096 to 0.8162 IID F1@5 and raised recall near the original window edges, at about 31% higher forward latency. In shared-output domain-incremental evaluation, the window midpoint alone achieved 0.400 macro-F1@5, highlighting a positional prior in the annotation-defined task."
+      },
+      "relevance_score": 0.03736135735766972,
+      "sources": [
+        {
+          "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37880"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable t..."
+    },
+    {
+      "type": "article",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "description": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explor...",
+      "url": "https://arxiv.org/abs/2612.37874",
+      "source": "arXiv",
+      "date": "2026-12-24T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Idriss Malek, Abdessalam Ed-dib",
+        "source_excerpt": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for Combinatorial Optimization (NCA-CO), in which each variable updates its state based on its neighbors' states using a small neural network shared across the graph. To train this neural rule without labels, we optimize the expected objective value at the end of a multi-step rollout, allowing worsening moves that contribute to a lower final energy. Across seven benchmarks, NCA-CO achieves the best or joint-best result in 20 of 21 time-matched comparisons with the baselines. The learned rule also transfers better to unseen graph families than other neural solvers. Code and pretrained models: https://github.com/Idriss-Malek/NCACO"
+      },
+      "relevance_score": 0.029567645438735402,
+      "sources": [
+        {
+          "title": "Neural Cellular Automata for Combinatorial Optimization",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37874"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explor..."
     },
     {
       "type": "article",
@@ -111,7 +149,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02478318847068925,
+      "relevance_score": 0.026433842378245295,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -145,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "What's New in Ruby 4.1",
+      "description": "Comments",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "source": "Hacker News",
+      "date": "2026-12-25T02:58:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What's New in Ruby 4.1",
+          "publisher": "Hacker News",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Getting Started with Open Models",
       "description": "Comments",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
@@ -161,94 +221,6 @@
           "title": "Getting Started with Open Models",
           "publisher": "Hacker News",
           "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "description": "Comments",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Hacker News",
-      "date": "2026-12-24T19:48:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "publisher": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "description": "Comments",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Hacker News",
-      "date": "2026-12-24T21:42:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A full 0-click AirDrop chain from a TLS bug",
-          "publisher": "Hacker News",
-          "url": "https://calif.io/research/airdrop"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "description": "Comments",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "date": "2026-12-24T15:42:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "publisher": "Hacker News",
-          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tell HN: Merry Christmas",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "date": "2026-12-24T15:58:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Merry Christmas",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51039205"
         }
       ],
       "faculty_summary": "Comments"
