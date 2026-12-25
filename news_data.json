@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:05:02.344632",
+  "generated_at": "2026-12-25T22:04:55.330598",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06456725726709853,
+      "relevance_score": 0.06666434760075005,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -90,7 +90,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01656149988759514,
+      "relevance_score": 0.016469920402658492,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -171,6 +171,28 @@
     },
     {
       "type": "article",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "description": "Comments",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "source": "Hacker News",
+      "date": "2026-12-25T21:11:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "/visualize (open-source skill to visualize anything)",
+          "publisher": "Hacker News",
+          "url": "https://aaryan1524.github.io/Visualize/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Inference Cooperative",
       "description": "Comments",
       "url": "https://docs.inference.coop/",
@@ -187,28 +209,6 @@
           "title": "Inference Cooperative",
           "publisher": "Hacker News",
           "url": "https://docs.inference.coop/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Found a backdoor on my NixOS laptop",
-      "description": "Comments",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "source": "Hacker News",
-      "date": "2026-12-25T14:59:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Found a backdoor on my NixOS laptop",
-          "publisher": "Hacker News",
-          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
         }
       ],
       "faculty_summary": "Comments"
