@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:05:02.258857",
+  "generated_at": "2026-12-25T15:04:54.934383",
   "total_items": 10,
   "items": [
     {
@@ -62,7 +62,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04608915141038885,
+      "relevance_score": 0.04608191449585643,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -87,7 +87,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018550131556438327,
+      "relevance_score": 0.018547085086348135,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -112,7 +112,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01663094261293559,
+      "relevance_score": 0.016622165945813214,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -137,7 +137,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014762761986546111,
+      "relevance_score": 0.014761226316132811,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -146,28 +146,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ..."
-    },
-    {
-      "type": "article",
-      "title": "Ruby 4.1.0 Released",
-      "description": "Comments",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "source": "Hacker News",
-      "date": "2026-12-25T13:10:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ruby 4.1.0 Released",
-          "publisher": "Hacker News",
-          "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -187,6 +165,28 @@
           "title": "The Grug Brained Developer",
           "publisher": "Hacker News",
           "url": "https://grugbrain.dev/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ruby 4.1.0 Released",
+      "description": "Comments",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "source": "Hacker News",
+      "date": "2026-12-25T13:10:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ruby 4.1.0 Released",
+          "publisher": "Hacker News",
+          "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
         }
       ],
       "faculty_summary": "Comments"
@@ -215,11 +215,11 @@
     },
     {
       "type": "article",
-      "title": "Open-source AI backers are organizing for a Washington fight",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
       "description": "Comments",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
       "source": "Hacker News",
-      "date": "2026-12-23T19:17:45",
+      "date": "2026-12-25T12:45:18",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -228,9 +228,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Open-source AI backers are organizing for a Washington fight",
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
           "publisher": "Hacker News",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+          "url": "https://twitter.com/ky__zo/status/2136193907243286847"
         }
       ],
       "faculty_summary": "Comments"
