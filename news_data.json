@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:05:43.972525",
+  "generated_at": "2026-12-25T14:05:02.258857",
   "total_items": 10,
   "items": [
     {
@@ -149,6 +149,72 @@
     },
     {
       "type": "article",
+      "title": "Ruby 4.1.0 Released",
+      "description": "Comments",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "source": "Hacker News",
+      "date": "2026-12-25T13:10:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ruby 4.1.0 Released",
+          "publisher": "Hacker News",
+          "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The Grug Brained Developer",
+      "description": "Comments",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-25T13:35:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Grug Brained Developer",
+          "publisher": "Hacker News",
+          "url": "https://grugbrain.dev/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "description": "Comments",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "source": "Hacker News",
+      "date": "2026-12-25T11:12:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "KFC Japan breach exposes up to 17.45M app accounts",
+          "publisher": "Hacker News",
+          "url": "https://japan.kfc.co.jp/news_release/8208"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "description": "Comments",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
@@ -165,72 +231,6 @@
           "title": "Open-source AI backers are organizing for a Washington fight",
           "publisher": "Hacker News",
           "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "description": "Comments",
-      "url": "https://yle.fi/a/74-20264001",
-      "source": "Hacker News",
-      "date": "2026-12-25T11:44:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-          "publisher": "Hacker News",
-          "url": "https://yle.fi/a/74-20264001"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "description": "Comments",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "source": "Hacker News",
-      "date": "2026-12-25T05:34:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Getting Started with Open Models",
-      "description": "Comments",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "Hacker News",
-      "date": "2026-12-21T14:59:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Getting Started with Open Models",
-          "publisher": "Hacker News",
-          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
         }
       ],
       "faculty_summary": "Comments"
