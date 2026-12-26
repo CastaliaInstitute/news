@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:05:31.943035",
+  "generated_at": "2026-12-26T19:04:53.993430",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "Hao Tang, Haochang Zhu, Jianwei Chen, Chao Li",
         "source_excerpt": "arXiv:2612.39812v1 Announce Type: new \nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution as a spherical operator learning problem, rather than conventional FOD regression. Based on this, we propose Neural Fiber Operator (NFO), a novel antipodal-symmetry-based neural operator, which efficiently learns the solution operator from FOD while preserving the antipodal symmetry of FOD. To exploit NFO, we design NFONet, a patch-based neural operator model for whole-brain or partial-brain FOD modeling. Extensive experiments are conducted on three complementary diffusion MRI datasets covering in-domain reconstruction, zero-shot generalization to independent cohorts and acquisition protocols, and ex-vivo biological validation. NFO consistently achieves state-of-the-art performance and {a favorable accuracy-efficiency trade-off}. More importantly, NFO demonstrates robust generalization across progressively increasing distribution shifts, suggesting that the learned operator captures intrinsic properties of FOD angular super resolution. These results establish NFO as a principled framework for dMRI reconstruction and FOD modeling, and suggest that learning physically consistent solution operators provides a natural formulation for brain structure. The code is publicly available at: https://github.com/haot2025/NFO."
       },
-      "relevance_score": 0.16615417297482604,
+      "relevance_score": 0.16363457694773453,
       "sources": [
         {
           "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
@@ -61,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.11912671130689208,
+      "relevance_score": 0.11966048391892317,
       "sources": [
         {
           "title": "Safe Automated Research",
@@ -105,7 +105,7 @@
         "author": "Simone Piaggesi, Francesco Spinnato, Martina Cinquini, Riccardo Guidotti",
         "source_excerpt": "arXiv:2612.39928v1 Announce Type: new \nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning."
       },
-      "relevance_score": 0.09310445730997896,
+      "relevance_score": 0.09125331608245776,
       "sources": [
         {
           "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
@@ -127,7 +127,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.0754962139701595,
+      "relevance_score": 0.07402895054673739,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -174,7 +174,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.029333689739543135,
+      "relevance_score": 0.02959531874252472,
       "sources": [
         {
           "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
@@ -199,7 +199,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.027473083609956594,
+      "relevance_score": 0.028265181198668665,
       "sources": [
         {
           "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
