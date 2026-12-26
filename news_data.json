@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:05:36.163559",
+  "generated_at": "2026-12-26T04:05:24.430358",
   "total_items": 10,
   "items": [
     {
@@ -40,7 +40,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04586032585900493,
+      "relevance_score": 0.04596330262331833,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -65,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018381205833458182,
+      "relevance_score": 0.018375033750326304,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -115,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014628945132583978,
+      "relevance_score": 0.01462583320848223,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -124,28 +124,6 @@
         }
       ],
       "faculty_summary": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ..."
-    },
-    {
-      "type": "article",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "description": "Comments",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "date": "2026-12-26T01:55:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "publisher": "Hacker News",
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -165,28 +143,6 @@
           "title": "Freenet 1.0",
           "publisher": "Hacker News",
           "url": "https://freenet.org/about/news/freenet-1-0/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Dolphin Progress Release 2612",
-      "description": "Comments",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "source": "Hacker News",
-      "date": "2026-12-26T00:37:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Dolphin Progress Release 2612",
-          "publisher": "Hacker News",
-          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
         }
       ],
       "faculty_summary": "Comments"
@@ -231,6 +187,50 @@
           "title": "Evil Attractor States in LLMs",
           "publisher": "Hacker News",
           "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Inference Cooperative",
+      "description": "Comments",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "date": "2026-12-25T15:49:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Inference Cooperative",
+          "publisher": "Hacker News",
+          "url": "https://docs.inference.coop/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "description": "Comments",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "date": "2026-12-25T18:32:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+          "publisher": "Hacker News",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
         }
       ],
       "faculty_summary": "Comments"
