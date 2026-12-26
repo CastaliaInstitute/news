@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:05:21.725477",
+  "generated_at": "2026-12-26T02:05:37.829731",
   "total_items": 10,
   "items": [
     {
@@ -40,7 +40,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04584554303916783,
+      "relevance_score": 0.04586032585900493,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -65,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018406646129130445,
+      "relevance_score": 0.018430429111493674,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -115,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014641759838967018,
+      "relevance_score": 0.014653722093751709,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -149,6 +149,28 @@
     },
     {
       "type": "article",
+      "title": "Bash is the only tool a coding agent needs",
+      "description": "Comments",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "source": "Hacker News",
+      "date": "2026-12-26T00:25:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Bash is the only tool a coding agent needs",
+          "publisher": "Hacker News",
+          "url": "https://ytimesy.com/blog/bash-only"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51053147",
@@ -171,6 +193,28 @@
     },
     {
       "type": "article",
+      "title": "Dolphin Progress Release 2612",
+      "description": "Comments",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "source": "Hacker News",
+      "date": "2026-12-26T00:37:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Dolphin Progress Release 2612",
+          "publisher": "Hacker News",
+          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "150 Years of the Telephone",
       "description": "Comments",
       "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
@@ -187,50 +231,6 @@
           "title": "150 Years of the Telephone",
           "publisher": "Hacker News",
           "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "description": "Comments",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News",
-      "date": "2026-12-25T18:32:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "publisher": "Hacker News",
-          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Inference Cooperative",
-      "description": "Comments",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "date": "2026-12-25T15:49:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Inference Cooperative",
-          "publisher": "Hacker News",
-          "url": "https://docs.inference.coop/"
         }
       ],
       "faculty_summary": "Comments"
