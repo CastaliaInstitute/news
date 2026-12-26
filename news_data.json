@@ -1,91 +1,7 @@
 {
-  "generated_at": "2026-12-25T23:05:36.293697",
+  "generated_at": "2026-12-26T00:08:40.071154",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: OctoReasoner/Nemotron-Cascade-8B-Thinking-CodeGen-RL",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/OctoReasoner/Nemotron-Cascade-8B-Thinking-CodeGen-RL",
-      "source": "Hugging Face",
-      "date": "2026-12-25T23:04:52.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3",
-          "text-generation",
-          "code",
-          "code-generation",
-          "code-reasoning",
-          "reasoning",
-          "reinforcement-learning",
-          "verl",
-          "conversational",
-          "en",
-          "dataset:OctoReasoner/FinalMix3",
-          "base_model:nvidia/Nemotron-Cascade-8B-Thinking",
-          "base_model:finetune:nvidia/Nemotron-Cascade-8B-Thinking",
-          "license:other",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.08335828168326037,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: OctoReasoner/Nemotron-Cascade-8B-Thinking-CodeGen-RL",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/OctoReasoner/Nemotron-Cascade-8B-Thinking-CodeGen-RL"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: OctoReasoner/Nemotron-Cascade-8B-Thinking-Cascade-RL",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/OctoReasoner/Nemotron-Cascade-8B-Thinking-Cascade-RL",
-      "source": "Hugging Face",
-      "date": "2026-12-25T23:04:35.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3",
-          "text-generation",
-          "code",
-          "code-generation",
-          "code-reasoning",
-          "reasoning",
-          "reinforcement-learning",
-          "verl",
-          "conversational",
-          "en",
-          "dataset:OctoReasoner/FinalMix3",
-          "base_model:nvidia/Nemotron-Cascade-8B-Thinking",
-          "base_model:finetune:nvidia/Nemotron-Cascade-8B-Thinking",
-          "license:other",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.07772725596229868,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: OctoReasoner/Nemotron-Cascade-8B-Thinking-Cascade-RL",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/OctoReasoner/Nemotron-Cascade-8B-Thinking-Cascade-RL"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -98,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06499266339449067,
+      "relevance_score": 0.06497500833969079,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -124,7 +40,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.04618426438543378,
+      "relevance_score": 0.04584554303916783,
       "sources": [
         {
           "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
@@ -149,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018542640242053775,
+      "relevance_score": 0.018375033750326304,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -174,7 +90,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01659160537445423,
+      "relevance_score": 0.016542679004392845,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -199,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.014749937783333835,
+      "relevance_score": 0.01462583320848223,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -233,11 +149,11 @@
     },
     {
       "type": "article",
-      "title": "I Built a Ruby Compiler",
+      "title": "150 Years of the Telephone",
       "description": "Comments",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "source": "Hacker News",
-      "date": "2026-12-25T20:05:39",
+      "date": "2026-12-25T22:34:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -246,20 +162,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I Built a Ruby Compiler",
+          "title": "150 Years of the Telephone",
           "publisher": "Hacker News",
-          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+          "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Inference Cooperative",
+      "title": "End of an Era",
       "description": "Comments",
-      "url": "https://docs.inference.coop/",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
       "source": "Hacker News",
-      "date": "2026-12-25T15:49:54",
+      "date": "2026-12-25T21:29:57",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -268,9 +184,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Inference Cooperative",
+          "title": "End of an Era",
           "publisher": "Hacker News",
-          "url": "https://docs.inference.coop/"
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "date": "2026-12-25T19:53:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51053147"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "description": "Comments",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "date": "2026-12-25T18:32:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+          "publisher": "Hacker News",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
         }
       ],
       "faculty_summary": "Comments"
