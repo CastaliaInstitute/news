@@ -1,7 +1,120 @@
 {
-  "generated_at": "2026-12-26T04:05:24.430358",
+  "generated_at": "2026-12-26T05:05:27.361913",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+      "description": "arXiv:2612.39812v1 Announce Type: new \nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable suc...",
+      "url": "https://arxiv.org/abs/2612.39812",
+      "source": "arXiv",
+      "date": "2026-12-26T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Hao Tang, Haochang Zhu, Jianwei Chen, Chao Li",
+        "source_excerpt": "arXiv:2612.39812v1 Announce Type: new \nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution as a spherical operator learning problem, rather than conventional FOD regression. Based on this, we propose Neural Fiber Operator (NFO), a novel antipodal-symmetry-based neural operator, which efficiently learns the solution operator from FOD while preserving the antipodal symmetry of FOD. To exploit NFO, we design NFONet, a patch-based neural operator model for whole-brain or partial-brain FOD modeling. Extensive experiments are conducted on three complementary diffusion MRI datasets covering in-domain reconstruction, zero-shot generalization to independent cohorts and acquisition protocols, and ex-vivo biological validation. NFO consistently achieves state-of-the-art performance and {a favorable accuracy-efficiency trade-off}. More importantly, NFO demonstrates robust generalization across progressively increasing distribution shifts, suggesting that the learned operator captures intrinsic properties of FOD angular super resolution. These results establish NFO as a principled framework for dMRI reconstruction and FOD modeling, and suggest that learning physically consistent solution operators provides a natural formulation for brain structure. The code is publicly available at: https://github.com/haot2025/NFO."
+      },
+      "relevance_score": 0.16291018870901744,
+      "sources": [
+        {
+          "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39812"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.39812v1 Announce Type: new \nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable suc..."
+    },
+    {
+      "type": "article",
+      "title": "Learning with Erasures",
+      "description": "arXiv:2612.39885v1 Announce Type: new \nAbstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which c...",
+      "url": "https://arxiv.org/abs/2612.39885",
+      "source": "arXiv",
+      "date": "2026-12-26T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Yiwen Kou, Yimeng Wang, Raghu Meka",
+        "source_excerpt": "arXiv:2612.39885v1 Announce Type: new \nAbstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces with margin $\\gamma$ on the unit ball in $\\mathbb{R}^d$. For fixed $q\\in(0,1)$ and constant accuracy and confidence, we show that the distribution-free sample complexity is $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$. We give a proper learner with running time polynomial in the dimension and sample size, and prove a matching statistical lower bound against computationally unrestricted, possibly improper learners. The algorithm uses a low-degree convex polynomial loss with unbiased gradient estimates from erased samples. The lower bound combines moment matching with contraction of Hermite components under coordinate erasure. In contrast, we show that access to independent, fully observed unlabeled samples from the same input distribution removes this exponential cost. Our algorithm uses $O_q(1/\\gamma^2)$ erased labeled samples and the same number of clean unlabeled samples."
+      },
+      "relevance_score": 0.13593252671520376,
+      "sources": [
+        {
+          "title": "Learning with Erasures",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39885"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.39885v1 Announce Type: new \nAbstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which c..."
+    },
+    {
+      "type": "article",
+      "title": "Safe Automated Research",
+      "description": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to crea...",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv",
+      "date": "2026-12-26T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Akbir Khan",
+        "source_excerpt": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.11482764258801878,
+      "sources": [
+        {
+          "title": "Safe Automated Research",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39815"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to crea..."
+    },
+    {
+      "type": "article",
+      "title": "Scaling Laws of Machine Learning Conference Peer Review",
+      "description": "arXiv:2612.39915v1 Announce Type: new \nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions wi...",
+      "url": "https://arxiv.org/abs/2612.39915",
+      "source": "arXiv",
+      "date": "2026-12-26T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Rylan Schaeffer",
+        "source_excerpt": "arXiv:2612.39915v1 Announce Type: new \nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the review process, grounded in the measurable outcome of how a submission fares if reviewed by two independent committees, and calibrated to real NeurIPS 2014 and 2021 experimental data. The answer depends primarily on how each tier -- Accepted, Spotlight, Oral, Best Papers -- scales with the number of submissions. We find that: (1) The number of submissions in each tier follows a power law in the number of submissions N; (2) Best Papers (N^0) are a lottery among good papers that become ever less meritocratic as submissions grow; (3) Acceptances (N^1.05) are invariant to conference size, but remain coin tosses; (4) Oral or Better (N^0.59) & Spotlight or Better (N^0.70) live in the middle; (5) Chairs give about half of the awards to papers the scores would not pick, usually without saying why; and (6) More reviewers cannot fix the award process, because the chair unilaterally decides. These conclusions are robust to modeling assumptions we tested, including rubric scores, noise distributions, and reviewer inattention. Overall, ML conference peer review is largely a lottery at every tier, and its awards become more of a lottery as conferences grow. Our recommendation is that machine learning conferences should (a) drop the meritocratic facade and allocate acceptances and awards by explicit lottery, or (b) work to reduce the number of submissions, or (c) commit to more independent chair reviewers and test by duplicating award decisions."
+      },
+      "relevance_score": 0.10388237745742444,
+      "sources": [
+        {
+          "title": "Scaling Laws of Machine Learning Conference Peer Review",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39915"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.39915v1 Announce Type: new \nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions wi..."
+    },
+    {
+      "type": "article",
+      "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+      "description": "arXiv:2612.39928v1 Announce Type: new \nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex...",
+      "url": "https://arxiv.org/abs/2612.39928",
+      "source": "arXiv",
+      "date": "2026-12-26T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.LG",
+        "author": "Simone Piaggesi, Francesco Spinnato, Martina Cinquini, Riccardo Guidotti",
+        "source_excerpt": "arXiv:2612.39928v1 Announce Type: new \nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning."
+      },
+      "relevance_score": 0.08775405367339487,
+      "sources": [
+        {
+          "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39928"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.39928v1 Announce Type: new \nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex..."
+    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -14,7 +127,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06451599882625876,
+      "relevance_score": 0.07281852451053768,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -26,54 +139,75 @@
     },
     {
       "type": "article",
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "description": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question...",
-      "url": "https://arxiv.org/abs/2612.37875",
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "description": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can...",
+      "url": "https://arxiv.org/abs/2612.39837",
       "source": "arXiv",
-      "date": "2026-12-25T05:00:00",
+      "date": "2026-12-26T05:00:00",
       "metadata": {
         "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Fahad Deshmukh, Lucy Weggler",
-        "source_excerpt": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable non-full-credit responses and invalid outputs.",
-        "matched_keywords": [
-          "reasoning",
-          "assessment"
-        ]
+        "author": "Akshay J. Thomas, Eduardo Barocio",
+        "source_excerpt": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolute percentage errors of 0.18 percent for forward predictions and below 0.42 percent for well-posed inverse problems, and it correctly flagged ambiguous and under-determined inputs. Transferring a material card between two printing systems predicted independently measured thermal expansion coefficients with errors of 12.8 to 22.4 percent. These results show that when the scientific capability of an engineering agent resides in its physics layer, a small, locally deployable language model is sufficient to operate it. We call this automation intelligence: the intelligence is offloaded to decades of physics-based research rather than to the size of frontier models."
       },
-      "relevance_score": 0.04596330262331833,
+      "relevance_score": 0.0301761693540525,
       "sources": [
         {
-          "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
           "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.37875"
+          "url": "https://arxiv.org/abs/2612.39837"
         }
       ],
-      "faculty_summary": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question..."
+      "faculty_summary": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can..."
     },
     {
       "type": "article",
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "description": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalis...",
-      "url": "https://arxiv.org/abs/2612.37882",
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "description": "arXiv:2612.39937v1 Announce Type: new \nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming...",
+      "url": "https://arxiv.org/abs/2612.39937",
       "source": "arXiv",
-      "date": "2026-12-25T05:00:00",
+      "date": "2026-12-26T05:00:00",
       "metadata": {
         "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Mohammadreza Armandpour, Songfang Han, Iman Mirzadeh, Fartash Faghri, Keivan Alizadeh, Parshin Shojaee, Mohammad Hossein Sekhavat, David Harrison, Duc N. M Hoang, Minsik Cho, Mehrdad Farajtabar",
-        "source_excerpt": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
+        "author": "Goran Piskachev, Christophe Dupuy, Yao Ma",
+        "source_excerpt": "arXiv:2612.39937v1 Announce Type: new \nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
+        "matched_keywords": [
+          "assessment"
+        ]
+      },
+      "relevance_score": 0.02830331998883214,
+      "sources": [
+        {
+          "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39937"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.39937v1 Announce Type: new \nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming..."
+    },
+    {
+      "type": "article",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "description": "arXiv:2612.39907v1 Announce Type: new \nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework tha...",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "source": "arXiv",
+      "date": "2026-12-26T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Salman Khan",
+        "source_excerpt": "arXiv:2612.39907v1 Announce Type: new \nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
         "matched_keywords": [
           "reasoning"
         ]
       },
-      "relevance_score": 0.018375033750326304,
+      "relevance_score": 0.02727993779119428,
       "sources": [
         {
-          "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+          "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
           "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.37882"
+          "url": "https://arxiv.org/abs/2612.39907"
         }
       ],
-      "faculty_summary": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalis..."
+      "faculty_summary": "arXiv:2612.39907v1 Announce Type: new \nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework tha..."
     },
     {
       "type": "article",
@@ -90,7 +224,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.016469920402658492,
+      "relevance_score": 0.024828775430905725,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -99,141 +233,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "description": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ...",
-      "url": "https://arxiv.org/abs/2612.37911",
-      "source": "arXiv",
-      "date": "2026-12-25T05:00:00",
-      "metadata": {
-        "feed_url": "https://arxiv.org/rss/cs.AI",
-        "author": "Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz",
-        "source_excerpt": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.01462583320848223,
-      "sources": [
-        {
-          "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-          "publisher": "arXiv",
-          "url": "https://arxiv.org/abs/2612.37911"
-        }
-      ],
-      "faculty_summary": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ..."
-    },
-    {
-      "type": "article",
-      "title": "Freenet 1.0",
-      "description": "Comments",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News",
-      "date": "2026-12-25T18:01:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Freenet 1.0",
-          "publisher": "Hacker News",
-          "url": "https://freenet.org/about/news/freenet-1-0/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "source": "Hacker News",
-      "date": "2026-12-25T19:53:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What fiction books have you been reading in 2026?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51053147"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Evil Attractor States in LLMs",
-      "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "date": "2026-12-25T23:17:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Evil Attractor States in LLMs",
-          "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Inference Cooperative",
-      "description": "Comments",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "date": "2026-12-25T15:49:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Inference Cooperative",
-          "publisher": "Hacker News",
-          "url": "https://docs.inference.coop/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "description": "Comments",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News",
-      "date": "2026-12-25T18:32:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "publisher": "Hacker News",
-          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
-        }
-      ],
-      "faculty_summary": "Comments"
     }
   ]
 }
