@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:08:40.071154",
+  "generated_at": "2026-12-26T01:05:21.725477",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06497500833969079,
+      "relevance_score": 0.06451599882625876,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -65,7 +65,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.018375033750326304,
+      "relevance_score": 0.018406646129130445,
       "sources": [
         {
           "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
@@ -90,7 +90,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.016542679004392845,
+      "relevance_score": 0.016469920402658492,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -115,7 +115,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.01462583320848223,
+      "relevance_score": 0.014641759838967018,
       "sources": [
         {
           "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -149,50 +149,6 @@
     },
     {
       "type": "article",
-      "title": "150 Years of the Telephone",
-      "description": "Comments",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "source": "Hacker News",
-      "date": "2026-12-25T22:34:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "150 Years of the Telephone",
-          "publisher": "Hacker News",
-          "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "End of an Era",
-      "description": "Comments",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News",
-      "date": "2026-12-25T21:29:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "End of an Era",
-          "publisher": "Hacker News",
-          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51053147",
@@ -215,6 +171,28 @@
     },
     {
       "type": "article",
+      "title": "150 Years of the Telephone",
+      "description": "Comments",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "source": "Hacker News",
+      "date": "2026-12-25T22:34:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "150 Years of the Telephone",
+          "publisher": "Hacker News",
+          "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "description": "Comments",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
@@ -231,6 +209,28 @@
           "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
           "publisher": "Hacker News",
           "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Inference Cooperative",
+      "description": "Comments",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "date": "2026-12-25T15:49:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Inference Cooperative",
+          "publisher": "Hacker News",
+          "url": "https://docs.inference.coop/"
         }
       ],
       "faculty_summary": "Comments"
