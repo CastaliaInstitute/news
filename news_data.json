@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:05:43.570720",
+  "generated_at": "2026-12-26T08:05:26.259491",
   "total_items": 10,
   "items": [
     {
@@ -36,7 +36,7 @@
         "author": "Yiwen Kou, Yimeng Wang, Raghu Meka",
         "source_excerpt": "arXiv:2612.39885v1 Announce Type: new \nAbstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces with margin $\\gamma$ on the unit ball in $\\mathbb{R}^d$. For fixed $q\\in(0,1)$ and constant accuracy and confidence, we show that the distribution-free sample complexity is $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$. We give a proper learner with running time polynomial in the dimension and sample size, and prove a matching statistical lower bound against computationally unrestricted, possibly improper learners. The algorithm uses a low-degree convex polynomial loss with unbiased gradient estimates from erased samples. The lower bound combines moment matching with contraction of Hermite components under coordinate erasure. In contrast, we show that access to independent, fully observed unlabeled samples from the same input distribution removes this exponential cost. Our algorithm uses $O_q(1/\\gamma^2)$ erased labeled samples and the same number of clean unlabeled samples."
       },
-      "relevance_score": 0.12879500001787883,
+      "relevance_score": 0.13223042424200648,
       "sources": [
         {
           "title": "Learning with Erasures",
@@ -61,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.117709887451663,
+      "relevance_score": 0.11484453148809955,
       "sources": [
         {
           "title": "Safe Automated Research",
@@ -83,7 +83,7 @@
         "author": "Rylan Schaeffer",
         "source_excerpt": "arXiv:2612.39915v1 Announce Type: new \nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the review process, grounded in the measurable outcome of how a submission fares if reviewed by two independent committees, and calibrated to real NeurIPS 2014 and 2021 experimental data. The answer depends primarily on how each tier -- Accepted, Spotlight, Oral, Best Papers -- scales with the number of submissions. We find that: (1) The number of submissions in each tier follows a power law in the number of submissions N; (2) Best Papers (N^0) are a lottery among good papers that become ever less meritocratic as submissions grow; (3) Acceptances (N^1.05) are invariant to conference size, but remain coin tosses; (4) Oral or Better (N^0.59) & Spotlight or Better (N^0.70) live in the middle; (5) Chairs give about half of the awards to papers the scores would not pick, usually without saying why; and (6) More reviewers cannot fix the award process, because the chair unilaterally decides. These conclusions are robust to modeling assumptions we tested, including rubric scores, noise distributions, and reviewer inattention. Overall, ML conference peer review is largely a lottery at every tier, and its awards become more of a lottery as conferences grow. Our recommendation is that machine learning conferences should (a) drop the meritocratic facade and allocate acceptances and awards by explicit lottery, or (b) work to reduce the number of submissions, or (c) commit to more independent chair reviewers and test by duplicating award decisions."
       },
-      "relevance_score": 0.10389297985494828,
+      "relevance_score": 0.10389297985494829,
       "sources": [
         {
           "title": "Scaling Laws of Machine Learning Conference Peer Review",
@@ -105,7 +105,7 @@
         "author": "Simone Piaggesi, Francesco Spinnato, Martina Cinquini, Riccardo Guidotti",
         "source_excerpt": "arXiv:2612.39928v1 Announce Type: new \nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning."
       },
-      "relevance_score": 0.09141095713665398,
+      "relevance_score": 0.08776454592164415,
       "sources": [
         {
           "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
@@ -127,7 +127,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.07007079658593024,
+      "relevance_score": 0.07165988191486222,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -174,7 +174,7 @@
           "assessment"
         ]
       },
-      "relevance_score": 0.02855718077629008,
+      "relevance_score": 0.028304843021251018,
       "sources": [
         {
           "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
