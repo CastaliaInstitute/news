@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:05:08.016529",
+  "generated_at": "2026-12-27T20:05:20.231618",
   "total_items": 10,
   "items": [
     {
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024667505187403977,
+      "relevance_score": 0.02470327185697651,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "description": "Comments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source": "Hacker News",
+      "date": "2026-12-27T18:46:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "New stool test detects 90% of colorectal cancer cases",
+          "publisher": "Hacker News",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Asahi Linux Progress Linux 7.4",
       "description": "Comments",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
@@ -199,28 +221,6 @@
           "title": "Asahi Linux Progress Linux 7.4",
           "publisher": "Hacker News",
           "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I spent 4 days trying to fake a human mouse",
-      "description": "Comments",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "source": "Hacker News",
-      "date": "2026-12-24T10:27:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I spent 4 days trying to fake a human mouse",
-          "publisher": "Hacker News",
-          "url": "https://sylvestre.dev/blog/human-mouse-movement"
         }
       ],
       "faculty_summary": "Comments"
