@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:05:54.949517",
+  "generated_at": "2026-12-27T08:05:46.685429",
   "total_items": 10,
   "items": [
     {
@@ -51,6 +51,28 @@
     },
     {
       "type": "article",
+      "title": "Dav1d 1.6.0 Concorde",
+      "description": "Comments",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "Hacker News",
+      "date": "2026-12-27T06:48:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Dav1d 1.6.0 Concorde",
+          "publisher": "Hacker News",
+          "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "description": "Comments",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -67,28 +89,6 @@
           "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "publisher": "Hacker News",
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "description": "Comments",
-      "url": "https://osaidefense.org/",
-      "source": "Hacker News",
-      "date": "2026-12-27T04:16:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "publisher": "Hacker News",
-          "url": "https://osaidefense.org/"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +117,50 @@
     },
     {
       "type": "article",
+      "title": "Stryker \u2013 What is mutation testing?",
+      "description": "Comments",
+      "url": "https://stryker-mutator.io/docs/",
+      "source": "Hacker News",
+      "date": "2026-12-27T06:47:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Stryker \u2013 What is mutation testing?",
+          "publisher": "Hacker News",
+          "url": "https://stryker-mutator.io/docs/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "description": "Comments",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "Hacker News",
+      "date": "2026-12-27T03:47:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+          "publisher": "Hacker News",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Revisiting Windows NT circa April 1991",
       "description": "Comments",
       "url": "https://www.pcjs.org/blog/2026/12/21/",
@@ -139,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Dither is a programming language for creative coding",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "description": "Comments",
-      "url": "https://dither-lang.netlify.app/",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
       "source": "Hacker News",
-      "date": "2026-12-27T03:57:34",
+      "date": "2026-12-24T09:07:27",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Dither is a programming language for creative coding",
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
           "publisher": "Hacker News",
-          "url": "https://dither-lang.netlify.app/"
+          "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
           "publisher": "Hacker News",
           "url": "https://tianxingwu.github.io/pages/WorldFlow/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "source": "Hacker News",
-      "date": "2026-12-26T15:10:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Everyone is building something and no one is using anything",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51061881"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Parrot \u2013 Find tests that pass without testing anything",
-      "description": "Comments",
-      "url": "https://github.com/ghassan-gaidi/parrot",
-      "source": "Hacker News",
-      "date": "2026-12-27T04:11:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Parrot \u2013 Find tests that pass without testing anything",
-          "publisher": "Hacker News",
-          "url": "https://github.com/ghassan-gaidi/parrot"
         }
       ],
       "faculty_summary": "Comments"
