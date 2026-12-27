@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-27T21:04:40.879222",
+  "generated_at": "2026-12-27T22:04:59.603785",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-tt-model",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-tt-model",
+      "source": "Hugging Face",
+      "date": "2026-12-27T22:04:25.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "bfp8",
+          "blackhole",
+          "p150",
+          "quietbox2",
+          "qwen3",
+          "tenstorrent",
+          "thin",
+          "tt-model-cache",
+          "tt-model-catalog",
+          "tt-model-manager",
+          "vllm",
+          "text-generation",
+          "base_model:Qwen/Qwen3-4B-Thinking-2507",
+          "base_model:finetune:Qwen/Qwen3-4B-Thinking-2507",
+          "license:apache-2.0",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.09701737741255935,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-tt-model",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-tt-model"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -14,7 +53,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06233404114942186,
+      "relevance_score": 0.06238044137207748,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +78,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02476554721654889,
+      "relevance_score": 0.024820291997646283,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -48,28 +87,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "description": "Comments",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "source": "Hacker News",
-      "date": "2026-12-27T16:51:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-          "publisher": "Hacker News",
-          "url": "http://chunkofcoal.com/posts/gpu-json/"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -89,6 +106,28 @@
           "title": "Pulling Up the Ladder, Locking Down the Future",
           "publisher": "Hacker News",
           "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "description": "Comments",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "date": "2026-12-27T16:51:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "publisher": "Hacker News",
+          "url": "http://chunkofcoal.com/posts/gpu-json/"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +156,28 @@
     },
     {
       "type": "article",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "description": "Comments",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "source": "Hacker News",
+      "date": "2026-12-25T02:05:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Everything I know about arithmetic tensor geometry",
+          "publisher": "Hacker News",
+          "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "New Collision Attacks on SHA-512",
       "description": "Comments",
       "url": "https://eprint.iacr.org/2026/3595",
@@ -133,50 +194,6 @@
           "title": "New Collision Attacks on SHA-512",
           "publisher": "Hacker News",
           "url": "https://eprint.iacr.org/2026/3595"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "You Had No Taste Before AI",
-      "description": "Comments",
-      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
-      "source": "Hacker News",
-      "date": "2026-12-27T19:57:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "You Had No Taste Before AI",
-          "publisher": "Hacker News",
-          "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "description": "Comments",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:45:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-          "publisher": "Hacker News",
-          "url": "https://tinyapps.org/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +222,11 @@
     },
     {
       "type": "article",
-      "title": "New stool test detects 90% of colorectal cancer cases",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "description": "Comments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "url": "https://tinyapps.org/",
       "source": "Hacker News",
-      "date": "2026-12-27T18:46:34",
+      "date": "2026-12-27T13:45:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +235,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "New stool test detects 90% of colorectal cancer cases",
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
           "publisher": "Hacker News",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+          "url": "https://tinyapps.org/"
         }
       ],
       "faculty_summary": "Comments"
