@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:05:08.721489",
+  "generated_at": "2026-12-27T12:05:32.258582",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.062313444100282944,
+      "relevance_score": 0.0625638879329113,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024625577666485404,
+      "relevance_score": 0.024729509762988152,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -48,6 +48,50 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "description": "Comments",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News",
+      "date": "2026-12-27T11:10:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "publisher": "Hacker News",
+          "url": "https://eprint.iacr.org/2026/3595"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "description": "Comments",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "date": "2026-12-27T10:13:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Asahi Linux Progress Linux 7.4",
+          "publisher": "Hacker News",
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -89,28 +133,6 @@
           "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "publisher": "Hacker News",
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "description": "Comments",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Hacker News",
-      "date": "2026-12-27T10:13:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Asahi Linux Progress Linux 7.4",
-          "publisher": "Hacker News",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "description": "Comments",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "source": "Hacker News",
+      "date": "2026-12-24T10:27:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I spent 4 days trying to fake a human mouse",
+          "publisher": "Hacker News",
+          "url": "https://sylvestre.dev/blog/human-mouse-movement"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "description": "Comments",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
@@ -177,50 +221,6 @@
           "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
           "publisher": "Hacker News",
           "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "description": "Comments",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "source": "Hacker News",
-      "date": "2026-12-24T09:07:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-          "publisher": "Hacker News",
-          "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Dither is a programming language for creative coding",
-      "description": "Comments",
-      "url": "https://dither-lang.netlify.app/",
-      "source": "Hacker News",
-      "date": "2026-12-27T03:57:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Dither is a programming language for creative coding",
-          "publisher": "Hacker News",
-          "url": "https://dither-lang.netlify.app/"
         }
       ],
       "faculty_summary": "Comments"
