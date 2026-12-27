@@ -1,42 +1,39 @@
 {
-  "generated_at": "2026-12-27T22:04:59.603785",
+  "generated_at": "2026-12-27T23:05:33.458233",
   "total_items": 10,
   "items": [
     {
       "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-tt-model",
+      "title": "\ud83e\udd16 New Model: jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
       "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-tt-model",
+      "url": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
       "source": "Hugging Face",
-      "date": "2026-12-27T22:04:25.000Z",
+      "date": "2026-12-27T23:00:00.000Z",
       "metadata": {
         "downloads": 0,
         "likes": 0,
         "tags": [
-          "bfp8",
-          "blackhole",
-          "p150",
-          "quietbox2",
-          "qwen3",
-          "tenstorrent",
-          "thin",
-          "tt-model-cache",
-          "tt-model-catalog",
-          "tt-model-manager",
-          "vllm",
+          "transformers",
+          "safetensors",
+          "qwen3_moe",
           "text-generation",
-          "base_model:Qwen/Qwen3-4B-Thinking-2507",
-          "base_model:finetune:Qwen/Qwen3-4B-Thinking-2507",
+          "abliterated",
+          "uncensored",
+          "conversational",
+          "en",
+          "base_model:Qwen/Qwen3-30B-A3B-Thinking-2507",
+          "base_model:finetune:Qwen/Qwen3-30B-A3B-Thinking-2507",
           "license:apache-2.0",
+          "endpoints_compatible",
           "region:us"
         ]
       },
-      "relevance_score": 0.09701737741255935,
+      "relevance_score": 0.08760679844377146,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: Xylolabs/Qwen3-4B-Thinking-2507-tt-model",
+          "title": "\ud83e\udd16 New Model: jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
           "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Xylolabs/Qwen3-4B-Thinking-2507-tt-model"
+          "url": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated"
         }
       ],
       "faculty_summary": "Downloads: 0 | Likes: 0"
@@ -53,7 +50,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06238044137207748,
+      "relevance_score": 0.06452899453242701,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -134,28 +131,6 @@
     },
     {
       "type": "article",
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "description": "Comments",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:29:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-          "publisher": "Hacker News",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Everything I know about arithmetic tensor geometry",
       "description": "Comments",
       "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
@@ -172,6 +147,28 @@
           "title": "Everything I know about arithmetic tensor geometry",
           "publisher": "Hacker News",
           "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "description": "Comments",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "date": "2026-12-27T13:29:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+          "publisher": "Hacker News",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
         }
       ],
       "faculty_summary": "Comments"
@@ -200,6 +197,28 @@
     },
     {
       "type": "article",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "description": "Comments",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "source": "Hacker News",
+      "date": "2026-12-27T21:24:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "publisher": "Hacker News",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "description": "Comments",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
@@ -216,28 +235,6 @@
           "title": "Model_Citizens: 40th Chaos Communication Congress",
           "publisher": "Hacker News",
           "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "description": "Comments",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:45:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-          "publisher": "Hacker News",
-          "url": "https://tinyapps.org/"
         }
       ],
       "faculty_summary": "Comments"
