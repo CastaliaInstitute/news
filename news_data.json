@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:05:32.258582",
+  "generated_at": "2026-12-27T13:05:20.110755",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.0625638879329113,
+      "relevance_score": 0.062313444100282944,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024729509762988152,
+      "relevance_score": 0.024667505187403977,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -161,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "description": "Comments",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "date": "2026-12-27T09:16:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "publisher": "Hacker News",
-          "url": "https://www.nippon.com/en/articles/-/58275"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I spent 4 days trying to fake a human mouse",
       "description": "Comments",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
@@ -199,6 +177,28 @@
           "title": "I spent 4 days trying to fake a human mouse",
           "publisher": "Hacker News",
           "url": "https://sylvestre.dev/blog/human-mouse-movement"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "description": "Comments",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "date": "2026-12-27T09:16:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "publisher": "Hacker News",
+          "url": "https://www.nippon.com/en/articles/-/58275"
         }
       ],
       "faculty_summary": "Comments"
