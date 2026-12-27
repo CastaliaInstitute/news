@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:05:46.856635",
+  "generated_at": "2026-12-27T19:05:08.016529",
   "total_items": 10,
   "items": [
     {
@@ -51,11 +51,11 @@
     },
     {
       "type": "article",
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "description": "Comments",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
-      "date": "2026-12-27T13:29:24",
+      "date": "2026-12-27T16:51:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,31 +64,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
           "publisher": "Hacker News",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "description": "Comments",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Hacker News",
-      "date": "2026-12-27T11:10:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "publisher": "Hacker News",
-          "url": "https://eprint.iacr.org/2026/3595"
+          "url": "http://chunkofcoal.com/posts/gpu-json/"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +95,50 @@
     },
     {
       "type": "article",
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "description": "Comments",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "date": "2026-12-27T13:29:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+          "publisher": "Hacker News",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "New Collision Attacks on SHA-512",
+      "description": "Comments",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News",
+      "date": "2026-12-27T11:10:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "New Collision Attacks on SHA-512",
+          "publisher": "Hacker News",
+          "url": "https://eprint.iacr.org/2026/3595"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "description": "Comments",
       "url": "https://tinyapps.org/",
@@ -133,28 +155,6 @@
           "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
           "publisher": "Hacker News",
           "url": "https://tinyapps.org/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "description": "Comments",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "source": "Hacker News",
-      "date": "2026-12-27T16:51:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-          "publisher": "Hacker News",
-          "url": "http://chunkofcoal.com/posts/gpu-json/"
         }
       ],
       "faculty_summary": "Comments"
