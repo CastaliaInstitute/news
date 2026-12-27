@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:04:58.065374",
+  "generated_at": "2026-12-27T15:05:28.039761",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "description": "Comments",
+      "url": "https://tinyapps.org/",
+      "source": "Hacker News",
+      "date": "2026-12-27T13:45:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "publisher": "Hacker News",
+          "url": "https://tinyapps.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Dav1d 1.6.0 Concorde",
       "description": "Comments",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
@@ -111,28 +133,6 @@
           "title": "Dav1d 1.6.0 Concorde",
           "publisher": "Hacker News",
           "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "description": "Comments",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "source": "Hacker News",
-      "date": "2026-12-26T20:01:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "publisher": "Hacker News",
-          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +161,50 @@
     },
     {
       "type": "article",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "description": "Comments",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "source": "Hacker News",
+      "date": "2026-12-24T12:27:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+          "publisher": "Hacker News",
+          "url": "https://github.com/LewisOrton/tailremote"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "description": "Comments",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "date": "2026-12-26T20:01:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "publisher": "Hacker News",
+          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "He was one of the World's most wanted men. So he bought a west African country",
       "description": "Comments",
       "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
@@ -177,50 +221,6 @@
           "title": "He was one of the World's most wanted men. So he bought a west African country",
           "publisher": "Hacker News",
           "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "description": "Comments",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "date": "2026-12-27T09:16:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "publisher": "Hacker News",
-          "url": "https://www.nippon.com/en/articles/-/58275"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "description": "Comments",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "source": "Hacker News",
-      "date": "2026-12-27T03:47:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-          "publisher": "Hacker News",
-          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
         }
       ],
       "faculty_summary": "Comments"
