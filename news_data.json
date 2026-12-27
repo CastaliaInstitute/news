@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-27T16:05:07.111493",
+  "generated_at": "2026-12-27T17:05:16.838126",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: 4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2",
+      "source": "Hugging Face",
+      "date": "2026-12-27T17:03:57.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "llama",
+          "text-generation",
+          "noesis-halo",
+          "noesis-halo-v2",
+          "strict-o1",
+          "o1-kv-cache",
+          "long-context",
+          "thinking",
+          "llm-jp",
+          "japanese",
+          "conversational",
+          "ja",
+          "en",
+          "base_model:llm-jp/llm-jp-4.2-8b-thinking",
+          "base_model:adapter:llm-jp/llm-jp-4.2-8b-thinking",
+          "license:other",
+          "text-generation-inference",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.08166647531714943,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: 4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -14,7 +58,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06208633653136508,
+      "relevance_score": 0.06238044137207748,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +83,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024667505187403977,
+      "relevance_score": 0.02478435590028585,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -73,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "description": "Comments",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:45:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-          "publisher": "Hacker News",
-          "url": "https://tinyapps.org/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "description": "Comments",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -117,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Asahi Linux Progress Linux 7.4",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "description": "Comments",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "url": "https://tinyapps.org/",
       "source": "Hacker News",
-      "date": "2026-12-27T10:13:54",
+      "date": "2026-12-27T13:45:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Asahi Linux Progress Linux 7.4",
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
           "publisher": "Hacker News",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+          "url": "https://tinyapps.org/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "title": "Asahi Linux Progress Linux 7.4",
       "description": "Comments",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "source": "Hacker News",
-      "date": "2026-12-27T15:01:07",
+      "date": "2026-12-27T10:13:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,31 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title": "Asahi Linux Progress Linux 7.4",
           "publisher": "Hacker News",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I spent 4 days trying to fake a human mouse",
-      "description": "Comments",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "source": "Hacker News",
-      "date": "2026-12-24T10:27:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I spent 4 days trying to fake a human mouse",
-          "publisher": "Hacker News",
-          "url": "https://sylvestre.dev/blog/human-mouse-movement"
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +221,28 @@
           "title": "He was one of the World's most wanted men. So he bought a west African country",
           "publisher": "Hacker News",
           "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "description": "Comments",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "source": "Hacker News",
+      "date": "2026-12-24T10:27:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I spent 4 days trying to fake a human mouse",
+          "publisher": "Hacker News",
+          "url": "https://sylvestre.dev/blog/human-mouse-movement"
         }
       ],
       "faculty_summary": "Comments"
