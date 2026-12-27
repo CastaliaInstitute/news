@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:05:46.685429",
+  "generated_at": "2026-12-27T09:05:05.758130",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.062313444100282944,
+      "relevance_score": 0.06463823831065686,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "Dither is a programming language for creative coding",
+      "description": "Comments",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "Hacker News",
+      "date": "2026-12-27T03:57:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Dither is a programming language for creative coding",
+          "publisher": "Hacker News",
+          "url": "https://dither-lang.netlify.app/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "description": "Comments",
       "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
@@ -199,28 +221,6 @@
           "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
           "publisher": "Hacker News",
           "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
-      "description": "Comments",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "source": "Hacker News",
-      "date": "2026-12-27T04:36:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
-          "publisher": "Hacker News",
-          "url": "https://tianxingwu.github.io/pages/WorldFlow/"
         }
       ],
       "faculty_summary": "Comments"
