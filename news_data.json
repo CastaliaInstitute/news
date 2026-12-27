@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:06:52.434446",
+  "generated_at": "2026-12-27T07:05:54.949517",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06235583768694998,
+      "relevance_score": 0.062313444100282944,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024667505187403977,
+      "relevance_score": 0.024625577666485404,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
+      "title": "Revisiting Windows NT circa April 1991",
       "description": "Comments",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
       "source": "Hacker News",
-      "date": "2026-12-27T04:36:46",
+      "date": "2026-12-24T05:09:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,31 +130,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
+          "title": "Revisiting Windows NT circa April 1991",
           "publisher": "Hacker News",
-          "url": "https://tianxingwu.github.io/pages/WorldFlow/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-      "description": "Comments",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "source": "Hacker News",
-      "date": "2026-12-27T03:47:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-          "publisher": "Hacker News",
-          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+          "url": "https://www.pcjs.org/blog/2026/12/21/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "New Model Decay",
+      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
       "description": "Comments",
-      "url": "https://jeremycai.com/writing/new-model-decay",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
       "source": "Hacker News",
-      "date": "2026-12-27T04:25:33",
+      "date": "2026-12-27T04:36:46",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "New Model Decay",
+          "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
           "publisher": "Hacker News",
-          "url": "https://jeremycai.com/writing/new-model-decay"
+          "url": "https://tianxingwu.github.io/pages/WorldFlow/"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +199,28 @@
           "title": "Tell HN: Everyone is building something and no one is using anything",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51061881"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Parrot \u2013 Find tests that pass without testing anything",
+      "description": "Comments",
+      "url": "https://github.com/ghassan-gaidi/parrot",
+      "source": "Hacker News",
+      "date": "2026-12-27T04:11:48",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Parrot \u2013 Find tests that pass without testing anything",
+          "publisher": "Hacker News",
+          "url": "https://github.com/ghassan-gaidi/parrot"
         }
       ],
       "faculty_summary": "Comments"
