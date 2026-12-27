@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:05:20.110755",
+  "generated_at": "2026-12-27T14:04:58.065374",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.062313444100282944,
+      "relevance_score": 0.06208633653136508,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "description": "Comments",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News",
-      "date": "2026-12-26T16:19:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "publisher": "Hacker News",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "description": "Comments",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
@@ -177,6 +155,28 @@
           "title": "I spent 4 days trying to fake a human mouse",
           "publisher": "Hacker News",
           "url": "https://sylvestre.dev/blog/human-mouse-movement"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "description": "Comments",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "source": "Hacker News",
+      "date": "2026-12-27T10:48:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "He was one of the World's most wanted men. So he bought a west African country",
+          "publisher": "Hacker News",
+          "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
         }
       ],
       "faculty_summary": "Comments"
