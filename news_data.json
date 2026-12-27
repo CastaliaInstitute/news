@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:04:50.279501",
+  "generated_at": "2026-12-27T11:05:08.721489",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06271185464400396,
+      "relevance_score": 0.062313444100282944,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024687265819744342,
+      "relevance_score": 0.024625577666485404,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "description": "Comments",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "date": "2026-12-27T10:13:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Asahi Linux Progress Linux 7.4",
+          "publisher": "Hacker News",
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "description": "Comments",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
@@ -117,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "description": "Comments",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "date": "2026-12-27T09:16:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "publisher": "Hacker News",
+          "url": "https://www.nippon.com/en/articles/-/58275"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "description": "Comments",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
@@ -133,28 +177,6 @@
           "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
           "publisher": "Hacker News",
           "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Stryker \u2013 What is mutation testing?",
-      "description": "Comments",
-      "url": "https://stryker-mutator.io/docs/",
-      "source": "Hacker News",
-      "date": "2026-12-27T06:47:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Stryker \u2013 What is mutation testing?",
-          "publisher": "Hacker News",
-          "url": "https://stryker-mutator.io/docs/"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "Dither is a programming language for creative coding",
           "publisher": "Hacker News",
           "url": "https://dither-lang.netlify.app/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Revisiting Windows NT circa April 1991",
-      "description": "Comments",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "source": "Hacker News",
-      "date": "2026-12-24T05:09:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Revisiting Windows NT circa April 1991",
-          "publisher": "Hacker News",
-          "url": "https://www.pcjs.org/blog/2026/12/21/"
         }
       ],
       "faculty_summary": "Comments"
