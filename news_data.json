@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:05:05.758130",
+  "generated_at": "2026-12-27T10:04:50.279501",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06463823831065686,
+      "relevance_score": 0.06271185464400396,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024625577666485404,
+      "relevance_score": 0.024687265819744342,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "Stryker \u2013 What is mutation testing?",
-      "description": "Comments",
-      "url": "https://stryker-mutator.io/docs/",
-      "source": "Hacker News",
-      "date": "2026-12-27T06:47:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Stryker \u2013 What is mutation testing?",
-          "publisher": "Hacker News",
-          "url": "https://stryker-mutator.io/docs/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "description": "Comments",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
@@ -161,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Revisiting Windows NT circa April 1991",
+      "title": "Stryker \u2013 What is mutation testing?",
       "description": "Comments",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "url": "https://stryker-mutator.io/docs/",
       "source": "Hacker News",
-      "date": "2026-12-24T05:09:37",
+      "date": "2026-12-27T06:47:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +152,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Revisiting Windows NT circa April 1991",
+          "title": "Stryker \u2013 What is mutation testing?",
           "publisher": "Hacker News",
-          "url": "https://www.pcjs.org/blog/2026/12/21/"
+          "url": "https://stryker-mutator.io/docs/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "description": "Comments",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "source": "Hacker News",
+      "date": "2026-12-24T09:07:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "publisher": "Hacker News",
+          "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "title": "Revisiting Windows NT circa April 1991",
       "description": "Comments",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
       "source": "Hacker News",
-      "date": "2026-12-24T09:07:27",
+      "date": "2026-12-24T05:09:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "title": "Revisiting Windows NT circa April 1991",
           "publisher": "Hacker News",
-          "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/"
+          "url": "https://www.pcjs.org/blog/2026/12/21/"
         }
       ],
       "faculty_summary": "Comments"
