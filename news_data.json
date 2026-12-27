@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-12-27T17:05:16.838126",
+  "generated_at": "2026-12-27T18:05:46.856635",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: 4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2",
-      "source": "Hugging Face",
-      "date": "2026-12-27T17:03:57.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "llama",
-          "text-generation",
-          "noesis-halo",
-          "noesis-halo-v2",
-          "strict-o1",
-          "o1-kv-cache",
-          "long-context",
-          "thinking",
-          "llm-jp",
-          "japanese",
-          "conversational",
-          "ja",
-          "en",
-          "base_model:llm-jp/llm-jp-4.2-8b-thinking",
-          "base_model:adapter:llm-jp/llm-jp-4.2-8b-thinking",
-          "license:other",
-          "text-generation-inference",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.08166647531714943,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: 4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/4ltena/llm-jp-4.2-8b-thinking-noesis-halo-v2"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -58,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06238044137207748,
+      "relevance_score": 0.06208633653136508,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -83,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02478435590028585,
+      "relevance_score": 0.024667505187403977,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -92,28 +48,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "description": "Comments",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Hacker News",
-      "date": "2026-12-27T11:10:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "publisher": "Hacker News",
-          "url": "https://eprint.iacr.org/2026/3595"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -139,6 +73,50 @@
     },
     {
       "type": "article",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "description": "Comments",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News",
+      "date": "2026-12-27T11:10:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "publisher": "Hacker News",
+          "url": "https://eprint.iacr.org/2026/3595"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "description": "Comments",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "Hacker News",
+      "date": "2026-12-27T15:02:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Pulling Up the Ladder, Locking Down the Future",
+          "publisher": "Hacker News",
+          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "description": "Comments",
       "url": "https://tinyapps.org/",
@@ -155,6 +133,28 @@
           "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
           "publisher": "Hacker News",
           "url": "https://tinyapps.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "description": "Comments",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "date": "2026-12-27T16:51:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "publisher": "Hacker News",
+          "url": "http://chunkofcoal.com/posts/gpu-json/"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +199,6 @@
           "title": "Asahi Linux Progress Linux 7.4",
           "publisher": "Hacker News",
           "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "description": "Comments",
-      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "source": "Hacker News",
-      "date": "2026-12-27T10:48:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "He was one of the World's most wanted men. So he bought a west African country",
-          "publisher": "Hacker News",
-          "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
         }
       ],
       "faculty_summary": "Comments"
