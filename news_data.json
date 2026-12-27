@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:05:32.252475",
+  "generated_at": "2026-12-27T06:06:52.434446",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.062313444100282944,
+      "relevance_score": 0.06235583768694998,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024625577666485404,
+      "relevance_score": 0.024667505187403977,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "description": "Comments",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "date": "2026-12-27T04:16:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "publisher": "Hacker News",
+          "url": "https://osaidefense.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "description": "Comments",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
@@ -95,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51061881",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
       "source": "Hacker News",
-      "date": "2026-12-26T15:10:46",
+      "date": "2026-12-27T04:36:46",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,53 +130,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51061881"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "description": "Comments",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "source": "Hacker News",
-      "date": "2026-12-27T02:28:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-          "publisher": "Hacker News",
-          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: An ESP32 Car Gauge",
-      "description": "Comments",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "source": "Hacker News",
-      "date": "2026-12-27T02:35:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: An ESP32 Car Gauge",
-          "publisher": "Hacker News",
-          "url": "https://github.com/zhengnanli/round-gauge"
+          "url": "https://tianxingwu.github.io/pages/WorldFlow/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "title": "Dither is a programming language for creative coding",
       "description": "Comments",
-      "url": "https://ukpirateradio.co.uk/",
+      "url": "https://dither-lang.netlify.app/",
       "source": "Hacker News",
-      "date": "2026-12-26T20:44:20",
+      "date": "2026-12-27T03:57:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+          "title": "Dither is a programming language for creative coding",
           "publisher": "Hacker News",
-          "url": "https://ukpirateradio.co.uk/"
+          "url": "https://dither-lang.netlify.app/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "title": "New Model Decay",
       "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "url": "https://jeremycai.com/writing/new-model-decay",
       "source": "Hacker News",
-      "date": "2026-12-26T21:18:28",
+      "date": "2026-12-27T04:25:33",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "title": "New Model Decay",
           "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+          "url": "https://jeremycai.com/writing/new-model-decay"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "date": "2026-12-26T15:10:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51061881"
         }
       ],
       "faculty_summary": "Comments"
