@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:05:20.231618",
+  "generated_at": "2026-12-27T21:04:40.879222",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
-      "relevance_score": 0.06208633653136508,
+      "relevance_score": 0.06233404114942186,
       "sources": [
         {
           "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02470327185697651,
+      "relevance_score": 0.02476554721654889,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "You Had No Taste Before AI",
+      "description": "Comments",
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "source": "Hacker News",
+      "date": "2026-12-27T19:57:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "You Had No Taste Before AI",
+          "publisher": "Hacker News",
+          "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "description": "Comments",
       "url": "https://tinyapps.org/",
@@ -199,28 +221,6 @@
           "title": "New stool test detects 90% of colorectal cancer cases",
           "publisher": "Hacker News",
           "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "description": "Comments",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Hacker News",
-      "date": "2026-12-27T10:13:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Asahi Linux Progress Linux 7.4",
-          "publisher": "Hacker News",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
         }
       ],
       "faculty_summary": "Comments"
