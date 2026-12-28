@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:05:21.805808",
+  "generated_at": "2026-12-28T06:08:23.159375",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.09454762163959142,
+      "relevance_score": 0.09425671953876842,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02398560284503225,
+      "relevance_score": 0.02354387370569122,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -95,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "description": "Comments",
-      "url": "https://status.ansible.community",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
-      "date": "2026-12-28T00:46:43",
+      "date": "2026-12-28T03:45:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
           "publisher": "Hacker News",
-          "url": "https://status.ansible.community"
+          "url": "https://it.arizona.edu/incident"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "description": "Comments",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:46:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "publisher": "Hacker News",
+          "url": "https://status.ansible.community"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "AI in 2050: Three obsessions and a utopia",
       "description": "Comments",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title": "FM Radio Cartridge for Game Boy",
       "description": "Comments",
-      "url": "https://it.arizona.edu/incident",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
       "source": "Hacker News",
-      "date": "2026-12-28T03:45:35",
+      "date": "2026-12-28T04:39:26",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "title": "FM Radio Cartridge for Game Boy",
           "publisher": "Hacker News",
-          "url": "https://it.arizona.edu/incident"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "description": "Comments",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "source": "Hacker News",
-      "date": "2026-12-27T16:51:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-          "publisher": "Hacker News",
-          "url": "http://chunkofcoal.com/posts/gpu-json/"
+          "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
         }
       ],
       "faculty_summary": "Comments"
