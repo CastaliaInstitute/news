@@ -1,48 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:05:57.174775",
+  "generated_at": "2026-12-28T15:05:22.449119",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: ordos-research/nekyia-dongpo-v2",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/ordos-research/nekyia-dongpo-v2",
-      "source": "Hugging Face",
-      "date": "2026-12-28T14:04:22.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3_5_text",
-          "text-generation",
-          "nekyia",
-          "classical-chinese",
-          "wenyan",
-          "song-dynasty",
-          "historical",
-          "trained-from-scratch",
-          "zero-synthetic",
-          "qwen3_5",
-          "gated-deltanet",
-          "normuon",
-          "lzh",
-          "license:cc-by-nc-sa-4.0",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.09665293812218465,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: ordos-research/nekyia-dongpo-v2",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/ordos-research/nekyia-dongpo-v2"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Writing Leads to Thinking",
@@ -55,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07960411641488252,
+      "relevance_score": 0.07920948623562411,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
@@ -77,7 +36,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07960411641488252,
+      "relevance_score": 0.07920948623562411,
       "sources": [
         {
           "title": "Joining Thinking Machines",
@@ -102,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023635995989348995,
+      "relevance_score": 0.023565022410985306,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -136,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "I'm Exhausted",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "source": "Hacker News",
-      "date": "2026-12-28T07:38:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I'm Exhausted",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51083345"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "SomebodyGPT \u2013 Humans Replace AI",
       "description": "Comments",
       "url": "https://somebodygpt.com/",
@@ -174,6 +111,28 @@
           "title": "SomebodyGPT \u2013 Humans Replace AI",
           "publisher": "Hacker News",
           "url": "https://somebodygpt.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I'm Exhausted",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "source": "Hacker News",
+      "date": "2026-12-28T07:38:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I'm Exhausted",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51083345"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "I Give Up on Games",
+      "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
       "description": "Comments",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News",
-      "date": "2026-12-28T10:49:57",
+      "date": "2026-12-28T12:36:17",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,20 +174,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I Give Up on Games",
+          "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
           "publisher": "Hacker News",
-          "url": "https://ivysly.com/blog/i-give-up-on-games"
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
       "description": "Comments",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "source": "Hacker News",
-      "date": "2026-12-28T00:56:44",
+      "date": "2026-12-28T12:43:26",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -237,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
           "publisher": "Hacker News",
-          "url": "https://axxzywastaken.github.io/aurora-feed/"
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "source": "Hacker News",
+      "date": "2026-12-24T12:23:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
         }
       ],
       "faculty_summary": "Comments"
