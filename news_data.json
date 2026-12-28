@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:05:23.070681",
+  "generated_at": "2026-12-28T19:04:58.266675",
   "total_items": 10,
   "items": [
     {
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "Major breach of Ansible's official registry",
+      "description": "Comments",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News",
+      "date": "2026-12-28T17:00:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Major breach of Ansible's official registry",
+          "publisher": "Hacker News",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenSSH 10.7",
       "description": "Comments",
       "url": "https://www.openssh.org/releasenotes.html",
@@ -89,28 +111,6 @@
           "title": "OpenSSH 10.7",
           "publisher": "Hacker News",
           "url": "https://www.openssh.org/releasenotes.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Major Breach of Ansible's Official Registry",
-      "description": "Comments",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "source": "Hacker News",
-      "date": "2026-12-28T17:00:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Major Breach of Ansible's Official Registry",
-          "publisher": "Hacker News",
-          "url": "https://lava.security/blog/ansible-galaxy-compromise"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "source": "Hacker News",
+      "date": "2026-12-24T12:23:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "description": "Comments",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
@@ -161,50 +183,6 @@
     },
     {
       "type": "article",
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "source": "Hacker News",
-      "date": "2026-12-24T12:23:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Magic the Gathering and D&D staff have unionized",
-      "description": "Comments",
-      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-      "source": "Hacker News",
-      "date": "2026-12-28T15:43:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Magic the Gathering and D&D staff have unionized",
-          "publisher": "Hacker News",
-          "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "QBasically",
       "description": "Comments",
       "url": "https://www.qbasically.com/",
@@ -221,6 +199,28 @@
           "title": "QBasically",
           "publisher": "Hacker News",
           "url": "https://www.qbasically.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "File descriptors with strings attached",
+      "description": "Comments",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "source": "Hacker News",
+      "date": "2026-12-28T17:03:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "File descriptors with strings attached",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/"
         }
       ],
       "faculty_summary": "Comments"
