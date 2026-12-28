@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:06:15.476280",
+  "generated_at": "2026-12-28T04:06:04.479533",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023966350027414214,
+      "relevance_score": 0.023911999294012474,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -26,28 +26,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51080871",
-      "source": "Hacker News",
-      "date": "2026-12-28T02:37:09",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51080871"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -117,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "description": "Comments",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "date": "2026-12-28T02:32:15",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "description": "Comments",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
       "description": "Comments",
-      "url": "https://echo.ls/smb1-ace/",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
       "source": "Hacker News",
-      "date": "2026-12-28T00:21:13",
+      "date": "2026-12-28T03:00:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+          "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
           "publisher": "Hacker News",
-          "url": "https://echo.ls/smb1-ace/"
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "New Collision Attacks on SHA-512",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
       "description": "Comments",
-      "url": "https://eprint.iacr.org/2026/3595",
+      "url": "https://echo.ls/smb1-ace/",
       "source": "Hacker News",
-      "date": "2026-12-27T11:10:56",
+      "date": "2026-12-28T00:21:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "New Collision Attacks on SHA-512",
+          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
           "publisher": "Hacker News",
-          "url": "https://eprint.iacr.org/2026/3595"
+          "url": "https://echo.ls/smb1-ace/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Everything I know about arithmetic tensor geometry",
+      "title": "Why people don't use RSS readers",
       "description": "Comments",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "url": "https://dynomight.net/feed-readers/",
       "source": "Hacker News",
-      "date": "2026-12-25T02:05:02",
+      "date": "2026-12-28T01:08:01",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Everything I know about arithmetic tensor geometry",
+          "title": "Why people don't use RSS readers",
           "publisher": "Hacker News",
-          "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
+          "url": "https://dynomight.net/feed-readers/"
         }
       ],
       "faculty_summary": "Comments"
