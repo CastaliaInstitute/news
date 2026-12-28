@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:05:02.431841",
+  "generated_at": "2026-12-28T22:05:45.084798",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023600383894981293,
+      "relevance_score": 0.02338421953120975,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Time to DeClaude",
+      "description": "Comments",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:36:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Time to DeClaude",
+          "publisher": "Hacker News",
+          "url": "https://de-claude.net/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -51,11 +73,11 @@
     },
     {
       "type": "article",
-      "title": "Time to DeClaude",
+      "title": "Check if Claude's trojan ran on your device",
       "description": "Comments",
-      "url": "https://de-claude.net/",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
-      "date": "2026-12-28T20:36:07",
+      "date": "2026-12-28T20:36:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,9 +86,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Time to DeClaude",
+          "title": "Check if Claude's trojan ran on your device",
           "publisher": "Hacker News",
-          "url": "https://de-claude.net/"
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "Check if Claude's trojan ran on your device",
-      "description": "Comments",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Check if Claude's trojan ran on your device",
-          "publisher": "Hacker News",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
       "description": "Comments",
       "url": "https://lamaterial.com/p/x2-six-flags-investigation",
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "OpenSSH 10.7",
+      "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
-      "url": "https://www.openssh.org/releasenotes.html",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "date": "2026-12-28T13:41:43",
+      "date": "2026-12-28T19:51:59",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenSSH 10.7",
+          "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
-          "url": "https://www.openssh.org/releasenotes.html"
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Mosquito biting preferences at a large music festival",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
       "description": "Comments",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
       "source": "Hacker News",
-      "date": "2026-12-28T19:36:56",
+      "date": "2026-12-28T19:48:43",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Mosquito biting preferences at a large music festival",
+          "title": "Old cRPGs on a Cheap Plastic Handheld",
           "publisher": "Hacker News",
-          "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
+          "url": "https://max.engineer/miyoo-flip-crpgs"
         }
       ],
       "faculty_summary": "Comments"
