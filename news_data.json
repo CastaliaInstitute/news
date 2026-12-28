@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:05:45.710910",
+  "generated_at": "2026-12-28T17:05:07.449704",
   "total_items": 10,
   "items": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "type": "article",
-      "title": "OpenSSH 10.7 Released",
+      "title": "OpenSSH 10.7",
       "description": "Comments",
       "url": "https://www.openssh.org/releasenotes.html",
       "source": "Hacker News",
@@ -64,53 +64,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenSSH 10.7 Released",
+          "title": "OpenSSH 10.7",
           "publisher": "Hacker News",
           "url": "https://www.openssh.org/releasenotes.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "SomebodyGPT \u2013 Humans Replace AI",
-      "description": "Comments",
-      "url": "https://somebodygpt.com/",
-      "source": "Hacker News",
-      "date": "2026-12-28T12:39:41",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "SomebodyGPT \u2013 Humans Replace AI",
-          "publisher": "Hacker News",
-          "url": "https://somebodygpt.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I'm Exhausted",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "source": "Hacker News",
-      "date": "2026-12-28T07:38:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I'm Exhausted",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51083345"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,7 +95,7 @@
     },
     {
       "type": "article",
-      "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "description": "Comments",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News",
@@ -152,7 +108,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
           "publisher": "Hacker News",
           "url": "https://twitter.com/centendwiz/status/2137249654743941211"
         }
@@ -183,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "title": "Magic the Gathering and D&D staff have unionized",
       "description": "Comments",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
       "source": "Hacker News",
-      "date": "2026-12-28T12:43:26",
+      "date": "2026-12-28T15:43:25",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,9 +152,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "title": "Magic the Gathering and D&D staff have unionized",
           "publisher": "Hacker News",
-          "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+          "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "QBasically",
+      "description": "Comments",
+      "url": "https://www.qbasically.com/",
+      "source": "Hacker News",
+      "date": "2026-12-28T15:40:59",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "QBasically",
+          "publisher": "Hacker News",
+          "url": "https://www.qbasically.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Doomerism is more exhausting than AI",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "source": "Hacker News",
+      "date": "2026-12-28T16:29:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Doomerism is more exhausting than AI",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51089986"
         }
       ],
       "faculty_summary": "Comments"
