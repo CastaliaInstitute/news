@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:04:58.266675",
+  "generated_at": "2026-12-28T20:05:13.852838",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Writing Leads to Thinking",
-      "description": "Comments",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "source": "Hacker News",
-      "date": "2026-12-28T02:59:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.09409505874405308,
-      "sources": [
-        {
-          "title": "Writing Leads to Thinking",
-          "publisher": "Hacker News",
-          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -39,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023545227763793815,
+      "relevance_score": 0.023647823418081082,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -95,6 +73,50 @@
     },
     {
       "type": "article",
+      "title": "What Will Enter the Public Domain in 2027?",
+      "description": "Comments",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:39:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What Will Enter the Public Domain in 2027?",
+          "publisher": "Hacker News",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I am still not convinced",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:28:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I am still not convinced",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51092820"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenSSH 10.7",
       "description": "Comments",
       "url": "https://www.openssh.org/releasenotes.html",
@@ -111,6 +133,28 @@
           "title": "OpenSSH 10.7",
           "publisher": "Hacker News",
           "url": "https://www.openssh.org/releasenotes.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "QBasically",
+      "description": "Comments",
+      "url": "https://www.qbasically.com/",
+      "source": "Hacker News",
+      "date": "2026-12-28T15:40:59",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "QBasically",
+          "publisher": "Hacker News",
+          "url": "https://www.qbasically.com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "Anthropic is stealing researchers' work and banning their accounts?",
           "publisher": "Hacker News",
           "url": "https://twitter.com/centendwiz/status/2137249654743941211"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "QBasically",
-      "description": "Comments",
-      "url": "https://www.qbasically.com/",
-      "source": "Hacker News",
-      "date": "2026-12-28T15:40:59",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "QBasically",
-          "publisher": "Hacker News",
-          "url": "https://www.qbasically.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "File descriptors with strings attached",
-      "description": "Comments",
-      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-      "source": "Hacker News",
-      "date": "2026-12-28T17:03:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "File descriptors with strings attached",
-          "publisher": "Hacker News",
-          "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/"
         }
       ],
       "faculty_summary": "Comments"
