@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:05:22.449119",
+  "generated_at": "2026-12-28T16:05:45.710910",
   "total_items": 10,
   "items": [
     {
@@ -14,34 +14,12 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07920948623562411,
+      "relevance_score": 0.09409505874405308,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
           "publisher": "Hacker News",
           "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Joining Thinking Machines",
-      "description": "Comments",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "source": "Hacker News",
-      "date": "2026-12-28T08:42:48",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.07920948623562411,
-      "sources": [
-        {
-          "title": "Joining Thinking Machines",
-          "publisher": "Hacker News",
-          "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
         }
       ],
       "faculty_summary": "Comments"
@@ -61,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023565022410985306,
+      "relevance_score": 0.023545227763793815,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -183,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "source": "Hacker News",
+      "date": "2026-12-24T12:23:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "FastAPI now supports MCP (powered by FastMCP)",
       "description": "Comments",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
       "description": "Comments",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
       "source": "Hacker News",
-      "date": "2026-12-24T12:23:51",
+      "date": "2026-12-28T00:56:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+          "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
           "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+          "url": "https://axxzywastaken.github.io/aurora-feed/"
         }
       ],
       "faculty_summary": "Comments"
