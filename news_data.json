@@ -1,7 +1,48 @@
 {
-  "generated_at": "2026-12-28T13:05:49.303219",
+  "generated_at": "2026-12-28T14:05:57.174775",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ordos-research/nekyia-dongpo-v2",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/ordos-research/nekyia-dongpo-v2",
+      "source": "Hugging Face",
+      "date": "2026-12-28T14:04:22.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3_5_text",
+          "text-generation",
+          "nekyia",
+          "classical-chinese",
+          "wenyan",
+          "song-dynasty",
+          "historical",
+          "trained-from-scratch",
+          "zero-synthetic",
+          "qwen3_5",
+          "gated-deltanet",
+          "normuon",
+          "lzh",
+          "license:cc-by-nc-sa-4.0",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.09665293812218465,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ordos-research/nekyia-dongpo-v2",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ordos-research/nekyia-dongpo-v2"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Writing Leads to Thinking",
@@ -14,7 +55,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07954809122449824,
+      "relevance_score": 0.07960411641488252,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
@@ -36,7 +77,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07954809122449824,
+      "relevance_score": 0.07960411641488252,
       "sources": [
         {
           "title": "Joining Thinking Machines",
@@ -61,7 +102,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02361677706063014,
+      "relevance_score": 0.023635995989348995,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -70,6 +111,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "OpenSSH 10.7 Released",
+      "description": "Comments",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News",
+      "date": "2026-12-28T13:41:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenSSH 10.7 Released",
+          "publisher": "Hacker News",
+          "url": "https://www.openssh.org/releasenotes.html"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -89,6 +152,50 @@
           "title": "I'm Exhausted",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51083345"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "description": "Comments",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News",
+      "date": "2026-12-28T12:39:41",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "SomebodyGPT \u2013 Humans Replace AI",
+          "publisher": "Hacker News",
+          "url": "https://somebodygpt.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "description": "Comments",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "source": "Hacker News",
+      "date": "2026-12-28T13:07:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "publisher": "Hacker News",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
         }
       ],
       "faculty_summary": "Comments"
@@ -133,94 +240,6 @@
           "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
           "publisher": "Hacker News",
           "url": "https://axxzywastaken.github.io/aurora-feed/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Fsend \u2013 Computer-to-computer file transfer",
-      "description": "Comments",
-      "url": "https://github.com/polius/fsend",
-      "source": "Hacker News",
-      "date": "2026-12-25T21:47:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fsend \u2013 Computer-to-computer file transfer",
-          "publisher": "Hacker News",
-          "url": "https://github.com/polius/fsend"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "NetHack 5.0.1",
-      "description": "Comments",
-      "url": "https://www.nethack.org/common/index.html",
-      "source": "Hacker News",
-      "date": "2026-12-28T09:21:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NetHack 5.0.1",
-          "publisher": "Hacker News",
-          "url": "https://www.nethack.org/common/index.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "description": "Comments",
-      "url": "https://it.arizona.edu/incident",
-      "source": "Hacker News",
-      "date": "2026-12-28T03:45:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "University of Arizona Systems Down After Cybersecurity Incident",
-          "publisher": "Hacker News",
-          "url": "https://it.arizona.edu/incident"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "description": "Comments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "source": "Hacker News",
-      "date": "2026-12-28T11:09:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-          "publisher": "Hacker News",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
         }
       ],
       "faculty_summary": "Comments"
