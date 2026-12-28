@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:05:45.084798",
+  "generated_at": "2026-12-28T23:05:21.300057",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "description": "Comments",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:39:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fraude \u2013 Anthropic Wall of Shame",
+          "publisher": "Hacker News",
+          "url": "https://edison-land.github.io/fraude/?lang=en"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "What will enter the public domain in 2027?",
       "description": "Comments",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
@@ -161,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "description": "Comments",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:39:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-          "publisher": "Hacker News",
-          "url": "https://lamaterial.com/p/x2-six-flags-investigation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
       "description": "Comments",
-      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
       "source": "Hacker News",
-      "date": "2026-12-28T19:48:43",
+      "date": "2026-12-28T20:39:24",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Old cRPGs on a Cheap Plastic Handheld",
+          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
           "publisher": "Hacker News",
-          "url": "https://max.engineer/miyoo-flip-crpgs"
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation"
         }
       ],
       "faculty_summary": "Comments"
