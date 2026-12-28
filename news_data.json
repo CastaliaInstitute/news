@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:09:07.328421",
+  "generated_at": "2026-12-28T01:05:40.450510",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023911999294012474,
+      "relevance_score": 0.02394569758061652,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -183,29 +183,7 @@
     },
     {
       "type": "article",
-      "title": "MASS: Music Assistant Shelf Selector",
-      "description": "Comments",
-      "url": "https://beyondtheveg.co.uk/mass/",
-      "source": "Hacker News",
-      "date": "2026-12-25T15:25:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "MASS: Music Assistant Shelf Selector",
-          "publisher": "Hacker News",
-          "url": "https://beyondtheveg.co.uk/mass/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Everything Wrong With Anubis('s default configuration)",
+      "title": "Everything Wrong With Anubis's default configuration",
       "description": "Comments",
       "url": "https://hackerdude.tech/vault/Anubis/",
       "source": "Hacker News",
@@ -218,9 +196,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Everything Wrong With Anubis('s default configuration)",
+          "title": "Everything Wrong With Anubis's default configuration",
           "publisher": "Hacker News",
           "url": "https://hackerdude.tech/vault/Anubis/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "description": "Comments",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "date": "2026-12-27T10:13:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Asahi Linux Progress Linux 7.4",
+          "publisher": "Hacker News",
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
         }
       ],
       "faculty_summary": "Comments"
