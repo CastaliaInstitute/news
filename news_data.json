@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:06:25.187521",
+  "generated_at": "2026-12-28T08:06:03.727800",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.09425671953876842,
+      "relevance_score": 0.09471787982008442,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
@@ -23,6 +23,48 @@
         }
       ],
       "faculty_summary": "Comments"
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Aadir88/qwen3-4b-web-research-grpo",
+      "description": "Downloads: 163 | Likes: 0",
+      "url": "https://huggingface.co/Aadir88/qwen3-4b-web-research-grpo",
+      "source": "Hugging Face",
+      "date": "2026-12-28T08:05:01.000Z",
+      "metadata": {
+        "downloads": 163,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3",
+          "text-generation",
+          "halo",
+          "web-research",
+          "grpo",
+          "rejection-sampling",
+          "sft",
+          "multi-hop",
+          "ties",
+          "conversational",
+          "dataset:Aadir88/halo-web-research-hard",
+          "base_model:Qwen/Qwen3-4B-Instruct-2507",
+          "base_model:finetune:Qwen/Qwen3-4B-Instruct-2507",
+          "license:apache-2.0",
+          "text-generation-inference",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.08700170926852241,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Aadir88/qwen3-4b-web-research-grpo",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Aadir88/qwen3-4b-web-research-grpo"
+        }
+      ],
+      "faculty_summary": "Downloads: 163 | Likes: 0"
     },
     {
       "type": "article",
@@ -39,7 +81,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02354387370569122,
+      "relevance_score": 0.023874689934767573,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,6 +159,28 @@
     },
     {
       "type": "article",
+      "title": "US Launches Strike on Cuba",
+      "description": "Comments",
+      "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "source": "Hacker News",
+      "date": "2026-12-28T07:39:31",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "US Launches Strike on Cuba",
+          "publisher": "Hacker News",
+          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "description": "Comments",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
@@ -139,72 +203,6 @@
     },
     {
       "type": "article",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "description": "Comments",
-      "url": "https://status.ansible.community",
-      "source": "Hacker News",
-      "date": "2026-12-28T00:46:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "publisher": "Hacker News",
-          "url": "https://status.ansible.community"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "source": "Hacker News",
-      "date": "2026-12-28T01:14:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What are you building in your Christmas holidays?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51080177"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "description": "Comments",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "source": "Hacker News",
-      "date": "2026-12-28T00:19:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "publisher": "Hacker News",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "FM Radio Cartridge for Game Boy",
       "description": "Comments",
       "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
@@ -221,6 +219,28 @@
           "title": "FM Radio Cartridge for Game Boy",
           "publisher": "Hacker News",
           "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "description": "Comments",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:46:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "publisher": "Hacker News",
+          "url": "https://status.ansible.community"
         }
       ],
       "faculty_summary": "Comments"
