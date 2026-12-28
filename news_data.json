@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:05:40.450510",
+  "generated_at": "2026-12-28T02:06:28.149322",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02394569758061652,
+      "relevance_score": 0.023911999294012474,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -29,7 +29,51 @@
     },
     {
       "type": "article",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "description": "Comments",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:56:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+          "publisher": "Hacker News",
+          "url": "https://axxzywastaken.github.io/aurora-feed/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "description": "Comments",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:46:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "publisher": "Hacker News",
+          "url": "https://status.ansible.community"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Pulling up the ladder, locking down the future",
       "description": "Comments",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "source": "Hacker News",
@@ -42,7 +86,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Pulling Up the Ladder, Locking Down the Future",
+          "title": "Pulling up the ladder, locking down the future",
           "publisher": "Hacker News",
           "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
         }
@@ -73,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "Everything I know about arithmetic tensor geometry",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
       "description": "Comments",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "url": "https://echo.ls/smb1-ace/",
       "source": "Hacker News",
-      "date": "2026-12-25T02:05:02",
+      "date": "2026-12-28T00:21:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +130,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Everything I know about arithmetic tensor geometry",
+          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
           "publisher": "Hacker News",
-          "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
+          "url": "https://echo.ls/smb1-ace/"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +161,50 @@
     },
     {
       "type": "article",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "description": "Comments",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "source": "Hacker News",
+      "date": "2026-12-25T02:05:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Everything I know about arithmetic tensor geometry",
+          "publisher": "Hacker News",
+          "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "description": "Comments",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:19:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "publisher": "Hacker News",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "description": "Comments",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -133,94 +221,6 @@
           "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
           "publisher": "Hacker News",
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "description": "Comments",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:45:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-          "publisher": "Hacker News",
-          "url": "https://tinyapps.org/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "description": "Comments",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "source": "Hacker News",
-      "date": "2026-12-27T15:05:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Model_Citizens: 40th Chaos Communication Congress",
-          "publisher": "Hacker News",
-          "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Everything Wrong With Anubis's default configuration",
-      "description": "Comments",
-      "url": "https://hackerdude.tech/vault/Anubis/",
-      "source": "Hacker News",
-      "date": "2026-12-27T21:31:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Everything Wrong With Anubis's default configuration",
-          "publisher": "Hacker News",
-          "url": "https://hackerdude.tech/vault/Anubis/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "description": "Comments",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Hacker News",
-      "date": "2026-12-27T10:13:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Asahi Linux Progress Linux 7.4",
-          "publisher": "Hacker News",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
         }
       ],
       "faculty_summary": "Comments"
