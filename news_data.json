@@ -1,65 +1,7 @@
 {
-  "generated_at": "2026-12-27T23:05:33.458233",
+  "generated_at": "2026-12-28T00:09:07.328421",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
-      "source": "Hugging Face",
-      "date": "2026-12-27T23:00:00.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3_moe",
-          "text-generation",
-          "abliterated",
-          "uncensored",
-          "conversational",
-          "en",
-          "base_model:Qwen/Qwen3-30B-A3B-Thinking-2507",
-          "base_model:finetune:Qwen/Qwen3-30B-A3B-Thinking-2507",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.08760679844377146,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/jjmm/Qwen3-30B-A3B-Thinking-2507-abliterated"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
-    {
-      "type": "article",
-      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-      "description": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "date": "2026-12-21T00:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-      },
-      "relevance_score": 0.06452899453242701,
-      "sources": [
-        {
-          "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-        }
-      ],
-      "faculty_summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-    },
     {
       "type": "article",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -75,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.024820291997646283,
+      "relevance_score": 0.023911999294012474,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -153,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "description": "Comments",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:29:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-          "publisher": "Hacker News",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "New Collision Attacks on SHA-512",
       "description": "Comments",
       "url": "https://eprint.iacr.org/2026/3595",
@@ -197,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "US AI Compute to More Than Quintuple by 2028",
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "description": "Comments",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News",
-      "date": "2026-12-27T21:24:28",
+      "date": "2026-12-27T13:29:24",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -210,9 +130,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "US AI Compute to More Than Quintuple by 2028",
+          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
           "publisher": "Hacker News",
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "description": "Comments",
+      "url": "https://tinyapps.org/",
+      "source": "Hacker News",
+      "date": "2026-12-27T13:45:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "publisher": "Hacker News",
+          "url": "https://tinyapps.org/"
         }
       ],
       "faculty_summary": "Comments"
@@ -235,6 +177,50 @@
           "title": "Model_Citizens: 40th Chaos Communication Congress",
           "publisher": "Hacker News",
           "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "MASS: Music Assistant Shelf Selector",
+      "description": "Comments",
+      "url": "https://beyondtheveg.co.uk/mass/",
+      "source": "Hacker News",
+      "date": "2026-12-25T15:25:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "MASS: Music Assistant Shelf Selector",
+          "publisher": "Hacker News",
+          "url": "https://beyondtheveg.co.uk/mass/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "description": "Comments",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "source": "Hacker News",
+      "date": "2026-12-27T21:31:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Everything Wrong With Anubis('s default configuration)",
+          "publisher": "Hacker News",
+          "url": "https://hackerdude.tech/vault/Anubis/"
         }
       ],
       "faculty_summary": "Comments"
