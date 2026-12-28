@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:05:07.449704",
+  "generated_at": "2026-12-28T18:05:23.070681",
   "total_items": 10,
   "items": [
     {
@@ -51,6 +51,28 @@
     },
     {
       "type": "article",
+      "title": "Claymation with Three.js",
+      "description": "Comments",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "date": "2026-12-28T16:52:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Claymation with Three.js",
+          "publisher": "Hacker News",
+          "url": "https://github.com/fournarin/claymation"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "OpenSSH 10.7",
       "description": "Comments",
       "url": "https://www.openssh.org/releasenotes.html",
@@ -67,6 +89,28 @@
           "title": "OpenSSH 10.7",
           "publisher": "Hacker News",
           "url": "https://www.openssh.org/releasenotes.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Major Breach of Ansible's Official Registry",
+      "description": "Comments",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News",
+      "date": "2026-12-28T17:00:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Major Breach of Ansible's Official Registry",
+          "publisher": "Hacker News",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "QBasically",
           "publisher": "Hacker News",
           "url": "https://www.qbasically.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Doomerism is more exhausting than AI",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51089986",
-      "source": "Hacker News",
-      "date": "2026-12-28T16:29:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Doomerism is more exhausting than AI",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51089986"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "description": "Comments",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "source": "Hacker News",
-      "date": "2026-12-28T00:56:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-          "publisher": "Hacker News",
-          "url": "https://axxzywastaken.github.io/aurora-feed/"
         }
       ],
       "faculty_summary": "Comments"
