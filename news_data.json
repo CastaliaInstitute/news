@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-28T04:06:04.479533",
+  "generated_at": "2026-12-28T05:05:21.805808",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Writing Leads to Thinking",
+      "description": "Comments",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "source": "Hacker News",
+      "date": "2026-12-28T02:59:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.09454762163959142,
+      "sources": [
+        {
+          "title": "Writing Leads to Thinking",
+          "publisher": "Hacker News",
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -17,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023911999294012474,
+      "relevance_score": 0.02398560284503225,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
       "description": "Comments",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "url": "https://news.ycombinator.com/item?id=51080177",
       "source": "Hacker News",
-      "date": "2026-12-27T16:51:00",
+      "date": "2026-12-28T01:14:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,31 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "title": "Ask HN: What are you building in your Christmas holidays?",
           "publisher": "Hacker News",
-          "url": "http://chunkofcoal.com/posts/gpu-json/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-      "description": "Comments",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-      "source": "Hacker News",
-      "date": "2026-12-28T03:00:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-          "publisher": "Hacker News",
-          "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+          "url": "https://news.ycombinator.com/item?id=51080177"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "description": "Comments",
-      "url": "https://echo.ls/smb1-ace/",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
-      "date": "2026-12-28T00:21:13",
+      "date": "2026-12-28T03:45:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
           "publisher": "Hacker News",
-          "url": "https://echo.ls/smb1-ace/"
+          "url": "https://it.arizona.edu/incident"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Why people don't use RSS readers",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "description": "Comments",
-      "url": "https://dynomight.net/feed-readers/",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
-      "date": "2026-12-28T01:08:01",
+      "date": "2026-12-27T16:51:00",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why people don't use RSS readers",
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
           "publisher": "Hacker News",
-          "url": "https://dynomight.net/feed-readers/"
+          "url": "http://chunkofcoal.com/posts/gpu-json/"
         }
       ],
       "faculty_summary": "Comments"
