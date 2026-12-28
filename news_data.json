@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:06:03.727800",
+  "generated_at": "2026-12-28T09:06:18.115744",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.09471787982008442,
+      "relevance_score": 0.06866318263332286,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
@@ -25,46 +25,73 @@
       "faculty_summary": "Comments"
     },
     {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Aadir88/qwen3-4b-web-research-grpo",
-      "description": "Downloads: 163 | Likes: 0",
-      "url": "https://huggingface.co/Aadir88/qwen3-4b-web-research-grpo",
-      "source": "Hugging Face",
-      "date": "2026-12-28T08:05:01.000Z",
+      "type": "article",
+      "title": "Joining Thinking Machines",
+      "description": "Comments",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "source": "Hacker News",
+      "date": "2026-12-28T08:42:48",
       "metadata": {
-        "downloads": 163,
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.06866318263332286,
+      "sources": [
+        {
+          "title": "Joining Thinking Machines",
+          "publisher": "Hacker News",
+          "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.GPT6.Thinking.1B",
+      "description": "Downloads: 878 | Likes: 0",
+      "url": "https://huggingface.co/WithinUsAI/Liquid.GPT6.Thinking.1B",
+      "source": "Hugging Face",
+      "date": "2026-12-28T09:05:43.000Z",
+      "metadata": {
+        "downloads": 878,
         "likes": 0,
         "tags": [
           "transformers",
           "safetensors",
-          "qwen3",
+          "lfm2",
           "text-generation",
-          "halo",
-          "web-research",
-          "grpo",
-          "rejection-sampling",
-          "sft",
-          "multi-hop",
-          "ties",
           "conversational",
-          "dataset:Aadir88/halo-web-research-hard",
-          "base_model:Qwen/Qwen3-4B-Instruct-2507",
-          "base_model:finetune:Qwen/Qwen3-4B-Instruct-2507",
-          "license:apache-2.0",
-          "text-generation-inference",
+          "dataset:TeichAI/gpt-5-codex-1000x",
+          "dataset:TeichAI/gpt-5.1-codex-max-1000x",
+          "dataset:TeichAI/gpt-5.1-high-reasoning-1000x",
+          "dataset:Roman1111111/gpt-5.4-step-by-step-reasoning",
+          "dataset:empero-ai/gpt-5.6-luna-sft-900x",
+          "dataset:techfren/pelican-astra-trace",
+          "dataset:greghavens/gpt-5.6-sol-coding-and-debugging-traces",
+          "dataset:Kazuki1450/pb-traj-astra_6_3_xhigh",
+          "dataset:Kazuki1450/pb-traj-astra_6_3_high",
+          "dataset:zai-org/AgentInstruct",
+          "dataset:Kazuki1450/pb-traj-astra_6_3_medium",
+          "dataset:FlaneAI/GPT-6.1-Sol-Problem-solving-Reasoning-Distilled",
+          "dataset:FVLabs/tiny-gpt6.2sol-distill-math",
+          "arxiv:2511.23404",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
           "endpoints_compatible",
           "region:us"
         ]
       },
-      "relevance_score": 0.08700170926852241,
+      "relevance_score": 0.06378010712509136,
       "sources": [
         {
-          "title": "\ud83e\udd16 New Model: Aadir88/qwen3-4b-web-research-grpo",
+          "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.GPT6.Thinking.1B",
           "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Aadir88/qwen3-4b-web-research-grpo"
+          "url": "https://huggingface.co/WithinUsAI/Liquid.GPT6.Thinking.1B"
         }
       ],
-      "faculty_summary": "Downloads: 163 | Likes: 0"
+      "faculty_summary": "Downloads: 878 | Likes: 0"
     },
     {
       "type": "article",
@@ -81,7 +108,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023874689934767573,
+      "relevance_score": 0.023884531238769158,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -115,11 +142,11 @@
     },
     {
       "type": "article",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title": "I'm Exhausted",
       "description": "Comments",
-      "url": "https://it.arizona.edu/incident",
+      "url": "https://news.ycombinator.com/item?id=51083345",
       "source": "Hacker News",
-      "date": "2026-12-28T03:45:35",
+      "date": "2026-12-28T07:38:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -128,9 +155,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "title": "I'm Exhausted",
           "publisher": "Hacker News",
-          "url": "https://it.arizona.edu/incident"
+          "url": "https://news.ycombinator.com/item?id=51083345"
         }
       ],
       "faculty_summary": "Comments"
@@ -159,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "US Launches Strike on Cuba",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "description": "Comments",
-      "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
-      "date": "2026-12-28T07:39:31",
+      "date": "2026-12-28T03:45:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -172,9 +199,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "US Launches Strike on Cuba",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
           "publisher": "Hacker News",
-          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+          "url": "https://it.arizona.edu/incident"
         }
       ],
       "faculty_summary": "Comments"
@@ -197,28 +224,6 @@
           "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
           "publisher": "Hacker News",
           "url": "https://twitter.com/addyosmani/status/2137276318526148657"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "FM Radio Cartridge for Game Boy",
-      "description": "Comments",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "source": "Hacker News",
-      "date": "2026-12-28T04:39:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "FM Radio Cartridge for Game Boy",
-          "publisher": "Hacker News",
-          "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
         }
       ],
       "faculty_summary": "Comments"
