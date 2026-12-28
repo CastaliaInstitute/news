@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:06:12.968803",
+  "generated_at": "2026-12-28T13:05:49.303219",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023832017168036873,
+      "relevance_score": 0.02361677706063014,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -70,28 +70,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "I Give Up on Games",
-      "description": "Comments",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
-      "source": "Hacker News",
-      "date": "2026-12-28T10:49:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I Give Up on Games",
-          "publisher": "Hacker News",
-          "url": "https://ivysly.com/blog/i-give-up-on-games"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -111,6 +89,28 @@
           "title": "I'm Exhausted",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51083345"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I Give Up on Games",
+      "description": "Comments",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "source": "Hacker News",
+      "date": "2026-12-28T10:49:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I Give Up on Games",
+          "publisher": "Hacker News",
+          "url": "https://ivysly.com/blog/i-give-up-on-games"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Fsend \u2013 Computer-to-computer file transfer",
+      "description": "Comments",
+      "url": "https://github.com/polius/fsend",
+      "source": "Hacker News",
+      "date": "2026-12-25T21:47:00",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fsend \u2013 Computer-to-computer file transfer",
+          "publisher": "Hacker News",
+          "url": "https://github.com/polius/fsend"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "NetHack 5.0.1",
       "description": "Comments",
       "url": "https://www.nethack.org/common/index.html",
@@ -161,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Playing Chess with Astra and Fable",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "description": "Comments",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
-      "date": "2026-12-28T08:31:20",
+      "date": "2026-12-28T03:45:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,20 +196,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Playing Chess with Astra and Fable",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
           "publisher": "Hacker News",
-          "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/"
+          "url": "https://it.arizona.edu/incident"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
       "description": "Comments",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
       "source": "Hacker News",
-      "date": "2026-12-28T02:32:15",
+      "date": "2026-12-28T11:09:37",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
           "publisher": "Hacker News",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "U.S. Has Launched Military Strike on Cuba",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "source": "Hacker News",
-      "date": "2026-12-28T09:09:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "U.S. Has Launched Military Strike on Cuba",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
         }
       ],
       "faculty_summary": "Comments"
