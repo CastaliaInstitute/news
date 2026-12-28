@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:05:09.252803",
+  "generated_at": "2026-12-28T11:05:51.096085",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07954809122449824,
+      "relevance_score": 0.06866318263332286,
       "sources": [
         {
           "title": "Writing Leads to Thinking",
@@ -36,7 +36,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.07954809122449824,
+      "relevance_score": 0.06866318263332286,
       "sources": [
         {
           "title": "Joining Thinking Machines",
@@ -45,6 +45,52 @@
         }
       ],
       "faculty_summary": "Comments"
+    },
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
+      "description": "Downloads: 1,070 | Likes: 0",
+      "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B",
+      "source": "Hugging Face",
+      "date": "2026-12-28T11:05:07.000Z",
+      "metadata": {
+        "downloads": 1070,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "lfm2",
+          "text-generation",
+          "conversational",
+          "dataset:TeichAI/claude-sonnet-4.5-high-reasoning-250x",
+          "dataset:TeichAI/claude-4.5-opus-high-reasoning-250x",
+          "dataset:TeichAI/Claude-Opus-4.6-Reasoning-887x",
+          "dataset:TeichAI/Claude-Sonnet-4.6-Reasoning-1100x",
+          "dataset:TeichAI/lordx64-claude-opus-4.7-max-cleaned",
+          "dataset:armand0e/claude-opus-4.8-pi-traces",
+          "dataset:greghavens/fable-5-coding-and-debugging-traces",
+          "dataset:lordx64/agentic-distill-fable-5-sft",
+          "dataset:armand0e/Fable-5-Chat",
+          "dataset:AlinCiocan/fable-5-claude-code-traces",
+          "dataset:drkylj/prophet-claude-traces",
+          "dataset:atmike/fable-5.1-premium",
+          "arxiv:2511.23404",
+          "base_model:LiquidAI/LFM2.5-1.2B-Thinking",
+          "base_model:finetune:LiquidAI/LFM2.5-1.2B-Thinking",
+          "license:other",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.06378010712509136,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: WithinUsAI/Liquid.Claude5.Thinking.1B",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B"
+        }
+      ],
+      "faculty_summary": "Downloads: 1,070 | Likes: 0"
     },
     {
       "type": "article",
@@ -61,7 +107,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023832017168036873,
+      "relevance_score": 0.023884531238769158,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -139,11 +185,11 @@
     },
     {
       "type": "article",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title": "I Give Up on Games",
       "description": "Comments",
-      "url": "https://it.arizona.edu/incident",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
       "source": "Hacker News",
-      "date": "2026-12-28T03:45:35",
+      "date": "2026-12-28T10:49:57",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,20 +198,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "title": "I Give Up on Games",
           "publisher": "Hacker News",
-          "url": "https://it.arizona.edu/incident"
+          "url": "https://ivysly.com/blog/i-give-up-on-games"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "title": "US Has Attacked Cuba",
       "description": "Comments",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "source": "Hacker News",
-      "date": "2026-12-28T02:32:15",
+      "date": "2026-12-28T09:09:05",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +220,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title": "US Has Attacked Cuba",
           "publisher": "Hacker News",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +245,6 @@
           "title": "Playing Chess with Astra and Fable",
           "publisher": "Hacker News",
           "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-      "description": "Comments",
-      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-      "source": "Hacker News",
-      "date": "2026-12-24T15:21:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-          "publisher": "Hacker News",
-          "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/"
         }
       ],
       "faculty_summary": "Comments"
