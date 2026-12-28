@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:06:28.149322",
+  "generated_at": "2026-12-28T03:06:15.476280",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023911999294012474,
+      "relevance_score": 0.023966350027414214,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -26,6 +26,28 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "Hacker News",
+      "date": "2026-12-28T02:37:09",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51080871"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -51,28 +73,6 @@
     },
     {
       "type": "article",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "description": "Comments",
-      "url": "https://status.ansible.community",
-      "source": "Hacker News",
-      "date": "2026-12-28T00:46:43",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "publisher": "Hacker News",
-          "url": "https://status.ansible.community"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Pulling up the ladder, locking down the future",
       "description": "Comments",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
@@ -89,6 +89,28 @@
           "title": "Pulling up the ladder, locking down the future",
           "publisher": "Hacker News",
           "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "description": "Comments",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:46:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "publisher": "Hacker News",
+          "url": "https://status.ansible.community"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "description": "Comments",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "date": "2026-12-28T00:19:36",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "publisher": "Hacker News",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "New Collision Attacks on SHA-512",
       "description": "Comments",
       "url": "https://eprint.iacr.org/2026/3595",
@@ -177,50 +221,6 @@
           "title": "Everything I know about arithmetic tensor geometry",
           "publisher": "Hacker News",
           "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "description": "Comments",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "source": "Hacker News",
-      "date": "2026-12-28T00:19:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "publisher": "Hacker News",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "description": "Comments",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "date": "2026-12-27T13:29:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-          "publisher": "Hacker News",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
         }
       ],
       "faculty_summary": "Comments"
