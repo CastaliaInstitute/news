@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:05:13.852838",
+  "generated_at": "2026-12-28T21:05:02.431841",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.023647823418081082,
+      "relevance_score": 0.023600383894981293,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -26,6 +26,72 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "description": "Comments",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:16:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Time to DeClaude",
+      "description": "Comments",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:36:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Time to DeClaude",
+          "publisher": "Hacker News",
+          "url": "https://de-claude.net/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What will enter the public domain in 2027?",
+      "description": "Comments",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:39:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What will enter the public domain in 2027?",
+          "publisher": "Hacker News",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -73,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "What Will Enter the Public Domain in 2027?",
+      "title": "Check if Claude's trojan ran on your device",
       "description": "Comments",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
-      "date": "2026-12-28T19:39:32",
+      "date": "2026-12-28T20:36:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,20 +152,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What Will Enter the Public Domain in 2027?",
+          "title": "Check if Claude's trojan ran on your device",
           "publisher": "Hacker News",
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "I am still not convinced",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51092820",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
       "source": "Hacker News",
-      "date": "2026-12-28T19:28:44",
+      "date": "2026-12-28T20:39:24",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -108,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I am still not convinced",
+          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51092820"
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "QBasically",
+      "title": "Mosquito biting preferences at a large music festival",
       "description": "Comments",
-      "url": "https://www.qbasically.com/",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
       "source": "Hacker News",
-      "date": "2026-12-28T15:40:59",
+      "date": "2026-12-28T19:36:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,75 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "QBasically",
+          "title": "Mosquito biting preferences at a large music festival",
           "publisher": "Hacker News",
-          "url": "https://www.qbasically.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "description": "Comments",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "source": "Hacker News",
-      "date": "2026-12-28T13:07:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-          "publisher": "Hacker News",
-          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "source": "Hacker News",
-      "date": "2026-12-24T12:23:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "description": "Comments",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "source": "Hacker News",
-      "date": "2026-12-28T12:36:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic is stealing researchers' work and banning their accounts?",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+          "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
         }
       ],
       "faculty_summary": "Comments"
