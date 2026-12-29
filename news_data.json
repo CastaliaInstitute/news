@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:06:22.892920",
+  "generated_at": "2026-12-29T15:05:56.768523",
   "total_items": 10,
   "items": [
     {
@@ -29,6 +29,28 @@
     },
     {
       "type": "article",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "description": "Comments",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "date": "2026-12-29T14:16:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "description": "Comments",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
@@ -51,11 +73,11 @@
     },
     {
       "type": "article",
-      "title": "Those times the US military tried to shoot down the planet Venus",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
       "description": "Comments",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "url": "https://github.com/constantterm/gln/tree/main",
       "source": "Hacker News",
-      "date": "2026-12-29T10:54:19",
+      "date": "2026-12-29T13:22:29",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,9 +86,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Those times the US military tried to shoot down the planet Venus",
+          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
           "publisher": "Hacker News",
-          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+          "url": "https://github.com/constantterm/gln/tree/main"
         }
       ],
       "faculty_summary": "Comments"
@@ -89,6 +111,28 @@
           "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
           "publisher": "Hacker News",
           "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "description": "Comments",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "Hacker News",
+      "date": "2026-12-29T10:54:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Those times the US military tried to shoot down the planet Venus",
+          "publisher": "Hacker News",
+          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
       "description": "Comments",
-      "url": "https://github.com/constantterm/gln",
+      "url": "https://kantiai.com/",
       "source": "Hacker News",
-      "date": "2026-12-29T11:58:22",
+      "date": "2026-12-29T14:34:56",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+          "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
           "publisher": "Hacker News",
-          "url": "https://github.com/constantterm/gln"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "description": "Comments",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "source": "Hacker News",
-      "date": "2026-12-25T06:22:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-          "publisher": "Hacker News",
-          "url": "https://github.com/ReBIOS-Project/ReBIOS"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The Mind of a DeepSeek Engineer",
-      "description": "Comments",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "Hacker News",
-      "date": "2026-12-28T19:51:59",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Mind of a DeepSeek Engineer",
-          "publisher": "Hacker News",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+          "url": "https://kantiai.com/"
         }
       ],
       "faculty_summary": "Comments"
