@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:08:48.039309",
+  "generated_at": "2026-12-29T01:10:17.257118",
   "total_items": 10,
   "items": [
     {
@@ -95,28 +95,6 @@
     },
     {
       "type": "article",
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "description": "Comments",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:39:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fraude \u2013 Anthropic Wall of Shame",
-          "publisher": "Hacker News",
-          "url": "https://edison-land.github.io/fraude/?lang=en"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
       "description": "Comments",
       "url": "https://www.petervijeh.com/projects/cuba-strike",
@@ -133,6 +111,28 @@
           "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
           "publisher": "Hacker News",
           "url": "https://www.petervijeh.com/projects/cuba-strike"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "description": "Comments",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:39:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fraude \u2013 Anthropic Wall of Shame",
+          "publisher": "Hacker News",
+          "url": "https://edison-land.github.io/fraude/?lang=en"
         }
       ],
       "faculty_summary": "Comments"
