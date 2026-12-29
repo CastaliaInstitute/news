@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-29T20:05:54.732830",
+  "generated_at": "2026-12-29T21:05:15.234328",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF",
+      "description": "Downloads: 3,316 | Likes: 0",
+      "url": "https://huggingface.co/ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF",
+      "source": "Hugging Face",
+      "date": "2026-12-29T21:04:24.000Z",
+      "metadata": {
+        "downloads": 3316,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "gguf",
+          "quantized",
+          "llama.cpp",
+          "ollama",
+          "lmstudio",
+          "text-generation",
+          "imatrix",
+          "iq4_nl",
+          "iq4_xs",
+          "fine tune",
+          "creative",
+          "creative writing",
+          "fiction writing",
+          "plot generation",
+          "sub-plot generation",
+          "story generation",
+          "scene continue",
+          "storytelling",
+          "en",
+          "zh",
+          "base_model:DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED",
+          "base_model:quantized:DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ]
+      },
+      "relevance_score": 0.07342073499708403,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/ggufvault/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED-i1-GGUF"
+        }
+      ],
+      "faculty_summary": "Downloads: 3,316 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Unauthorized exfiltration from a testing environment",
@@ -20,6 +70,28 @@
           "title": "Unauthorized exfiltration from a testing environment",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "description": "Comments",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:01:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "publisher": "Hacker News",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,11 +186,11 @@
     },
     {
       "type": "article",
-      "title": "Building language models from scratch [video]",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "source": "Hacker News",
-      "date": "2026-12-29T16:30:26",
+      "date": "2026-12-29T20:17:47",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,31 +199,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Building language models from scratch [video]",
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
           "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "description": "Comments",
-      "url": "https://github.com/kpdyer/dualcoll",
-      "source": "Hacker News",
-      "date": "2026-12-29T17:38:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-          "publisher": "Hacker News",
-          "url": "https://github.com/kpdyer/dualcoll"
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +230,11 @@
     },
     {
       "type": "article",
-      "title": "Discovery of radio emission from the exoplanet \u03b2 Pictoris b",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
       "description": "Comments",
-      "url": "https://arxiv.org/abs/2609.16720",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
       "source": "Hacker News",
-      "date": "2026-12-29T18:48:53",
+      "date": "2026-12-29T19:14:09",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +243,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Discovery of radio emission from the exoplanet \u03b2 Pictoris b",
+          "title": "We have forgotten that privacy is a means, not a goal [video]",
           "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2609.16720"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "description": "Comments",
-      "url": "https://kantiai.com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T14:34:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-          "publisher": "Hacker News",
-          "url": "https://kantiai.com/"
+          "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
         }
       ],
       "faculty_summary": "Comments"
