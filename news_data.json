@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:07:15.874323",
+  "generated_at": "2026-12-29T06:07:11.779599",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02208577272185447,
+      "relevance_score": 0.022271159684819877,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -51,11 +51,11 @@
     },
     {
       "type": "article",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "title": "rm -rf /usr (2011)",
       "description": "Comments",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
       "source": "Hacker News",
-      "date": "2026-12-29T04:13:21",
+      "date": "2026-12-29T05:28:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -64,9 +64,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title": "rm -rf /usr (2011)",
           "publisher": "Hacker News",
-          "url": "https://emeraldbook.org/news/dec-2526-2/"
+          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "description": "Comments",
+      "url": "https://yespress.io/netbsd",
+      "source": "Hacker News",
+      "date": "2026-12-27T08:02:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NetBSD: The operating system that refuses to retire",
+          "publisher": "Hacker News",
+          "url": "https://yespress.io/netbsd"
         }
       ],
       "faculty_summary": "Comments"
@@ -95,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "A rare look inside the shuttered San Francisco Centre mall",
-      "description": "Comments",
-      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-      "source": "Hacker News",
-      "date": "2026-12-29T03:28:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A rare look inside the shuttered San Francisco Centre mall",
-          "publisher": "Hacker News",
-          "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Claymation with Three.js",
       "description": "Comments",
       "url": "https://github.com/fournarin/claymation",
@@ -139,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "What will enter the public domain in 2027?",
-      "description": "Comments",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "date": "2026-12-28T19:39:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What will enter the public domain in 2027?",
-          "publisher": "Hacker News",
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
@@ -177,6 +155,28 @@
           "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What will enter the public domain in 2027?",
+      "description": "Comments",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:39:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What will enter the public domain in 2027?",
+          "publisher": "Hacker News",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
         }
       ],
       "faculty_summary": "Comments"
