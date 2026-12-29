@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:05:04.362536",
+  "generated_at": "2026-12-29T14:06:22.892920",
   "total_items": 10,
   "items": [
     {
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "description": "Comments",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "source": "Hacker News",
+      "date": "2026-12-26T17:03:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+          "publisher": "Hacker News",
+          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Removing a fraud prevention test from Claude",
       "description": "Comments",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
@@ -89,28 +111,6 @@
           "title": "Removing a fraud prevention test from Claude",
           "publisher": "Hacker News",
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenRouter for Uncensored Models",
-      "description": "Comments",
-      "url": "https://openuncensored.com",
-      "source": "Hacker News",
-      "date": "2026-12-29T01:30:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenRouter for Uncensored Models",
-          "publisher": "Hacker News",
-          "url": "https://openuncensored.com"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "The Mind of a DeepSeek Engineer",
+      "title": "OpenRouter for Uncensored Models",
       "description": "Comments",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "url": "https://openuncensored.com",
       "source": "Hacker News",
-      "date": "2026-12-28T19:51:59",
+      "date": "2026-12-29T01:30:04",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +152,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Mind of a DeepSeek Engineer",
+          "title": "OpenRouter for Uncensored Models",
           "publisher": "Hacker News",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+          "url": "https://openuncensored.com"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+      "description": "Comments",
+      "url": "https://github.com/constantterm/gln",
+      "source": "Hacker News",
+      "date": "2026-12-29T11:58:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+          "publisher": "Hacker News",
+          "url": "https://github.com/constantterm/gln"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Claymation with Three.js",
+      "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
-      "url": "https://github.com/fournarin/claymation",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "date": "2026-12-28T16:52:49",
+      "date": "2026-12-28T19:51:59",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Claymation with Three.js",
+          "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
-          "url": "https://github.com/fournarin/claymation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What will enter the public domain in 2027?",
-      "description": "Comments",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "date": "2026-12-28T19:39:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What will enter the public domain in 2027?",
-          "publisher": "Hacker News",
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
         }
       ],
       "faculty_summary": "Comments"
