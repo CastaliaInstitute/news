@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:05:16.215074",
+  "generated_at": "2026-12-29T11:05:32.276777",
   "total_items": 10,
   "items": [
     {
@@ -183,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "rm -rf /usr (2011)",
-      "description": "Comments",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "source": "Hacker News",
-      "date": "2026-12-29T05:28:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "rm -rf /usr (2011)",
-          "publisher": "Hacker News",
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "description": "Comments",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
@@ -221,6 +199,28 @@
           "title": "The recovery of the Morris Worm's original source code, after 38 years",
           "publisher": "Hacker News",
           "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "description": "Comments",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "source": "Hacker News",
+      "date": "2026-12-28T10:18:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+          "publisher": "Hacker News",
+          "url": "https://iamtechartist.com/medical-imaging/"
         }
       ],
       "faculty_summary": "Comments"
