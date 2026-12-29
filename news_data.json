@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:11:50.614108",
+  "generated_at": "2026-12-29T05:07:15.874323",
   "total_items": 10,
   "items": [
     {
@@ -26,6 +26,94 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "type": "article",
+      "title": "Removing a fraud prevention test from Claude",
+      "description": "Comments",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "date": "2026-12-29T01:18:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "publisher": "Hacker News",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "description": "Comments",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News",
+      "date": "2026-12-29T04:13:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "publisher": "Hacker News",
+          "url": "https://emeraldbook.org/news/dec-2526-2/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Humane",
+      "description": "Comments",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "Hacker News",
+      "date": "2026-12-29T01:13:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Humane",
+          "publisher": "Hacker News",
+          "url": "https://www.yanirnulman.com/humane"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "description": "Comments",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "source": "Hacker News",
+      "date": "2026-12-29T03:28:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A rare look inside the shuttered San Francisco Centre mall",
+          "publisher": "Hacker News",
+          "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
+        }
+      ],
+      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -73,11 +161,11 @@
     },
     {
       "type": "article",
-      "title": "Humane",
+      "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
-      "url": "https://www.yanirnulman.com/humane",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "date": "2026-12-29T01:13:50",
+      "date": "2026-12-28T19:51:59",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +174,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Humane",
+          "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
-          "url": "https://www.yanirnulman.com/humane"
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
         }
       ],
       "faculty_summary": "Comments"
@@ -133,94 +221,6 @@
           "title": "The recovery of the Morris Worm's original source code, after 38 years",
           "publisher": "Hacker News",
           "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Time to DeClaude",
-      "description": "Comments",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Time to DeClaude",
-          "publisher": "Hacker News",
-          "url": "https://de-claude.net/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The Mind of a DeepSeek Engineer",
-      "description": "Comments",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "Hacker News",
-      "date": "2026-12-28T19:51:59",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Mind of a DeepSeek Engineer",
-          "publisher": "Hacker News",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenRouter for Uncensored Models",
-      "description": "Comments",
-      "url": "https://openuncensored.com",
-      "source": "Hacker News",
-      "date": "2026-12-29T01:30:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenRouter for Uncensored Models",
-          "publisher": "Hacker News",
-          "url": "https://openuncensored.com"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "description": "Comments",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Check if Claude Desktop's hidden device check ran on your computer",
-          "publisher": "Hacker News",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check"
         }
       ],
       "faculty_summary": "Comments"
