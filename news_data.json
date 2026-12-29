@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:05:42.665246",
+  "generated_at": "2026-12-29T08:06:39.417074",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02208577272185447,
+      "relevance_score": 0.022271159684819877,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -45,50 +45,6 @@
           "title": "Removing a fraud prevention test from Claude",
           "publisher": "Hacker News",
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "AI Is Making Everything Sound the Same",
-      "description": "Comments",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "source": "Hacker News",
-      "date": "2026-12-29T05:47:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "AI Is Making Everything Sound the Same",
-          "publisher": "Hacker News",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "rm -rf /usr (2011)",
-      "description": "Comments",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "source": "Hacker News",
-      "date": "2026-12-29T05:28:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "rm -rf /usr (2011)",
-          "publisher": "Hacker News",
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "Humane",
+      "title": "rm -rf /usr (2011)",
       "description": "Comments",
-      "url": "https://www.yanirnulman.com/humane",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
       "source": "Hacker News",
-      "date": "2026-12-29T01:13:50",
+      "date": "2026-12-29T05:28:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,31 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Humane",
+          "title": "rm -rf /usr (2011)",
           "publisher": "Hacker News",
-          "url": "https://www.yanirnulman.com/humane"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "NetBSD: The operating system that refuses to retire",
-      "description": "Comments",
-      "url": "https://yespress.io/netbsd",
-      "source": "Hacker News",
-      "date": "2026-12-27T08:02:30",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "NetBSD: The operating system that refuses to retire",
-          "publisher": "Hacker News",
-          "url": "https://yespress.io/netbsd"
+          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Humane",
+      "description": "Comments",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "Hacker News",
+      "date": "2026-12-29T01:13:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Humane",
+          "publisher": "Hacker News",
+          "url": "https://www.yanirnulman.com/humane"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "What will enter the public domain in 2027?",
       "description": "Comments",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
@@ -221,6 +177,50 @@
           "title": "What will enter the public domain in 2027?",
           "publisher": "Hacker News",
           "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "description": "Comments",
+      "url": "https://yespress.io/netbsd",
+      "source": "Hacker News",
+      "date": "2026-12-27T08:02:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NetBSD: The operating system that refuses to retire",
+          "publisher": "Hacker News",
+          "url": "https://yespress.io/netbsd"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Major breach of Ansible's official registry",
+      "description": "Comments",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News",
+      "date": "2026-12-28T17:00:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Major breach of Ansible's official registry",
+          "publisher": "Hacker News",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
         }
       ],
       "faculty_summary": "Comments"
