@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:05:30.539815",
+  "generated_at": "2026-12-29T10:05:16.215074",
   "total_items": 10,
   "items": [
     {
@@ -73,11 +73,11 @@
     },
     {
       "type": "article",
-      "title": "rm -rf /usr (2011)",
+      "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "date": "2026-12-29T05:28:12",
+      "date": "2026-12-28T19:51:59",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -86,9 +86,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "rm -rf /usr (2011)",
+          "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "The Mind of a DeepSeek Engineer",
+      "title": "What will enter the public domain in 2027?",
       "description": "Comments",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
-      "date": "2026-12-28T19:51:59",
+      "date": "2026-12-28T19:39:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +130,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Mind of a DeepSeek Engineer",
+          "title": "What will enter the public domain in 2027?",
           "publisher": "Hacker News",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
         }
       ],
       "faculty_summary": "Comments"
@@ -161,28 +161,6 @@
     },
     {
       "type": "article",
-      "title": "What will enter the public domain in 2027?",
-      "description": "Comments",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "date": "2026-12-28T19:39:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What will enter the public domain in 2027?",
-          "publisher": "Hacker News",
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Major breach of Ansible's official registry",
       "description": "Comments",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
@@ -199,6 +177,28 @@
           "title": "Major breach of Ansible's official registry",
           "publisher": "Hacker News",
           "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "rm -rf /usr (2011)",
+      "description": "Comments",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "source": "Hacker News",
+      "date": "2026-12-29T05:28:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "rm -rf /usr (2011)",
+          "publisher": "Hacker News",
+          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
         }
       ],
       "faculty_summary": "Comments"
