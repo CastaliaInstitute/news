@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T19:04:36.743695",
+  "generated_at": "2026-12-29T20:05:54.732830",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title": "Unauthorized exfiltration from a testing environment",
       "description": "Comments",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
@@ -17,7 +17,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title": "Unauthorized exfiltration from a testing environment",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
         }
@@ -42,6 +42,28 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "SBCL 2.7.0 Released",
+      "description": "Comments",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "source": "Hacker News",
+      "date": "2026-12-29T19:14:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "SBCL 2.7.0 Released",
+          "publisher": "Hacker News",
+          "url": "https://sbcl.org/news.html#2.7.0"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +158,50 @@
     },
     {
       "type": "article",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "description": "Comments",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "Hacker News",
+      "date": "2026-12-29T18:35:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "publisher": "Hacker News",
+          "url": "https://osano.ai/words/anthropic-is-evil"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Discovery of radio emission from the exoplanet \u03b2 Pictoris b",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "source": "Hacker News",
+      "date": "2026-12-29T18:48:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Discovery of radio emission from the exoplanet \u03b2 Pictoris b",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2609.16720"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
       "description": "Comments",
       "url": "https://kantiai.com/",
@@ -152,72 +218,6 @@
           "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
           "publisher": "Hacker News",
           "url": "https://kantiai.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "description": "Comments",
-      "url": "https://github.com/constantterm/gln",
-      "source": "Hacker News",
-      "date": "2026-12-29T11:58:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-          "publisher": "Hacker News",
-          "url": "https://github.com/constantterm/gln"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "description": "Comments",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "Hacker News",
-      "date": "2026-12-29T14:26:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Times the US military tried to shoot down the planet Venus",
-      "description": "Comments",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "source": "Hacker News",
-      "date": "2026-12-29T10:54:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Times the US military tried to shoot down the planet Venus",
-          "publisher": "Hacker News",
-          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
         }
       ],
       "faculty_summary": "Comments"
