@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:07:36.467251",
+  "generated_at": "2026-12-29T04:11:50.614108",
   "total_items": 10,
   "items": [
     {
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "Humane",
+      "description": "Comments",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "Hacker News",
+      "date": "2026-12-29T01:13:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Humane",
+          "publisher": "Hacker News",
+          "url": "https://www.yanirnulman.com/humane"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Major breach of Ansible's official registry",
       "description": "Comments",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
@@ -89,28 +111,6 @@
           "title": "Major breach of Ansible's official registry",
           "publisher": "Hacker News",
           "url": "https://lava.security/blog/ansible-galaxy-compromise"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Time to DeClaude",
-      "description": "Comments",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Time to DeClaude",
-          "publisher": "Hacker News",
-          "url": "https://de-claude.net/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Time to DeClaude",
+      "description": "Comments",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:36:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Time to DeClaude",
+          "publisher": "Hacker News",
+          "url": "https://de-claude.net/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
@@ -161,11 +183,11 @@
     },
     {
       "type": "article",
-      "title": "Lockfree Programming: A Mental Model",
+      "title": "OpenRouter for Uncensored Models",
       "description": "Comments",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "url": "https://openuncensored.com",
       "source": "Hacker News",
-      "date": "2026-12-27T02:22:32",
+      "date": "2026-12-29T01:30:04",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,9 +196,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Lockfree Programming: A Mental Model",
+          "title": "OpenRouter for Uncensored Models",
           "publisher": "Hacker News",
-          "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+          "url": "https://openuncensored.com"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "Check if Claude Desktop's hidden device check ran on your computer",
           "publisher": "Hacker News",
           "url": "https://github.com/LayoutXML/Umber-Finch-check"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "DOS64SMP \u2013 x86-64 DOS Extender",
-      "description": "Comments",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp",
-      "source": "Hacker News",
-      "date": "2026-12-27T21:19:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "DOS64SMP \u2013 x86-64 DOS Extender",
-          "publisher": "Hacker News",
-          "url": "https://github.com/TheWhiteAmbit/dos64smp"
         }
       ],
       "faculty_summary": "Comments"
