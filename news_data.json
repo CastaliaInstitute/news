@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:05:05.445110",
+  "generated_at": "2026-12-29T23:05:16.997932",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Hacker News",
-      "date": "2026-12-29T14:16:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Unauthorized exfiltration from a testing environment",
-          "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "description": "Comments",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "date": "2026-12-29T14:16:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
+          "publisher": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Europe's Electricity, Live",
       "description": "Comments",
       "url": "https://380kv.eu/",
@@ -86,6 +86,28 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "description": "Comments",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "date": "2026-12-29T17:06:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "publisher": "Hacker News",
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
       "description": "Comments",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
       "source": "Hacker News",
-      "date": "2026-12-29T17:06:32",
+      "date": "2026-12-29T03:36:59",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,20 +171,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "title": "A \u00a36 radar motion sensor that detects people through a closed door",
           "publisher": "Hacker News",
-          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+          "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "title": "Why is everyone making the same game?",
       "description": "Comments",
-      "url": "https://github.com/simeronAI/marlin",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
-      "date": "2026-12-29T15:45:09",
+      "date": "2026-12-29T22:09:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +193,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "title": "Why is everyone making the same game?",
           "publisher": "Hacker News",
-          "url": "https://github.com/simeronAI/marlin"
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "title": "EWM \u2013 Emacs Wayland Manager",
       "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "url": "https://codeberg.org/ezemtsov/ewm",
       "source": "Hacker News",
-      "date": "2026-12-29T16:30:26",
+      "date": "2026-12-29T05:16:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "title": "EWM \u2013 Emacs Wayland Manager",
           "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "5.4M Solar Panels",
-      "description": "Comments",
-      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "source": "Hacker News",
-      "date": "2026-12-29T20:13:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "5.4M Solar Panels",
-          "publisher": "Hacker News",
-          "url": "https://tech.marksblogg.com/american-solar-farms-v3.html"
+          "url": "https://codeberg.org/ezemtsov/ewm"
         }
       ],
       "faculty_summary": "Comments"
