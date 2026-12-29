@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:05:40.458692",
+  "generated_at": "2026-12-29T13:05:04.362536",
   "total_items": 10,
   "items": [
     {
@@ -117,6 +117,28 @@
     },
     {
       "type": "article",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "description": "Comments",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "date": "2026-12-29T11:12:53",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "publisher": "Hacker News",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The Mind of a DeepSeek Engineer",
       "description": "Comments",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
@@ -133,6 +155,28 @@
           "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "description": "Comments",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "source": "Hacker News",
+      "date": "2026-12-25T06:22:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+          "publisher": "Hacker News",
+          "url": "https://github.com/ReBIOS-Project/ReBIOS"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "What will enter the public domain in 2027?",
           "publisher": "Hacker News",
           "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "description": "Comments",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "Hacker News",
-      "date": "2026-12-29T11:12:53",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "publisher": "Hacker News",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Humane",
-      "description": "Comments",
-      "url": "https://www.yanirnulman.com/humane",
-      "source": "Hacker News",
-      "date": "2026-12-29T01:13:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Humane",
-          "publisher": "Hacker News",
-          "url": "https://www.yanirnulman.com/humane"
         }
       ],
       "faculty_summary": "Comments"
