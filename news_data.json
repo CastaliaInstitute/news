@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:05:56.768523",
+  "generated_at": "2026-12-29T16:05:31.099127",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,50 @@
     },
     {
       "type": "article",
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "description": "Comments",
+      "url": "https://kantiai.com/",
+      "source": "Hacker News",
+      "date": "2026-12-29T14:34:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+          "publisher": "Hacker News",
+          "url": "https://kantiai.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "description": "Comments",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "Hacker News",
+      "date": "2026-12-29T14:26:54",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
       "description": "Comments",
       "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
@@ -161,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "description": "Comments",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "url": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
-      "date": "2026-12-29T11:12:53",
+      "date": "2026-12-29T15:45:09",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -174,53 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
           "publisher": "Hacker News",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "OpenRouter for Uncensored Models",
-      "description": "Comments",
-      "url": "https://openuncensored.com",
-      "source": "Hacker News",
-      "date": "2026-12-29T01:30:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "OpenRouter for Uncensored Models",
-          "publisher": "Hacker News",
-          "url": "https://openuncensored.com"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "description": "Comments",
-      "url": "https://kantiai.com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T14:34:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-          "publisher": "Hacker News",
-          "url": "https://kantiai.com/"
+          "url": "https://github.com/simeronAI/marlin"
         }
       ],
       "faculty_summary": "Comments"
