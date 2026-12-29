@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:05:23.327501",
+  "generated_at": "2026-12-29T18:05:34.998726",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.022010598368722184,
+      "relevance_score": 0.022339350662090512,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -73,6 +73,28 @@
     },
     {
       "type": "article",
+      "title": "Europe's Electricity, Live",
+      "description": "Comments",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "date": "2026-12-29T16:56:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Europe's Electricity, Live",
+          "publisher": "Hacker News",
+          "url": "https://380kv.eu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "description": "Comments",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
@@ -89,6 +111,28 @@
           "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "publisher": "Hacker News",
           "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Building language models from scratch [video]",
+      "description": "Comments",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "Hacker News",
+      "date": "2026-12-29T16:30:26",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Building language models from scratch [video]",
+          "publisher": "Hacker News",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,28 +183,6 @@
     },
     {
       "type": "article",
-      "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
-      "description": "Comments",
-      "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
-      "source": "Hacker News",
-      "date": "2026-12-26T18:51:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
-          "publisher": "Hacker News",
-          "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
       "description": "Comments",
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Times the US military tried to shoot down the planet Venus",
+      "title": "I put a 2048 game in front of fake admin routes; bots play it",
       "description": "Comments",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
       "source": "Hacker News",
-      "date": "2026-12-29T10:54:19",
+      "date": "2026-12-29T17:03:22",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Times the US military tried to shoot down the planet Venus",
+          "title": "I put a 2048 game in front of fake admin routes; bots play it",
           "publisher": "Hacker News",
-          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
-      "description": "Comments",
-      "url": "https://github.com/everettjf/PocketNT",
-      "source": "Hacker News",
-      "date": "2026-12-27T03:17:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
-          "publisher": "Hacker News",
-          "url": "https://github.com/everettjf/PocketNT"
+          "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap"
         }
       ],
       "faculty_summary": "Comments"
