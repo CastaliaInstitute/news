@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:09:49.769825",
+  "generated_at": "2026-12-29T03:07:36.467251",
   "total_items": 10,
   "items": [
     {
@@ -51,28 +51,6 @@
     },
     {
       "type": "article",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "description": "Comments",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "source": "Hacker News",
-      "date": "2026-12-29T01:05:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Springer Nature websites offline for days after cyberattack",
-          "publisher": "Hacker News",
-          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "What will enter the public domain in 2027?",
       "description": "Comments",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
@@ -89,28 +67,6 @@
           "title": "What will enter the public domain in 2027?",
           "publisher": "Hacker News",
           "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Time to DeClaude",
-      "description": "Comments",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Time to DeClaude",
-          "publisher": "Hacker News",
-          "url": "https://de-claude.net/"
         }
       ],
       "faculty_summary": "Comments"
@@ -139,11 +95,11 @@
     },
     {
       "type": "article",
-      "title": "The Mind of a DeepSeek Engineer",
+      "title": "Time to DeClaude",
       "description": "Comments",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "url": "https://de-claude.net/",
       "source": "Hacker News",
-      "date": "2026-12-28T19:51:59",
+      "date": "2026-12-28T20:36:07",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -152,9 +108,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Mind of a DeepSeek Engineer",
+          "title": "Time to DeClaude",
           "publisher": "Hacker News",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+          "url": "https://de-claude.net/"
         }
       ],
       "faculty_summary": "Comments"
@@ -183,6 +139,50 @@
     },
     {
       "type": "article",
+      "title": "The Mind of a DeepSeek Engineer",
+      "description": "Comments",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:51:59",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Mind of a DeepSeek Engineer",
+          "publisher": "Hacker News",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Lockfree Programming: A Mental Model",
+      "description": "Comments",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "source": "Hacker News",
+      "date": "2026-12-27T02:22:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Lockfree Programming: A Mental Model",
+          "publisher": "Hacker News",
+          "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "description": "Comments",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "title": "DOS64SMP \u2013 x86-64 DOS Extender",
       "description": "Comments",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
       "source": "Hacker News",
-      "date": "2026-12-28T20:16:25",
+      "date": "2026-12-27T21:19:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "title": "DOS64SMP \u2013 x86-64 DOS Extender",
           "publisher": "Hacker News",
-          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+          "url": "https://github.com/TheWhiteAmbit/dos64smp"
         }
       ],
       "faculty_summary": "Comments"
