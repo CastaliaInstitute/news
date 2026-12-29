@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:05:31.099127",
+  "generated_at": "2026-12-29T17:05:23.327501",
   "total_items": 10,
   "items": [
     {
@@ -51,6 +51,28 @@
     },
     {
       "type": "article",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "description": "Comments",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "date": "2026-12-29T15:45:09",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "publisher": "Hacker News",
+          "url": "https://github.com/simeronAI/marlin"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "description": "Comments",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
@@ -67,28 +89,6 @@
           "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "publisher": "Hacker News",
           "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "description": "Comments",
-      "url": "https://github.com/constantterm/gln/tree/main",
-      "source": "Hacker News",
-      "date": "2026-12-29T13:22:29",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-          "publisher": "Hacker News",
-          "url": "https://github.com/constantterm/gln/tree/main"
         }
       ],
       "faculty_summary": "Comments"
@@ -117,6 +117,50 @@
     },
     {
       "type": "article",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "description": "Comments",
+      "url": "https://github.com/constantterm/gln",
+      "source": "Hacker News",
+      "date": "2026-12-29T11:58:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+          "publisher": "Hacker News",
+          "url": "https://github.com/constantterm/gln"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
+      "description": "Comments",
+      "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
+      "source": "Hacker News",
+      "date": "2026-12-26T18:51:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
+          "publisher": "Hacker News",
+          "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
       "description": "Comments",
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
@@ -139,29 +183,7 @@
     },
     {
       "type": "article",
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "description": "Comments",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "source": "Hacker News",
-      "date": "2026-12-26T17:03:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-          "publisher": "Hacker News",
-          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Those times the US military tried to shoot down the planet Venus",
+      "title": "Times the US military tried to shoot down the planet Venus",
       "description": "Comments",
       "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "source": "Hacker News",
@@ -174,7 +196,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Those times the US military tried to shoot down the planet Venus",
+          "title": "Times the US military tried to shoot down the planet Venus",
           "publisher": "Hacker News",
           "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
         }
@@ -183,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Removing a fraud prevention test from Claude",
+      "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
       "description": "Comments",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "url": "https://github.com/everettjf/PocketNT",
       "source": "Hacker News",
-      "date": "2026-12-29T01:18:53",
+      "date": "2026-12-27T03:17:23",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -196,31 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Removing a fraud prevention test from Claude",
+          "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
           "publisher": "Hacker News",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "description": "Comments",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "date": "2026-12-29T15:45:09",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "publisher": "Hacker News",
-          "url": "https://github.com/simeronAI/marlin"
+          "url": "https://github.com/everettjf/PocketNT"
         }
       ],
       "faculty_summary": "Comments"
