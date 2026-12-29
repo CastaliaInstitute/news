@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:05:21.300057",
+  "generated_at": "2026-12-29T00:08:48.039309",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.02338421953120975,
+      "relevance_score": 0.022125096513934506,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -117,11 +117,11 @@
     },
     {
       "type": "article",
-      "title": "What will enter the public domain in 2027?",
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
       "description": "Comments",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
       "source": "Hacker News",
-      "date": "2026-12-28T19:39:32",
+      "date": "2026-12-28T22:35:04",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +130,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What will enter the public domain in 2027?",
+          "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
           "publisher": "Hacker News",
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+          "url": "https://www.petervijeh.com/projects/cuba-strike"
         }
       ],
       "faculty_summary": "Comments"
@@ -155,6 +155,28 @@
           "title": "Claymation with Three.js",
           "publisher": "Hacker News",
           "url": "https://github.com/fournarin/claymation"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What will enter the public domain in 2027?",
+      "description": "Comments",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:39:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What will enter the public domain in 2027?",
+          "publisher": "Hacker News",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "description": "Comments",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:39:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-          "publisher": "Hacker News",
-          "url": "https://lamaterial.com/p/x2-six-flags-investigation"
         }
       ],
       "faculty_summary": "Comments"
