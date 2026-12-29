@@ -1,32 +1,7 @@
 {
-  "generated_at": "2026-12-29T18:05:34.998726",
+  "generated_at": "2026-12-29T19:04:36.743695",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "date": "2026-12-22T19:00:00",
-      "metadata": {
-        "feed_url": "https://openai.com/blog/rss.xml",
-        "author": "",
-        "source_excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-        "matched_keywords": [
-          "reasoning"
-        ]
-      },
-      "relevance_score": 0.022339350662090512,
-      "sources": [
-        {
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "publisher": "OpenAI",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates"
-        }
-      ],
-      "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
     {
       "type": "article",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
@@ -51,28 +26,6 @@
     },
     {
       "type": "article",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "description": "Comments",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "date": "2026-12-29T15:45:09",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "publisher": "Hacker News",
-          "url": "https://github.com/simeronAI/marlin"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Europe's Electricity, Live",
       "description": "Comments",
       "url": "https://380kv.eu/",
@@ -89,6 +42,28 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "description": "Comments",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "date": "2026-12-29T15:45:09",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "publisher": "Hacker News",
+          "url": "https://github.com/simeronAI/marlin"
         }
       ],
       "faculty_summary": "Comments"
@@ -133,6 +108,28 @@
           "title": "Building language models from scratch [video]",
           "publisher": "Hacker News",
           "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "description": "Comments",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "source": "Hacker News",
+      "date": "2026-12-29T17:38:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+          "publisher": "Hacker News",
+          "url": "https://github.com/kpdyer/dualcoll"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "I put a 2048 game in front of fake admin routes; bots play it",
+      "title": "Times the US military tried to shoot down the planet Venus",
       "description": "Comments",
-      "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "source": "Hacker News",
-      "date": "2026-12-29T17:03:22",
+      "date": "2026-12-29T10:54:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I put a 2048 game in front of fake admin routes; bots play it",
+          "title": "Times the US military tried to shoot down the planet Venus",
           "publisher": "Hacker News",
-          "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap"
+          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
         }
       ],
       "faculty_summary": "Comments"
