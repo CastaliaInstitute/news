@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:10:17.257118",
+  "generated_at": "2026-12-29T02:09:49.769825",
   "total_items": 10,
   "items": [
     {
@@ -17,7 +17,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.022125096513934506,
+      "relevance_score": 0.02208577272185447,
       "sources": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -26,116 +26,6 @@
         }
       ],
       "faculty_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "type": "article",
-      "title": "Time to DeClaude",
-      "description": "Comments",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:07",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Time to DeClaude",
-          "publisher": "Hacker News",
-          "url": "https://de-claude.net/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "description": "Comments",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:16:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "publisher": "Hacker News",
-          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Check if Claude's trojan ran on your device",
-      "description": "Comments",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:36:56",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Check if Claude's trojan ran on your device",
-          "publisher": "Hacker News",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "description": "Comments",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
-      "source": "Hacker News",
-      "date": "2026-12-28T22:35:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-          "publisher": "Hacker News",
-          "url": "https://www.petervijeh.com/projects/cuba-strike"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "description": "Comments",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "date": "2026-12-28T20:39:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fraude \u2013 Anthropic Wall of Shame",
-          "publisher": "Hacker News",
-          "url": "https://edison-land.github.io/fraude/?lang=en"
-        }
-      ],
-      "faculty_summary": "Comments"
     },
     {
       "type": "article",
@@ -161,6 +51,28 @@
     },
     {
       "type": "article",
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "description": "Comments",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "source": "Hacker News",
+      "date": "2026-12-29T01:05:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Springer Nature websites offline for days after cyberattack",
+          "publisher": "Hacker News",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "What will enter the public domain in 2027?",
       "description": "Comments",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
@@ -177,6 +89,28 @@
           "title": "What will enter the public domain in 2027?",
           "publisher": "Hacker News",
           "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Time to DeClaude",
+      "description": "Comments",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:36:07",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Time to DeClaude",
+          "publisher": "Hacker News",
+          "url": "https://de-claude.net/"
         }
       ],
       "faculty_summary": "Comments"
@@ -221,6 +155,72 @@
           "title": "The Mind of a DeepSeek Engineer",
           "publisher": "Hacker News",
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "description": "Comments",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Hacker News",
+      "date": "2026-12-28T22:13:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The recovery of the Morris Worm's original source code, after 38 years",
+          "publisher": "Hacker News",
+          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "description": "Comments",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:36:56",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "publisher": "Hacker News",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "description": "Comments",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:16:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
         }
       ],
       "faculty_summary": "Comments"
