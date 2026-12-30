@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-30T16:05:23.617317",
+  "generated_at": "2026-12-30T17:04:50.724013",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Ladybird is now available for Windows",
+      "description": "Comments",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "date": "2026-12-30T16:50:14",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ladybird is now available for Windows",
+          "publisher": "Hacker News",
+          "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -48,28 +70,6 @@
     },
     {
       "type": "article",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "source": "Hacker News",
-      "date": "2026-12-30T13:37:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-          "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Debunking the cats vs. snakes response time myth",
       "description": "Comments",
       "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
@@ -92,11 +92,11 @@
     },
     {
       "type": "article",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "description": "Comments",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
       "source": "Hacker News",
-      "date": "2026-12-29T20:01:30",
+      "date": "2026-12-30T13:37:33",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -105,9 +105,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
           "publisher": "Hacker News",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "description": "Comments",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "source": "Hacker News",
+      "date": "2026-12-30T15:06:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Who Gets the Moon's Radio Spectrum?",
+          "publisher": "Hacker News",
+          "url": "https://spectrum.ieee.org/moon-radio-spectrum"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "description": "Comments",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:01:30",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "publisher": "Hacker News",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
       "description": "Comments",
       "url": "https://github.com/xorvoid/sectorc",
@@ -158,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: Best short but information dense books?",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
       "source": "Hacker News",
-      "date": "2026-12-29T20:50:58",
+      "date": "2026-12-30T14:15:09",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,53 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: Best short but information dense books?",
+          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109767"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "source": "Hacker News",
-      "date": "2026-12-30T07:55:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A fast, formally verified, and trustworthy Wasm compiler",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.42643"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Beating Neural Nets with Code",
-      "description": "Comments",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "source": "Hacker News",
-      "date": "2026-12-30T06:35:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Beating Neural Nets with Code",
-          "publisher": "Hacker News",
-          "url": "https://trinkle23897.github.io/beating-neural-nets/"
+          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
         }
       ],
       "faculty_summary": "Comments"
