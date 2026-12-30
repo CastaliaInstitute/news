@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:06:47.227057",
+  "generated_at": "2026-12-30T07:05:50.950024",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Best short but information dense books?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Hacker News",
-      "date": "2026-12-29T20:50:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Best short but information dense books?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109767"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Ask HN: Best short but information dense books?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:50:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109767"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "description": "Comments",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -86,6 +86,28 @@
           "title": "Happy 17th Birthday to Krebsonsecurity.com",
           "publisher": "Hacker News",
           "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Beating Neural Nets with Code",
+      "description": "Comments",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "date": "2026-12-30T06:35:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Beating Neural Nets with Code",
+          "publisher": "Hacker News",
+          "url": "https://trinkle23897.github.io/beating-neural-nets/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "description": "Comments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "date": "2026-12-30T04:39:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "publisher": "Hacker News",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The next wave of software innovation will come from removing layers",
       "description": "Comments",
       "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
@@ -152,50 +196,6 @@
           "title": "The next wave of software innovation will come from removing layers",
           "publisher": "Hacker News",
           "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why is everyone making the same game?",
-      "description": "Comments",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News",
-      "date": "2026-12-29T22:09:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why is everyone making the same game?",
-          "publisher": "Hacker News",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "description": "Comments",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "source": "Hacker News",
-      "date": "2026-12-29T14:34:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "1700 rave tapes uploaded to the Internet Archive",
-          "publisher": "Hacker News",
-          "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
         }
       ],
       "faculty_summary": "Comments"
