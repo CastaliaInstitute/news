@@ -1,45 +1,7 @@
 {
-  "generated_at": "2026-12-30T11:05:12.158552",
+  "generated_at": "2026-12-30T12:05:21.913300",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: algorithms-learning/Alcyon-1-Instruct",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/algorithms-learning/Alcyon-1-Instruct",
-      "source": "Hugging Face",
-      "date": "2026-12-30T11:04:47.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "mamba",
-          "ssm",
-          "hybrid",
-          "instruct",
-          "sft",
-          "russian",
-          "text-generation",
-          "ru",
-          "dataset:MarkProMaster229/ru-reason-instruct-mix",
-          "base_model:algorithms-learning/Alcyon-1",
-          "base_model:finetune:algorithms-learning/Alcyon-1",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.2085364017771039,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: algorithms-learning/Alcyon-1-Instruct",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/algorithms-learning/Alcyon-1-Instruct"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -130,6 +92,28 @@
     },
     {
       "type": "article",
+      "title": "Ask HN: Best short but information dense books?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:50:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109767"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Beating Neural Nets with Code",
       "description": "Comments",
       "url": "https://trinkle23897.github.io/beating-neural-nets/",
@@ -152,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: Best short but information dense books?",
+      "title": "Ttf.wtf \u2013 Lying with Ligatures",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "url": "https://ttf.wtf/",
       "source": "Hacker News",
-      "date": "2026-12-29T20:50:58",
+      "date": "2026-12-27T13:18:52",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -165,9 +149,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: Best short but information dense books?",
+          "title": "Ttf.wtf \u2013 Lying with Ligatures",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109767"
+          "url": "https://ttf.wtf/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "description": "Comments",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T23:33:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "publisher": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Europe's Electricity, Live",
       "description": "Comments",
       "url": "https://380kv.eu/",
@@ -234,6 +196,28 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "description": "Comments",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "date": "2026-12-29T23:33:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "publisher": "Hacker News",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "faculty_summary": "Comments"
