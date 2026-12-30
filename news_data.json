@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:05:21.913300",
+  "generated_at": "2026-12-30T13:05:12.008879",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51090202"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "description": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "date": "2026-12-30T10:37:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Websites that closed for the holidays for security reasons",
-          "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "description": "Comments",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source": "Hacker News",
+      "date": "2026-12-30T10:37:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "publisher": "Hacker News",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "description": "Comments",
       "url": "https://arxiv.org/abs/2612.42643",
@@ -86,6 +86,28 @@
           "title": "A fast, formally verified, and trustworthy Wasm compiler",
           "publisher": "Hacker News",
           "url": "https://arxiv.org/abs/2612.42643"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Why is it so hard to buy things that work?",
+      "description": "Comments",
+      "url": "https://danluu.com/nothing-works/",
+      "source": "Hacker News",
+      "date": "2026-12-29T11:16:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why is it so hard to buy things that work?",
+          "publisher": "Hacker News",
+          "url": "https://danluu.com/nothing-works/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "description": "Comments",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T23:33:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "publisher": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "faculty_summary": "Comments"
