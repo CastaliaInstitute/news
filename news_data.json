@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:05:05.736646",
+  "generated_at": "2026-12-30T20:05:11.053893",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-      "description": "Comments",
-      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "source": "Hacker News",
-      "date": "2026-12-30T17:52:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-          "publisher": "Hacker News",
-          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,7 +48,7 @@
     },
     {
       "type": "article",
-      "title": "Embracing USB-C",
+      "title": "Down the USB-C rabbit hole",
       "description": "Comments",
       "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
@@ -83,7 +61,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Embracing USB-C",
+          "title": "Down the USB-C rabbit hole",
           "publisher": "Hacker News",
           "url": "https://chuck.is/usb-c/"
         }
@@ -136,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
       "description": "Comments",
-      "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News",
-      "date": "2026-12-30T17:47:11",
+      "date": "2026-12-30T18:09:34",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,16 +127,16 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+          "title": "SpaceX covertly used Anthropic AI to train Grok",
           "publisher": "Hacker News",
-          "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/"
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "title": "A list of websites that are closed for the holidays",
       "description": "Comments",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "Hacker News",
@@ -171,7 +149,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "title": "A list of websites that are closed for the holidays",
           "publisher": "Hacker News",
           "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
         }
@@ -218,6 +196,28 @@
           "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
           "publisher": "Hacker News",
           "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "description": "Comments",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "source": "Hacker News",
+      "date": "2026-12-30T17:30:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Withings' reverses banning GrapheneOS after pressure",
+          "publisher": "Hacker News",
+          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
         }
       ],
       "faculty_summary": "Comments"
