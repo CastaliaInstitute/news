@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:05:16.997932",
+  "generated_at": "2026-12-30T00:08:52.606306",
   "total_items": 10,
   "items": [
     {
@@ -42,6 +42,50 @@
           "title": "Ask HN: Best short but information dense books?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51109767"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Why is everyone making the same game?",
+      "description": "Comments",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "source": "Hacker News",
+      "date": "2026-12-29T22:09:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why is everyone making the same game?",
+          "publisher": "Hacker News",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "description": "Comments",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "date": "2026-12-29T23:33:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "publisher": "Hacker News",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "title": "String operations are evil",
       "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "url": "https://boppreh.com/strings",
       "source": "Hacker News",
-      "date": "2026-12-29T19:14:09",
+      "date": "2026-12-29T21:29:12",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "We have forgotten that privacy is a means, not a goal [video]",
+          "title": "String operations are evil",
           "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+          "url": "https://boppreh.com/strings"
         }
       ],
       "faculty_summary": "Comments"
@@ -174,50 +218,6 @@
           "title": "A \u00a36 radar motion sensor that detects people through a closed door",
           "publisher": "Hacker News",
           "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why is everyone making the same game?",
-      "description": "Comments",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News",
-      "date": "2026-12-29T22:09:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why is everyone making the same game?",
-          "publisher": "Hacker News",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "EWM \u2013 Emacs Wayland Manager",
-      "description": "Comments",
-      "url": "https://codeberg.org/ezemtsov/ewm",
-      "source": "Hacker News",
-      "date": "2026-12-29T05:16:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "EWM \u2013 Emacs Wayland Manager",
-          "publisher": "Hacker News",
-          "url": "https://codeberg.org/ezemtsov/ewm"
         }
       ],
       "faculty_summary": "Comments"
