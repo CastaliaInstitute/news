@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-30T20:05:11.053893",
+  "generated_at": "2026-12-30T21:05:20.621533",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "RSS is the best social media network/platform/protocol",
+      "description": "Comments",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "source": "Hacker News",
+      "date": "2026-12-30T20:12:23",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.06093784469479582,
+      "sources": [
+        {
+          "title": "RSS is the best social media network/platform/protocol",
+          "publisher": "Hacker News",
+          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "Ladybird is now available for Windows",
@@ -42,28 +64,6 @@
           "title": "How LLMs work, an intuitive and visual guide",
           "publisher": "Hacker News",
           "url": "https://www.jonathanlhuang.com/llms/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Down the USB-C rabbit hole",
-      "description": "Comments",
-      "url": "https://chuck.is/usb-c/",
-      "source": "Hacker News",
-      "date": "2026-12-30T17:21:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Down the USB-C rabbit hole",
-          "publisher": "Hacker News",
-          "url": "https://chuck.is/usb-c/"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,6 +114,50 @@
     },
     {
       "type": "article",
+      "title": "Hollowing out the entirety of society and economy",
+      "description": "Comments",
+      "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
+      "source": "Hacker News",
+      "date": "2026-12-30T18:10:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Hollowing out the entirety of society and economy",
+          "publisher": "Hacker News",
+          "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Down the USB-C rabbit hole",
+      "description": "Comments",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "date": "2026-12-30T17:21:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Down the USB-C rabbit hole",
+          "publisher": "Hacker News",
+          "url": "https://chuck.is/usb-c/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "SpaceX covertly used Anthropic AI to train Grok",
       "description": "Comments",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -136,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "A list of websites that are closed for the holidays",
+      "title": "Past Imperfect: The art of telling the full story",
       "description": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
       "source": "Hacker News",
-      "date": "2026-12-30T10:37:45",
+      "date": "2026-12-30T19:22:42",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,20 +193,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A list of websites that are closed for the holidays",
+          "title": "Past Imperfect: The art of telling the full story",
           "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+          "url": "https://yalereview.org/article/yiyun-li-past-imperfect"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "title": "My Dinner with Rasputin (1924)",
       "description": "Comments",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
       "source": "Hacker News",
-      "date": "2026-12-27T17:39:29",
+      "date": "2026-12-30T19:16:23",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,53 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "ARMing Java: digging into an obscure hardware JVM",
+          "title": "My Dinner with Rasputin (1924)",
           "publisher": "Hacker News",
-          "url": "https://fractalfir.github.io/generated_html/jazelle.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "source": "Hacker News",
-      "date": "2026-12-30T13:37:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-          "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "description": "Comments",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "source": "Hacker News",
-      "date": "2026-12-30T17:30:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Withings' reverses banning GrapheneOS after pressure",
-          "publisher": "Hacker News",
-          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
+          "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
         }
       ],
       "faculty_summary": "Comments"
