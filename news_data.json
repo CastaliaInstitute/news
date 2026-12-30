@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:04:50.724013",
+  "generated_at": "2026-12-30T18:05:07.814040",
   "total_items": 10,
   "items": [
     {
@@ -20,6 +20,50 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "description": "Comments",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "date": "2026-12-30T16:38:29",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "How LLMs work, an intuitive and visual guide",
+          "publisher": "Hacker News",
+          "url": "https://www.jonathanlhuang.com/llms/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Embracing USB-C",
+      "description": "Comments",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "date": "2026-12-30T17:21:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Embracing USB-C",
+          "publisher": "Hacker News",
+          "url": "https://chuck.is/usb-c/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,28 +114,6 @@
     },
     {
       "type": "article",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "description": "Comments",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "source": "Hacker News",
-      "date": "2026-12-30T14:28:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Debunking the cats vs. snakes response time myth",
-          "publisher": "Hacker News",
-          "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "description": "Comments",
       "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
@@ -114,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "Who Gets the Moon's Radio Spectrum?",
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "description": "Comments",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
-      "date": "2026-12-30T15:06:49",
+      "date": "2026-12-30T16:34:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,53 +149,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Who Gets the Moon's Radio Spectrum?",
+          "title": "Shrooms.md \u2013 recreational drugs for your agent",
           "publisher": "Hacker News",
-          "url": "https://spectrum.ieee.org/moon-radio-spectrum"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "source": "Hacker News",
-      "date": "2026-12-27T20:21:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "description": "Comments",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "Hacker News",
-      "date": "2026-12-29T20:01:30",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A 26-year-old glibc bug that gives you root without a password",
-          "publisher": "Hacker News",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+          "url": "https://github.com/xraymemory/shrooms.md"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "'I'd like to speak to a human.' In California, that will soon be a right",
           "publisher": "Hacker News",
           "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "description": "Comments",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "source": "Hacker News",
+      "date": "2026-12-27T20:21:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+          "publisher": "Hacker News",
+          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
         }
       ],
       "faculty_summary": "Comments"
