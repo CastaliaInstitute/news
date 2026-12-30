@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:05:08.715031",
+  "generated_at": "2026-12-30T23:04:28.509137",
   "total_items": 10,
   "items": [
     {
@@ -48,6 +48,50 @@
     },
     {
       "type": "article",
+      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "description": "Comments",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "date": "2026-12-30T22:47:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+          "publisher": "Hacker News",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "description": "Comments",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "Hacker News",
+      "date": "2026-12-30T21:55:29",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cryptography's Main-Character-Syndrome Problem",
+          "publisher": "Hacker News",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "How LLMs work, an intuitive and visual guide",
       "description": "Comments",
       "url": "https://www.jonathanlhuang.com/llms/",
@@ -64,72 +108,6 @@
           "title": "How LLMs work, an intuitive and visual guide",
           "publisher": "Hacker News",
           "url": "https://www.jonathanlhuang.com/llms/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "source": "Hacker News",
-      "date": "2026-12-28T16:44:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51090202"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
-      "description": "Comments",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "source": "Hacker News",
-      "date": "2026-12-30T16:34:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Shrooms.md \u2013 recreational drugs for your agent",
-          "publisher": "Hacker News",
-          "url": "https://github.com/xraymemory/shrooms.md"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "description": "Comments",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "source": "Hacker News",
-      "date": "2026-12-30T19:38:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-          "publisher": "Hacker News",
-          "url": "https://massr.net/maths/two-synthetic-rh/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "My Dinner with Rasputin (1924)",
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "description": "Comments",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News",
-      "date": "2026-12-30T19:16:23",
+      "date": "2026-12-30T22:09:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +149,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "My Dinner with Rasputin (1924)",
+          "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
           "publisher": "Hacker News",
-          "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
+          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Nobody asked for this AI future",
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "description": "Comments",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
-      "date": "2026-12-30T20:14:05",
+      "date": "2026-12-30T16:34:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +171,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Nobody asked for this AI future",
+          "title": "Shrooms.md \u2013 recreational drugs for your agent",
           "publisher": "Hacker News",
-          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+          "url": "https://github.com/xraymemory/shrooms.md"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Terminal Graphics Kit",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
       "description": "Comments",
-      "url": "https://www.tgk.dev/",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
       "source": "Hacker News",
-      "date": "2026-12-30T19:51:05",
+      "date": "2026-12-30T22:10:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Terminal Graphics Kit",
+          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
           "publisher": "Hacker News",
-          "url": "https://www.tgk.dev/"
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "description": "Comments",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "source": "Hacker News",
+      "date": "2026-12-30T19:38:51",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+          "publisher": "Hacker News",
+          "url": "https://massr.net/maths/two-synthetic-rh/"
         }
       ],
       "faculty_summary": "Comments"
