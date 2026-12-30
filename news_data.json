@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:05:32.732571",
+  "generated_at": "2026-12-30T04:05:44.936937",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "description": "Comments",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T23:33:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "publisher": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "description": "Comments",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "date": "2026-12-29T23:33:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "publisher": "Hacker News",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Unauthorized exfiltration from a testing environment",
       "description": "Comments",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
@@ -86,50 +86,6 @@
           "title": "Unauthorized exfiltration from a testing environment",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "ChatGPT is not your friend",
-      "description": "Comments",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T01:09:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "ChatGPT is not your friend",
-          "publisher": "Hacker News",
-          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Europe's Electricity, Live",
-      "description": "Comments",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News",
-      "date": "2026-12-29T16:56:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Europe's Electricity, Live",
-          "publisher": "Hacker News",
-          "url": "https://380kv.eu/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "title": "Europe's Electricity, Live",
       "description": "Comments",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "url": "https://380kv.eu/",
       "source": "Hacker News",
-      "date": "2026-12-30T02:47:06",
+      "date": "2026-12-29T16:56:17",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+          "url": "https://380kv.eu/"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +174,50 @@
           "title": "The next wave of software innovation will come from removing layers",
           "publisher": "Hacker News",
           "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "description": "Comments",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "Hacker News",
+      "date": "2026-12-30T02:47:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "publisher": "Hacker News",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+      "description": "Comments",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "source": "Hacker News",
+      "date": "2026-12-29T03:36:59",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+          "publisher": "Hacker News",
+          "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
         }
       ],
       "faculty_summary": "Comments"
