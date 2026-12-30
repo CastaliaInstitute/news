@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:05:07.814040",
+  "generated_at": "2026-12-30T19:05:05.736646",
   "total_items": 10,
   "items": [
     {
@@ -20,6 +20,28 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "description": "Comments",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "source": "Hacker News",
+      "date": "2026-12-30T17:52:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+          "publisher": "Hacker News",
+          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,50 +114,6 @@
     },
     {
       "type": "article",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "description": "Comments",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "date": "2026-12-30T10:37:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Websites that closed for the holidays for security reasons",
-          "publisher": "Hacker News",
-          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "source": "Hacker News",
-      "date": "2026-12-30T13:37:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-          "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "description": "Comments",
       "url": "https://github.com/xraymemory/shrooms.md",
@@ -158,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
       "description": "Comments",
-      "url": "https://github.com/xorvoid/sectorc",
+      "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
       "source": "Hacker News",
-      "date": "2026-12-29T14:48:19",
+      "date": "2026-12-30T17:47:11",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +149,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+          "title": "Software Isn't Having a Comeback. Cybersecurity Is",
           "publisher": "Hacker News",
-          "url": "https://github.com/xorvoid/sectorc"
+          "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
       "description": "Comments",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "Hacker News",
-      "date": "2026-12-30T14:15:09",
+      "date": "2026-12-30T10:37:45",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +171,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
           "publisher": "Hacker News",
-          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
       "description": "Comments",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
       "source": "Hacker News",
-      "date": "2026-12-27T20:21:44",
+      "date": "2026-12-27T17:39:29",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+          "title": "ARMing Java: digging into an obscure hardware JVM",
           "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
+          "url": "https://fractalfir.github.io/generated_html/jazelle.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "description": "Comments",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "source": "Hacker News",
+      "date": "2026-12-30T13:37:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+          "publisher": "Hacker News",
+          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
         }
       ],
       "faculty_summary": "Comments"
