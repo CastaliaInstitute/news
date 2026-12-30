@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:05:56.119291",
+  "generated_at": "2026-12-30T03:05:32.732571",
   "total_items": 10,
   "items": [
     {
@@ -158,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "description": "Comments",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "Hacker News",
+      "date": "2026-12-30T02:47:06",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "publisher": "Hacker News",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Why is everyone making the same game?",
       "description": "Comments",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
@@ -174,28 +196,6 @@
           "title": "Why is everyone making the same game?",
           "publisher": "Hacker News",
           "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
-      "description": "Comments",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "source": "Hacker News",
-      "date": "2026-12-29T03:36:59",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A \u00a36 radar motion sensor that detects people through a closed door",
-          "publisher": "Hacker News",
-          "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
         }
       ],
       "faculty_summary": "Comments"
