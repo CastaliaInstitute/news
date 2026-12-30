@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:04:59.125324",
+  "generated_at": "2026-12-30T15:05:24.251343",
   "total_items": 10,
   "items": [
     {
@@ -48,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "description": "Comments",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "source": "Hacker News",
+      "date": "2026-12-30T13:37:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+          "publisher": "Hacker News",
+          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "description": "Comments",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
@@ -70,11 +92,11 @@
     },
     {
       "type": "article",
-      "title": "Why is it so hard to buy things that work? (2022)",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
       "description": "Comments",
-      "url": "https://danluu.com/nothing-works/",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
       "source": "Hacker News",
-      "date": "2026-12-29T11:16:11",
+      "date": "2026-12-27T20:21:44",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,9 +105,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why is it so hard to buy things that work? (2022)",
+          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
           "publisher": "Hacker News",
-          "url": "https://danluu.com/nothing-works/"
+          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: Best short but information dense books?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:50:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109767"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Ask HN: Best short but information dense books?",
+      "title": "Debunking the cats vs. snakes response time myth",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
       "source": "Hacker News",
-      "date": "2026-12-29T20:50:58",
+      "date": "2026-12-30T14:28:52",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +171,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Ask HN: Best short but information dense books?",
+          "title": "Debunking the cats vs. snakes response time myth",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109767"
+          "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
         }
       ],
       "faculty_summary": "Comments"
@@ -174,50 +218,6 @@
           "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "publisher": "Hacker News",
           "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Europe's Electricity, Live",
-      "description": "Comments",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News",
-      "date": "2026-12-29T16:56:17",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Europe's Electricity, Live",
-          "publisher": "Hacker News",
-          "url": "https://380kv.eu/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "description": "Comments",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T23:33:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "publisher": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "faculty_summary": "Comments"
