@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:05:44.936937",
+  "generated_at": "2026-12-30T05:05:46.113076",
   "total_items": 10,
   "items": [
     {
@@ -20,6 +20,28 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "I Can't Afford to Quit Facebook",
+      "description": "Comments",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "source": "Hacker News",
+      "date": "2026-12-30T04:23:57",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "I Can't Afford to Quit Facebook",
+          "publisher": "Hacker News",
+          "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/"
         }
       ],
       "faculty_summary": "Comments"
@@ -48,28 +70,6 @@
     },
     {
       "type": "article",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "description": "Comments",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "date": "2026-12-29T23:33:38",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "publisher": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Unauthorized exfiltration from a testing environment",
       "description": "Comments",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
@@ -86,6 +86,28 @@
           "title": "Unauthorized exfiltration from a testing environment",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "description": "Comments",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "date": "2026-12-29T23:33:38",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "publisher": "Hacker News",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "Why is everyone making the same game?",
-      "description": "Comments",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News",
-      "date": "2026-12-29T22:09:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why is everyone making the same game?",
-          "publisher": "Hacker News",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The next wave of software innovation will come from removing layers",
       "description": "Comments",
       "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
@@ -180,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "title": "Why is everyone making the same game?",
       "description": "Comments",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
-      "date": "2026-12-30T02:47:06",
+      "date": "2026-12-29T22:09:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title": "Why is everyone making the same game?",
           "publisher": "Hacker News",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
         }
       ],
       "faculty_summary": "Comments"
