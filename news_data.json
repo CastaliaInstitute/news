@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-30T10:05:36.383896",
+  "generated_at": "2026-12-30T11:05:12.158552",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: algorithms-learning/Alcyon-1-Instruct",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/algorithms-learning/Alcyon-1-Instruct",
+      "source": "Hugging Face",
+      "date": "2026-12-30T11:04:47.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "mamba",
+          "ssm",
+          "hybrid",
+          "instruct",
+          "sft",
+          "russian",
+          "text-generation",
+          "ru",
+          "dataset:MarkProMaster229/ru-reason-instruct-mix",
+          "base_model:algorithms-learning/Alcyon-1",
+          "base_model:finetune:algorithms-learning/Alcyon-1",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.2085364017771039,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: algorithms-learning/Alcyon-1-Instruct",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/algorithms-learning/Alcyon-1-Instruct"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -26,6 +64,28 @@
     },
     {
       "type": "article",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "description": "Comments",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source": "Hacker News",
+      "date": "2026-12-30T10:37:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "publisher": "Hacker News",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "description": "Comments",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
@@ -42,28 +102,6 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Surging electricity investment is transforming life in the global south",
-      "description": "Comments",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "source": "Hacker News",
-      "date": "2026-12-30T07:44:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Surging electricity investment is transforming life in the global south",
-          "publisher": "Hacker News",
-          "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +234,6 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "description": "Comments",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "source": "Hacker News",
-      "date": "2026-12-29T17:06:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-          "publisher": "Hacker News",
-          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
         }
       ],
       "faculty_summary": "Comments"
