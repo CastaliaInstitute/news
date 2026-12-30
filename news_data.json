@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:05:46.113076",
+  "generated_at": "2026-12-30T06:06:47.227057",
   "total_items": 10,
   "items": [
     {
@@ -20,28 +20,6 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I Can't Afford to Quit Facebook",
-      "description": "Comments",
-      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
-      "source": "Hacker News",
-      "date": "2026-12-30T04:23:57",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I Can't Afford to Quit Facebook",
-          "publisher": "Hacker News",
-          "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,11 +48,11 @@
     },
     {
       "type": "article",
-      "title": "Unauthorized exfiltration from a testing environment",
+      "title": "France's National Assembly website defaced",
       "description": "Comments",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "url": "https://www.assemblee-nationale.fr/",
       "source": "Hacker News",
-      "date": "2026-12-29T14:16:35",
+      "date": "2026-12-30T04:01:11",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,9 +61,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Unauthorized exfiltration from a testing environment",
+          "title": "France's National Assembly website defaced",
           "publisher": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          "url": "https://www.assemblee-nationale.fr/"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "description": "Comments",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "source": "Hacker News",
-      "date": "2026-12-29T17:06:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-          "publisher": "Hacker News",
-          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Europe's Electricity, Live",
       "description": "Comments",
       "url": "https://380kv.eu/",
@@ -152,6 +108,28 @@
           "title": "Europe's Electricity, Live",
           "publisher": "Hacker News",
           "url": "https://380kv.eu/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "description": "Comments",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "date": "2026-12-29T17:06:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "publisher": "Hacker News",
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
       "description": "Comments",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
       "source": "Hacker News",
-      "date": "2026-12-29T03:36:59",
+      "date": "2026-12-29T14:34:50",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+          "title": "1700 rave tapes uploaded to the Internet Archive",
           "publisher": "Hacker News",
-          "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+          "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "description": "Comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:17:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "publisher": "Hacker News",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
         }
       ],
       "faculty_summary": "Comments"
