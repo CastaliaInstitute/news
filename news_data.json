@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T21:05:20.621533",
+  "generated_at": "2026-12-30T22:05:08.715031",
   "total_items": 10,
   "items": [
     {
       "type": "article",
-      "title": "RSS is the best social media network/platform/protocol",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
       "description": "Comments",
       "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "source": "Hacker News",
@@ -17,7 +17,7 @@
       "relevance_score": 0.06093784469479582,
       "sources": [
         {
-          "title": "RSS is the best social media network/platform/protocol",
+          "title": "RSS is the best social media network/platform/protocol, here's why",
           "publisher": "Hacker News",
           "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
         }
@@ -114,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Hollowing out the entirety of society and economy",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
       "description": "Comments",
-      "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
       "source": "Hacker News",
-      "date": "2026-12-30T18:10:57",
+      "date": "2026-12-30T19:38:51",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Hollowing out the entirety of society and economy",
+          "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
           "publisher": "Hacker News",
-          "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/"
+          "url": "https://massr.net/maths/two-synthetic-rh/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,50 +158,6 @@
     },
     {
       "type": "article",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "description": "Comments",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T18:09:34",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "SpaceX covertly used Anthropic AI to train Grok",
-          "publisher": "Hacker News",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Past Imperfect: The art of telling the full story",
-      "description": "Comments",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "source": "Hacker News",
-      "date": "2026-12-30T19:22:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Past Imperfect: The art of telling the full story",
-          "publisher": "Hacker News",
-          "url": "https://yalereview.org/article/yiyun-li-past-imperfect"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "My Dinner with Rasputin (1924)",
       "description": "Comments",
       "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
@@ -218,6 +174,50 @@
           "title": "My Dinner with Rasputin (1924)",
           "publisher": "Hacker News",
           "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Nobody asked for this AI future",
+      "description": "Comments",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "Hacker News",
+      "date": "2026-12-30T20:14:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Nobody asked for this AI future",
+          "publisher": "Hacker News",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Terminal Graphics Kit",
+      "description": "Comments",
+      "url": "https://www.tgk.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-30T19:51:05",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Terminal Graphics Kit",
+          "publisher": "Hacker News",
+          "url": "https://www.tgk.dev/"
         }
       ],
       "faculty_summary": "Comments"
