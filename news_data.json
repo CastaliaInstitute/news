@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:05:50.950024",
+  "generated_at": "2026-12-30T08:06:08.510923",
   "total_items": 10,
   "items": [
     {
@@ -26,11 +26,11 @@
     },
     {
       "type": "article",
-      "title": "France's National Assembly website defaced",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "description": "Comments",
-      "url": "https://www.assemblee-nationale.fr/",
+      "url": "https://news.ycombinator.com/item?id=51090202",
       "source": "Hacker News",
-      "date": "2026-12-30T04:01:11",
+      "date": "2026-12-28T16:44:20",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -39,9 +39,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "France's National Assembly website defaced",
+          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
           "publisher": "Hacker News",
-          "url": "https://www.assemblee-nationale.fr/"
+          "url": "https://news.ycombinator.com/item?id=51090202"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +70,28 @@
     },
     {
       "type": "article",
+      "title": "Beating Neural Nets with Code",
+      "description": "Comments",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "date": "2026-12-30T06:35:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Beating Neural Nets with Code",
+          "publisher": "Hacker News",
+          "url": "https://trinkle23897.github.io/beating-neural-nets/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "description": "Comments",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -92,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Beating Neural Nets with Code",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "description": "Comments",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "Hacker News",
-      "date": "2026-12-30T06:35:19",
+      "date": "2026-12-30T04:39:27",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -105,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Beating Neural Nets with Code",
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "publisher": "Hacker News",
-          "url": "https://trinkle23897.github.io/beating-neural-nets/"
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "description": "Comments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "date": "2026-12-30T04:39:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The next wave of software innovation will come from removing layers",
       "description": "Comments",
       "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "title": "The Usefulness of Useless Knowledge",
       "description": "Comments",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
       "source": "Hacker News",
-      "date": "2026-12-29T20:17:47",
+      "date": "2026-12-28T17:44:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "title": "The Usefulness of Useless Knowledge",
           "publisher": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+          "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge"
         }
       ],
       "faculty_summary": "Comments"
