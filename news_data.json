@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:08:52.606306",
+  "generated_at": "2026-12-30T01:05:27.418597",
   "total_items": 10,
   "items": [
     {
@@ -20,50 +20,6 @@
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "publisher": "Hacker News",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: Best short but information dense books?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Hacker News",
-      "date": "2026-12-29T20:50:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: Best short but information dense books?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109767"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why is everyone making the same game?",
-      "description": "Comments",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News",
-      "date": "2026-12-29T22:09:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why is everyone making the same game?",
-          "publisher": "Hacker News",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "Ask HN: Best short but information dense books?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "date": "2026-12-29T20:50:58",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109767"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Unauthorized exfiltration from a testing environment",
       "description": "Comments",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
@@ -108,6 +86,28 @@
           "title": "Unauthorized exfiltration from a testing environment",
           "publisher": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Why is everyone making the same game?",
+      "description": "Comments",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "source": "Hacker News",
+      "date": "2026-12-29T22:09:08",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why is everyone making the same game?",
+          "publisher": "Hacker News",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "Building a joyful and extensive font-testing machine",
+      "description": "Comments",
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "source": "Hacker News",
+      "date": "2026-12-29T07:39:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Building a joyful and extensive font-testing machine",
+          "publisher": "Hacker News",
+          "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "description": "Comments",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
@@ -174,28 +196,6 @@
           "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
           "publisher": "Hacker News",
           "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "String operations are evil",
-      "description": "Comments",
-      "url": "https://boppreh.com/strings",
-      "source": "Hacker News",
-      "date": "2026-12-29T21:29:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "String operations are evil",
-          "publisher": "Hacker News",
-          "url": "https://boppreh.com/strings"
         }
       ],
       "faculty_summary": "Comments"
