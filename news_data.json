@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:05:24.251343",
+  "generated_at": "2026-12-30T16:05:23.617317",
   "total_items": 10,
   "items": [
     {
@@ -70,6 +70,28 @@
     },
     {
       "type": "article",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "description": "Comments",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "source": "Hacker News",
+      "date": "2026-12-30T14:28:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Debunking the cats vs. snakes response time myth",
+          "publisher": "Hacker News",
+          "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "description": "Comments",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
@@ -108,6 +130,28 @@
           "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
           "publisher": "Hacker News",
           "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "description": "Comments",
+      "url": "https://github.com/xorvoid/sectorc",
+      "source": "Hacker News",
+      "date": "2026-12-29T14:48:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+          "publisher": "Hacker News",
+          "url": "https://github.com/xorvoid/sectorc"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,28 +202,6 @@
     },
     {
       "type": "article",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "description": "Comments",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "source": "Hacker News",
-      "date": "2026-12-30T14:28:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Debunking the cats vs. snakes response time myth",
-          "publisher": "Hacker News",
-          "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Beating Neural Nets with Code",
       "description": "Comments",
       "url": "https://trinkle23897.github.io/beating-neural-nets/",
@@ -196,28 +218,6 @@
           "title": "Beating Neural Nets with Code",
           "publisher": "Hacker News",
           "url": "https://trinkle23897.github.io/beating-neural-nets/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "description": "Comments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "date": "2026-12-30T04:39:27",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
         }
       ],
       "faculty_summary": "Comments"
