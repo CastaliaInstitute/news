@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:05:01.753644",
+  "generated_at": "2026-12-31T14:04:53.249907",
   "total_items": 10,
   "items": [
     {
@@ -48,11 +48,11 @@
     },
     {
       "type": "article",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title": "4chan has now banned real pornography site-wide",
       "description": "Comments",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "url": "https://news.ycombinator.com/item?id=51131916",
       "source": "Hacker News",
-      "date": "2026-12-31T07:49:12",
+      "date": "2026-12-31T12:31:39",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -61,9 +61,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "title": "4chan has now banned real pornography site-wide",
           "publisher": "Hacker News",
-          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+          "url": "https://news.ycombinator.com/item?id=51131916"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,6 +92,50 @@
     },
     {
       "type": "article",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "description": "Comments",
+      "url": "https://ghuntley.com/quine/",
+      "source": "Hacker News",
+      "date": "2026-12-31T13:55:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "9,502 programming languages in one self-reproducing loop",
+          "publisher": "Hacker News",
+          "url": "https://ghuntley.com/quine/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "description": "Comments",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "Hacker News",
+      "date": "2026-12-31T07:49:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "publisher": "Hacker News",
+          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Cryptographic Algorithm Transitions",
       "description": "Comments",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
@@ -108,50 +152,6 @@
           "title": "Cryptographic Algorithm Transitions",
           "publisher": "Hacker News",
           "url": "https://csrc.nist.gov/projects/crypto-transitions"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "ARTEX attacks and how to stop them",
-      "description": "Comments",
-      "url": "https://stopartex.com/ttps",
-      "source": "Hacker News",
-      "date": "2026-12-31T09:42:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "ARTEX attacks and how to stop them",
-          "publisher": "Hacker News",
-          "url": "https://stopartex.com/ttps"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "description": "Comments",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "Hacker News",
-      "date": "2026-12-31T09:16:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "publisher": "Hacker News",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "ARTEX attacks and how to stop them",
+      "description": "Comments",
+      "url": "https://stopartex.com/ttps",
+      "source": "Hacker News",
+      "date": "2026-12-31T09:42:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ARTEX attacks and how to stop them",
+          "publisher": "Hacker News",
+          "url": "https://stopartex.com/ttps"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "description": "Comments",
       "url": "https://github.com/sunmodza/picgrep",
@@ -196,28 +218,6 @@
           "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
           "publisher": "Hacker News",
           "url": "https://github.com/sunmodza/picgrep"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "description": "Comments",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "source": "Hacker News",
-      "date": "2026-12-31T11:11:00",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "I just stole $960 from the lemmy.1095.me spambots",
-          "publisher": "Hacker News",
-          "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636"
         }
       ],
       "faculty_summary": "Comments"
