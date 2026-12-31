@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-30T23:04:28.509137",
+  "generated_at": "2026-12-31T00:08:43.443104",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: Apostate-Research/Apostate-Free-4B-LoRA",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/Apostate-Research/Apostate-Free-4B-LoRA",
+      "source": "Hugging Face",
+      "date": "2026-12-31T00:08:17.000Z",
+      "metadata": {
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "peft",
+          "safetensors",
+          "lora",
+          "abliteration",
+          "local",
+          "over-refusal",
+          "reproducibility",
+          "text-generation",
+          "en",
+          "zh",
+          "arxiv:2406.11717",
+          "base_model:Qwen/Qwen3-4B-Instruct-2507",
+          "base_model:adapter:Qwen/Qwen3-4B-Instruct-2507",
+          "license:apache-2.0",
+          "region:us"
+        ]
+      },
+      "relevance_score": 0.07892169476453535,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: Apostate-Research/Apostate-Free-4B-LoRA",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/Apostate-Research/Apostate-Free-4B-LoRA"
+        }
+      ],
+      "faculty_summary": "Downloads: 0 | Likes: 0"
+    },
     {
       "type": "article",
       "title": "RSS is the best social media network/platform/protocol, here's why",
@@ -14,34 +52,12 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.06093784469479582,
+      "relevance_score": 0.06124860951245384,
       "sources": [
         {
           "title": "RSS is the best social media network/platform/protocol, here's why",
           "publisher": "Hacker News",
           "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ladybird is now available for Windows",
-      "description": "Comments",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News",
-      "date": "2026-12-30T16:50:14",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ladybird is now available for Windows",
-          "publisher": "Hacker News",
-          "url": "https://ladybird.org/posts/windows-alpha/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,11 +86,11 @@
     },
     {
       "type": "article",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "title": "Ladybird is now available for Windows",
       "description": "Comments",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
-      "date": "2026-12-30T21:55:29",
+      "date": "2026-12-30T16:50:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,9 +99,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cryptography's Main-Character-Syndrome Problem",
+          "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
-          "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+          "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News",
+      "date": "2026-12-30T22:34:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.40127"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,11 +152,11 @@
     },
     {
       "type": "article",
-      "title": "Down the USB-C rabbit hole",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
       "description": "Comments",
-      "url": "https://chuck.is/usb-c/",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
       "source": "Hacker News",
-      "date": "2026-12-30T17:21:28",
+      "date": "2026-12-30T21:55:29",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +165,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Down the USB-C rabbit hole",
+          "title": "Cryptography's Main-Character-Syndrome Problem",
           "publisher": "Hacker News",
-          "url": "https://chuck.is/usb-c/"
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +196,11 @@
     },
     {
       "type": "article",
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "title": "How to Install Anubis on SteamOS",
       "description": "Comments",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
       "source": "Hacker News",
-      "date": "2026-12-30T16:34:35",
+      "date": "2026-12-30T23:00:52",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +209,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Shrooms.md \u2013 recreational drugs for your agent",
+          "title": "How to Install Anubis on SteamOS",
           "publisher": "Hacker News",
-          "url": "https://github.com/xraymemory/shrooms.md"
+          "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "title": "Down the USB-C rabbit hole",
       "description": "Comments",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
-      "date": "2026-12-30T22:10:02",
+      "date": "2026-12-30T17:21:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +231,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "title": "Down the USB-C rabbit hole",
           "publisher": "Hacker News",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "description": "Comments",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "source": "Hacker News",
-      "date": "2026-12-30T19:38:51",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-          "publisher": "Hacker News",
-          "url": "https://massr.net/maths/two-synthetic-rh/"
+          "url": "https://chuck.is/usb-c/"
         }
       ],
       "faculty_summary": "Comments"
