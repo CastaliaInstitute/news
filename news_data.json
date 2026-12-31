@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:05:15.181832",
+  "generated_at": "2026-12-31T04:05:32.181096",
   "total_items": 10,
   "items": [
     {
@@ -114,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Down the USB-C rabbit hole",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "description": "Comments",
-      "url": "https://chuck.is/usb-c/",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "Hacker News",
-      "date": "2026-12-30T17:21:28",
+      "date": "2026-12-31T01:14:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Down the USB-C rabbit hole",
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
           "publisher": "Hacker News",
-          "url": "https://chuck.is/usb-c/"
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
         }
       ],
       "faculty_summary": "Comments"
@@ -152,6 +152,28 @@
           "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
           "publisher": "Hacker News",
           "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Down the USB-C rabbit hole",
+      "description": "Comments",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "date": "2026-12-30T17:21:28",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Down the USB-C rabbit hole",
+          "publisher": "Hacker News",
+          "url": "https://chuck.is/usb-c/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Why I love Julia",
           "publisher": "Hacker News",
           "url": "https://blog.ofdisorder.de/blogs/006.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "description": "Comments",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "source": "Hacker News",
-      "date": "2026-12-31T01:14:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-          "publisher": "Hacker News",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
         }
       ],
       "faculty_summary": "Comments"
