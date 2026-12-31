@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:05:32.181096",
+  "generated_at": "2026-12-31T05:05:55.294793",
   "total_items": 10,
   "items": [
     {
@@ -42,6 +42,28 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Computer, Please",
+      "description": "Comments",
+      "url": "https://computerplease.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-31T01:19:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Computer, Please",
+          "publisher": "Hacker News",
+          "url": "https://computerplease.dev/"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,28 +114,6 @@
     },
     {
       "type": "article",
-      "title": "Computer, Please",
-      "description": "Comments",
-      "url": "https://computerplease.dev/",
-      "source": "Hacker News",
-      "date": "2026-12-31T01:19:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Computer, Please",
-          "publisher": "Hacker News",
-          "url": "https://computerplease.dev/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "description": "Comments",
       "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
@@ -130,28 +130,6 @@
           "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
           "publisher": "Hacker News",
           "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "description": "Comments",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T22:09:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-          "publisher": "Hacker News",
-          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Why I love Julia",
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "description": "Comments",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News",
-      "date": "2026-12-30T09:22:20",
+      "date": "2026-12-30T22:09:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Why I love Julia",
+          "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
           "publisher": "Hacker News",
-          "url": "https://blog.ofdisorder.de/blogs/006.html"
+          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Request Your Claude Data",
+      "description": "Comments",
+      "url": "https://declauding.org/",
+      "source": "Hacker News",
+      "date": "2026-12-31T04:22:03",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Request Your Claude Data",
+          "publisher": "Hacker News",
+          "url": "https://declauding.org/"
         }
       ],
       "faculty_summary": "Comments"
