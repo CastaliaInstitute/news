@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-31T09:05:51.721817",
+  "generated_at": "2026-12-31T10:05:18.389246",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Claude Sift Beacon Evidence",
+      "description": "Comments",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "date": "2026-12-31T08:50:46",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "publisher": "Hacker News",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "ARTEX attacks and how to stop them",
+      "description": "Comments",
+      "url": "https://stopartex.com/ttps",
+      "source": "Hacker News",
+      "date": "2026-12-31T09:42:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ARTEX attacks and how to stop them",
+          "publisher": "Hacker News",
+          "url": "https://stopartex.com/ttps"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "Cryptographic Algorithm Transitions",
@@ -26,28 +70,6 @@
     },
     {
       "type": "article",
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "description": "Comments",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "source": "Hacker News",
-      "date": "2026-12-31T06:05:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-          "publisher": "Hacker News",
-          "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Ladybird is now available for Windows",
       "description": "Comments",
       "url": "https://ladybird.org/posts/windows-alpha/",
@@ -64,6 +86,28 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "description": "Comments",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "Hacker News",
+      "date": "2026-12-31T06:05:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+          "publisher": "Hacker News",
+          "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,6 +158,50 @@
     },
     {
       "type": "article",
+      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "description": "Comments",
+      "url": "https://github.com/sunmodza/picgrep",
+      "source": "Hacker News",
+      "date": "2026-12-31T07:55:34",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+          "publisher": "Hacker News",
+          "url": "https://github.com/sunmodza/picgrep"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "description": "Comments",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "Hacker News",
+      "date": "2026-12-31T07:49:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "publisher": "Hacker News",
+          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "description": "Comments",
       "url": "https://github.com/xraymemory/shrooms.md",
@@ -130,94 +218,6 @@
           "title": "Shrooms.md \u2013 recreational drugs for your agent",
           "publisher": "Hacker News",
           "url": "https://github.com/xraymemory/shrooms.md"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Down the USB-C rabbit hole",
-      "description": "Comments",
-      "url": "https://chuck.is/usb-c/",
-      "source": "Hacker News",
-      "date": "2026-12-30T17:21:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Down the USB-C rabbit hole",
-          "publisher": "Hacker News",
-          "url": "https://chuck.is/usb-c/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Why I love Julia",
-      "description": "Comments",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T09:22:20",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Why I love Julia",
-          "publisher": "Hacker News",
-          "url": "https://blog.ofdisorder.de/blogs/006.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "description": "Comments",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "source": "Hacker News",
-      "date": "2026-12-30T18:58:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The Global Impact of El Ni\u00f1o, as Shown in NASA Imagery",
-      "description": "Comments",
-      "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
-      "source": "Hacker News",
-      "date": "2026-12-31T07:40:04",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Global Impact of El Ni\u00f1o, as Shown in NASA Imagery",
-          "publisher": "Hacker News",
-          "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026"
         }
       ],
       "faculty_summary": "Comments"
