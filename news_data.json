@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:05:33.638568",
+  "generated_at": "2026-12-31T13:05:01.753644",
   "total_items": 10,
   "items": [
     {
@@ -48,28 +48,6 @@
     },
     {
       "type": "article",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "description": "Comments",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "Hacker News",
-      "date": "2026-12-31T09:16:33",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "publisher": "Hacker News",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "description": "Comments",
       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
@@ -92,6 +70,28 @@
     },
     {
       "type": "article",
+      "title": "Performance Prompts",
+      "description": "Comments",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "Hacker News",
+      "date": "2026-12-31T12:15:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Performance Prompts",
+          "publisher": "Hacker News",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Cryptographic Algorithm Transitions",
       "description": "Comments",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
@@ -108,6 +108,50 @@
           "title": "Cryptographic Algorithm Transitions",
           "publisher": "Hacker News",
           "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "ARTEX attacks and how to stop them",
+      "description": "Comments",
+      "url": "https://stopartex.com/ttps",
+      "source": "Hacker News",
+      "date": "2026-12-31T09:42:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ARTEX attacks and how to stop them",
+          "publisher": "Hacker News",
+          "url": "https://stopartex.com/ttps"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "description": "Comments",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News",
+      "date": "2026-12-31T09:16:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "publisher": "Hacker News",
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,29 +202,7 @@
     },
     {
       "type": "article",
-      "title": "Dark Magic with Matrix",
-      "description": "Comments",
-      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-      "source": "Hacker News",
-      "date": "2026-12-29T20:35:44",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Dark Magic with Matrix",
-          "publisher": "Hacker News",
-          "url": "https://www.nijho.lt/post/dark-magic-with-matrix/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "I just stole $960 from the lemmy.1095. me spambots",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
       "description": "Comments",
       "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
       "source": "Hacker News",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "I just stole $960 from the lemmy.1095. me spambots",
+          "title": "I just stole $960 from the lemmy.1095.me spambots",
           "publisher": "Hacker News",
           "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "description": "Comments",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "source": "Hacker News",
-      "date": "2026-12-31T06:05:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-          "publisher": "Hacker News",
-          "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
         }
       ],
       "faculty_summary": "Comments"
