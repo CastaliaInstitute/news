@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:05:18.389246",
+  "generated_at": "2026-12-31T11:04:42.775757",
   "total_items": 10,
   "items": [
     {
@@ -26,11 +26,11 @@
     },
     {
       "type": "article",
-      "title": "ARTEX attacks and how to stop them",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "description": "Comments",
-      "url": "https://stopartex.com/ttps",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "Hacker News",
-      "date": "2026-12-31T09:42:04",
+      "date": "2026-12-31T09:16:33",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -39,9 +39,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "ARTEX attacks and how to stop them",
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
           "publisher": "Hacker News",
-          "url": "https://stopartex.com/ttps"
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Happy New Year",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "source": "Hacker News",
+      "date": "2026-12-31T10:11:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Happy New Year",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51130763"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,6 +114,28 @@
     },
     {
       "type": "article",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "description": "Comments",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "Hacker News",
+      "date": "2026-12-31T07:49:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "publisher": "Hacker News",
+          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "WhatsApp's metadata collection undermines end-to-end encryption",
       "description": "Comments",
       "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
@@ -108,50 +152,6 @@
           "title": "WhatsApp's metadata collection undermines end-to-end encryption",
           "publisher": "Hacker News",
           "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Computer, Please",
-      "description": "Comments",
-      "url": "https://computerplease.dev/",
-      "source": "Hacker News",
-      "date": "2026-12-31T01:19:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Computer, Please",
-          "publisher": "Hacker News",
-          "url": "https://computerplease.dev/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "description": "Comments",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "source": "Hacker News",
-      "date": "2026-12-31T08:00:01",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "California outlaws free AI tools that won't tag your pictures",
-          "publisher": "Hacker News",
-          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
         }
       ],
       "faculty_summary": "Comments"
@@ -180,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title": "Computer, Please",
       "description": "Comments",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "url": "https://computerplease.dev/",
       "source": "Hacker News",
-      "date": "2026-12-31T07:49:12",
+      "date": "2026-12-31T01:19:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,9 +193,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "title": "Computer, Please",
           "publisher": "Hacker News",
-          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+          "url": "https://computerplease.dev/"
         }
       ],
       "faculty_summary": "Comments"
