@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-31T21:04:44.550588",
+  "generated_at": "2026-12-31T22:04:40.753852",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "Grok 5",
-      "description": "Comments",
-      "url": "https://spacexsi.com/news/grok-5",
-      "source": "Hacker News",
-      "date": "2026-12-31T20:43:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Grok 5",
-          "publisher": "Hacker News",
-          "url": "https://spacexsi.com/news/grok-5"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -64,6 +42,50 @@
           "title": "Claude Sift Beacon Evidence",
           "publisher": "Hacker News",
           "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Grok 5",
+      "description": "Comments",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "date": "2026-12-31T20:43:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Grok 5",
+          "publisher": "Hacker News",
+          "url": "https://spacexsi.com/news/grok-5"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "description": "Comments",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "source": "Hacker News",
+      "date": "2026-12-31T20:11:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+          "publisher": "Hacker News",
+          "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,28 +136,6 @@
     },
     {
       "type": "article",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "description": "Comments",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "source": "Hacker News",
-      "date": "2026-12-31T20:11:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-          "publisher": "Hacker News",
-          "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
       "description": "Comments",
       "url": "https://nimony.org/version_6_0_0.html",
@@ -158,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "description": "Comments",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "source": "Hacker News",
-      "date": "2026-12-31T19:26:24",
+      "date": "2026-12-31T21:12:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,31 +171,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Humans will walk on the Moon again before HS2 is finished",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "publisher": "Hacker News",
-          "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Niri 26.12 Released",
-      "description": "Comments",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News",
-      "date": "2026-12-31T14:58:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Niri 26.12 Released",
-          "publisher": "Hacker News",
-          "url": "https://lwn.net/Articles/1117144/"
+          "url": "https://twitter.com/thdxr/status/2138493207973376212"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "\"Good Enough\" Local Inference on Mac",
           "publisher": "Hacker News",
           "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Niri 26.12 Released",
+      "description": "Comments",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "Hacker News",
+      "date": "2026-12-31T14:58:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Niri 26.12 Released",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/Articles/1117144/"
         }
       ],
       "faculty_summary": "Comments"
