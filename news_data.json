@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-31T15:04:32.824488",
+  "generated_at": "2026-12-31T16:05:26.620864",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "description": "Comments",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "date": "2026-12-31T15:01:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "publisher": "Hacker News",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "Claude Sift Beacon Evidence",
@@ -20,94 +42,6 @@
           "title": "Claude Sift Beacon Evidence",
           "publisher": "Hacker News",
           "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Performance Prompts",
-      "description": "Comments",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "source": "Hacker News",
-      "date": "2026-12-31T12:15:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Performance Prompts",
-          "publisher": "Hacker News",
-          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tell HN: Happy New Year",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "source": "Hacker News",
-      "date": "2026-12-31T10:11:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Happy New Year",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51130763"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "description": "Comments",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "source": "Hacker News",
-      "date": "2026-12-30T14:51:36",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "JD.com to train 100k engineers to run robots remotely",
-          "publisher": "Hacker News",
-          "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "description": "Comments",
-      "url": "https://ghuntley.com/quine/",
-      "source": "Hacker News",
-      "date": "2026-12-31T13:55:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "9,502 programming languages in one self-reproducing loop",
-          "publisher": "Hacker News",
-          "url": "https://ghuntley.com/quine/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,11 +70,11 @@
     },
     {
       "type": "article",
-      "title": "Maybe We're All a Bit Liable?",
+      "title": "Niri 26.12 Released",
       "description": "Comments",
-      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "url": "https://lwn.net/Articles/1117144/",
       "source": "Hacker News",
-      "date": "2026-12-31T13:07:42",
+      "date": "2026-12-31T14:58:42",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,20 +83,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Maybe We're All a Bit Liable?",
+          "title": "Niri 26.12 Released",
           "publisher": "Hacker News",
-          "url": "https://leejo.github.io/2026/12/31/liability/"
+          "url": "https://lwn.net/Articles/1117144/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title": "Performance Prompts",
       "description": "Comments",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "source": "Hacker News",
-      "date": "2026-12-31T07:49:12",
+      "date": "2026-12-31T12:15:39",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +105,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "title": "Performance Prompts",
           "publisher": "Hacker News",
-          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "4chan has now banned real pornography site-wide",
+      "title": "Home Assistant, beyond the light switch",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51131916",
+      "url": "https://dr-knz.net/ha/",
       "source": "Hacker News",
-      "date": "2026-12-31T12:31:39",
+      "date": "2026-12-31T14:51:14",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +127,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "4chan has now banned real pornography site-wide",
+          "title": "Home Assistant, beyond the light switch",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51131916"
+          "url": "https://dr-knz.net/ha/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Cryptographic Algorithm Transitions",
+      "title": "JD.com to train 100k engineers to run robots remotely",
       "description": "Comments",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
       "source": "Hacker News",
-      "date": "2026-12-30T22:47:32",
+      "date": "2026-12-30T14:51:36",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +149,75 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Cryptographic Algorithm Transitions",
+          "title": "JD.com to train 100k engineers to run robots remotely",
           "publisher": "Hacker News",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+          "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Happy New Year",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "source": "Hacker News",
+      "date": "2026-12-31T10:11:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Happy New Year",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51130763"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "description": "Comments",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "source": "Hacker News",
+      "date": "2026-12-29T13:33:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+          "publisher": "Hacker News",
+          "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "description": "Comments",
+      "url": "https://ghuntley.com/quine/",
+      "source": "Hacker News",
+      "date": "2026-12-31T13:55:13",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "9,502 programming languages in one self-reproducing loop",
+          "publisher": "Hacker News",
+          "url": "https://ghuntley.com/quine/"
         }
       ],
       "faculty_summary": "Comments"
