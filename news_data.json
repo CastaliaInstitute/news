@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:04:42.335082",
+  "generated_at": "2026-12-31T08:05:53.032454",
   "total_items": 10,
   "items": [
     {
@@ -42,6 +42,28 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+      "description": "Comments",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "Hacker News",
+      "date": "2026-12-31T06:05:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+          "publisher": "Hacker News",
+          "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "description": "Comments",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T22:09:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-          "publisher": "Hacker News",
-          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Card skimmer hiding inside an icon as an invisible 1px image",
       "description": "Comments",
       "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "description": "Comments",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News",
-      "date": "2026-12-30T16:38:42",
+      "date": "2026-12-30T22:09:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Vegetables are now half as nutritious than 60 years ago?",
+          "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
           "publisher": "Hacker News",
-          "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
         }
       ],
       "faculty_summary": "Comments"
