@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-31T19:04:05.436782",
+  "generated_at": "2026-12-31T20:05:25.166668",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Claude Sift Beacon Evidence",
+      "description": "Comments",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "date": "2026-12-31T16:22:24",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "publisher": "Hacker News",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "description": "Comments",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "date": "2026-12-31T18:35:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "publisher": "Hacker News",
+          "url": "https://river.ai/river-1-base"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -20,50 +64,6 @@
           "title": "ChatGPT Desktop uploads local code with training and analytics off",
           "publisher": "Hacker News",
           "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "description": "Comments",
-      "url": "https://awfulaitools.com/blog",
-      "source": "Hacker News",
-      "date": "2026-12-31T17:22:05",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Most frontier labs are tracking you, and you cannot stop them",
-          "publisher": "Hacker News",
-          "url": "https://awfulaitools.com/blog"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Claude Sift Beacon Evidence",
-      "description": "Comments",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News",
-      "date": "2026-12-31T08:50:46",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Claude Sift Beacon Evidence",
-          "publisher": "Hacker News",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "Niri 26.12 Released",
-      "description": "Comments",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News",
-      "date": "2026-12-31T14:58:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Niri 26.12 Released",
-          "publisher": "Hacker News",
-          "url": "https://lwn.net/Articles/1117144/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "\"Good Enough\" Local Inference on Mac",
       "description": "Comments",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
@@ -130,6 +108,50 @@
           "title": "\"Good Enough\" Local Inference on Mac",
           "publisher": "Hacker News",
           "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "description": "Comments",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "source": "Hacker News",
+      "date": "2026-12-31T19:20:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+          "publisher": "Hacker News",
+          "url": "https://orlp.net/blog/anchorsort/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Niri 26.12 Released",
+      "description": "Comments",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "Hacker News",
+      "date": "2026-12-31T14:58:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Niri 26.12 Released",
+          "publisher": "Hacker News",
+          "url": "https://lwn.net/Articles/1117144/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,28 +180,6 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Happy New Year",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "source": "Hacker News",
-      "date": "2026-12-31T10:11:24",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Happy New Year",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51130763"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "description": "Comments",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "title": "Tell HN: Happy New Year",
       "description": "Comments",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "url": "https://news.ycombinator.com/item?id=51130763",
       "source": "Hacker News",
-      "date": "2026-12-31T14:48:13",
+      "date": "2026-12-31T10:11:24",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+          "title": "Tell HN: Happy New Year",
           "publisher": "Hacker News",
-          "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
+          "url": "https://news.ycombinator.com/item?id=51130763"
         }
       ],
       "faculty_summary": "Comments"
