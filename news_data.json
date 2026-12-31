@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-31T01:05:15.500973",
+  "generated_at": "2026-12-31T02:05:43.388665",
   "total_items": 10,
   "items": [
-    {
-      "type": "article",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "description": "Comments",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T20:12:23",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.06093784469479582,
-      "sources": [
-        {
-          "title": "RSS is the best social media network/platform/protocol, here's why",
-          "publisher": "Hacker News",
-          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
     {
       "type": "article",
       "title": "NIST \u2013 Cryptographic Algorithm Transitions",
@@ -92,28 +70,6 @@
     },
     {
       "type": "article",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "description": "Comments",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "source": "Hacker News",
-      "date": "2026-12-30T21:55:29",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Cryptography's Main-Character-Syndrome Problem",
-          "publisher": "Hacker News",
-          "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "description": "Comments",
       "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
@@ -130,50 +86,6 @@
           "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
           "publisher": "Hacker News",
           "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How to install Anubis on SteamOS",
-      "description": "Comments",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "source": "Hacker News",
-      "date": "2026-12-30T23:00:52",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How to install Anubis on SteamOS",
-          "publisher": "Hacker News",
-          "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Down the USB-C rabbit hole",
-      "description": "Comments",
-      "url": "https://chuck.is/usb-c/",
-      "source": "Hacker News",
-      "date": "2026-12-30T17:21:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Down the USB-C rabbit hole",
-          "publisher": "Hacker News",
-          "url": "https://chuck.is/usb-c/"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "title": "Down the USB-C rabbit hole",
       "description": "Comments",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
-      "date": "2026-12-30T16:34:35",
+      "date": "2026-12-30T17:21:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +127,97 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Shrooms.md \u2013 recreational drugs for your agent",
+          "title": "Down the USB-C rabbit hole",
           "publisher": "Hacker News",
-          "url": "https://github.com/xraymemory/shrooms.md"
+          "url": "https://chuck.is/usb-c/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "description": "Comments",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "Hacker News",
+      "date": "2026-12-30T21:55:29",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Cryptography's Main-Character-Syndrome Problem",
+          "publisher": "Hacker News",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "How to install Anubis on SteamOS",
+      "description": "Comments",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "source": "Hacker News",
+      "date": "2026-12-30T23:00:52",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "How to install Anubis on SteamOS",
+          "publisher": "Hacker News",
+          "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Running Windows NT on a PlayStation 2",
+      "description": "Comments",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "source": "Hacker News",
+      "date": "2026-12-30T22:37:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Running Windows NT on a PlayStation 2",
+          "publisher": "Hacker News",
+          "url": "https://rgsilva.com/blog/ps2-nt/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Why I love Julia",
+      "description": "Comments",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Hacker News",
+      "date": "2026-12-30T09:22:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Why I love Julia",
+          "publisher": "Hacker News",
+          "url": "https://blog.ofdisorder.de/blogs/006.html"
         }
       ],
       "faculty_summary": "Comments"
