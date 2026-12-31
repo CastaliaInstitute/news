@@ -1,45 +1,7 @@
 {
-  "generated_at": "2026-12-31T00:08:43.443104",
+  "generated_at": "2026-12-31T01:05:15.500973",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: Apostate-Research/Apostate-Free-4B-LoRA",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/Apostate-Research/Apostate-Free-4B-LoRA",
-      "source": "Hugging Face",
-      "date": "2026-12-31T00:08:17.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "peft",
-          "safetensors",
-          "lora",
-          "abliteration",
-          "local",
-          "over-refusal",
-          "reproducibility",
-          "text-generation",
-          "en",
-          "zh",
-          "arxiv:2406.11717",
-          "base_model:Qwen/Qwen3-4B-Instruct-2507",
-          "base_model:adapter:Qwen/Qwen3-4B-Instruct-2507",
-          "license:apache-2.0",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.07892169476453535,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: Apostate-Research/Apostate-Free-4B-LoRA",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/Apostate-Research/Apostate-Free-4B-LoRA"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "RSS is the best social media network/platform/protocol, here's why",
@@ -52,7 +14,7 @@
         "author": "",
         "source_excerpt": "Comments"
       },
-      "relevance_score": 0.06124860951245384,
+      "relevance_score": 0.06093784469479582,
       "sources": [
         {
           "title": "RSS is the best social media network/platform/protocol, here's why",
@@ -102,28 +64,6 @@
           "title": "Ladybird is now available for Windows",
           "publisher": "Hacker News",
           "url": "https://ladybird.org/posts/windows-alpha/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "source": "Hacker News",
-      "date": "2026-12-30T22:34:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.40127"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,7 +136,7 @@
     },
     {
       "type": "article",
-      "title": "How to Install Anubis on SteamOS",
+      "title": "How to install Anubis on SteamOS",
       "description": "Comments",
       "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
       "source": "Hacker News",
@@ -209,7 +149,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "How to Install Anubis on SteamOS",
+          "title": "How to install Anubis on SteamOS",
           "publisher": "Hacker News",
           "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
         }
@@ -234,6 +174,50 @@
           "title": "Down the USB-C rabbit hole",
           "publisher": "Hacker News",
           "url": "https://chuck.is/usb-c/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "description": "Comments",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "Hacker News",
+      "date": "2026-12-30T16:38:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Vegetables are now half as nutritious than 60 years ago",
+          "publisher": "Hacker News",
+          "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "description": "Comments",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "date": "2026-12-30T16:34:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Shrooms.md \u2013 recreational drugs for your agent",
+          "publisher": "Hacker News",
+          "url": "https://github.com/xraymemory/shrooms.md"
         }
       ],
       "faculty_summary": "Comments"
