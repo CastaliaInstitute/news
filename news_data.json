@@ -1,7 +1,29 @@
 {
-  "generated_at": "2027-01-01T04:05:21.891575",
+  "generated_at": "2027-01-01T05:04:58.791661",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "description": "Comments",
+      "url": "https://thelastshelf.org/",
+      "source": "Hacker News",
+      "date": "2026-12-31T19:19:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+          "publisher": "Hacker News",
+          "url": "https://thelastshelf.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
     {
       "type": "article",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -20,6 +42,28 @@
           "title": "River-1-Base: 2.66T-parameter open-weight model",
           "publisher": "Hacker News",
           "url": "https://river.ai/river-1-base"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
+      "description": "Comments",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "source": "Hacker News",
+      "date": "2026-12-31T21:37:17",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
+          "publisher": "Hacker News",
+          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
         }
       ],
       "faculty_summary": "Comments"
@@ -48,11 +92,11 @@
     },
     {
       "type": "article",
-      "title": "The $25B Eigenvector [pdf]",
+      "title": "Bliss lies on the other side of boredom",
       "description": "Comments",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
       "source": "Hacker News",
-      "date": "2027-01-01T00:33:49",
+      "date": "2026-12-31T18:36:08",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -61,20 +105,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The $25B Eigenvector [pdf]",
+          "title": "Bliss lies on the other side of boredom",
           "publisher": "Hacker News",
-          "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
+          "url": "https://www.henrikkarlsson.xyz/p/boredom"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "Optimus Gen 3 plays soccer [video]",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "source": "Hacker News",
-      "date": "2026-12-31T22:33:02",
+      "date": "2026-12-31T19:00:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+          "title": "Optimus Gen 3 plays soccer [video]",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51139671"
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "Grok 5 and River-1-Base",
-      "description": "Comments",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "source": "Hacker News",
-      "date": "2026-12-31T23:40:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Grok 5 and River-1-Base",
-          "publisher": "Hacker News",
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Grok 5",
       "description": "Comments",
       "url": "https://spacexsi.com/news/grok-5",
@@ -158,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "Fil-C Forks",
+      "title": "Keeping SSH keys off my laptop",
       "description": "Comments",
-      "url": "https://fil-c.org/forks",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
       "source": "Hacker News",
-      "date": "2026-12-31T21:41:33",
+      "date": "2027-01-01T01:13:03",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +193,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Fil-C Forks",
+          "title": "Keeping SSH keys off my laptop",
           "publisher": "Hacker News",
-          "url": "https://fil-c.org/forks"
+          "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "What Do People Do All Day?",
+      "title": "The $25B Eigenvector (2006) [pdf]",
       "description": "Comments",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
       "source": "Hacker News",
-      "date": "2026-12-31T23:45:18",
+      "date": "2027-01-01T00:33:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,31 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What Do People Do All Day?",
+          "title": "The $25B Eigenvector (2006) [pdf]",
           "publisher": "Hacker News",
-          "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "BeanDeck: A Z80 Cyberdeck",
-      "description": "Comments",
-      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-      "source": "Hacker News",
-      "date": "2026-12-29T04:15:32",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "BeanDeck: A Z80 Cyberdeck",
-          "publisher": "Hacker News",
-          "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/"
+          "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
         }
       ],
       "faculty_summary": "Comments"
