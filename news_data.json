@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:04:24.020245",
+  "generated_at": "2027-01-01T20:04:43.308427",
   "total_items": 10,
   "items": [
     {
@@ -20,6 +20,28 @@
           "title": "TRELLIS.3",
           "publisher": "Hacker News",
           "url": "https://microsoft.github.io/TRELLIS.3/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "description": "Comments",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "source": "Hacker News",
+      "date": "2027-01-01T18:32:25",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OoOpsie: A new project from Matt Godbolt",
+          "publisher": "Hacker News",
+          "url": "https://ooopsie.dev/#program=sum-array"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,6 +92,28 @@
     },
     {
       "type": "article",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "date": "2027-01-01T18:48:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51150413"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Newer Claude seems more willing to implement user tracking",
       "description": "Comments",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -86,28 +130,6 @@
           "title": "Newer Claude seems more willing to implement user tracking",
           "publisher": "Hacker News",
           "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Oopsie: A new project from Matt Godbolt",
-      "description": "Comments",
-      "url": "https://ooopsie.dev/#program=sum-array",
-      "source": "Hacker News",
-      "date": "2027-01-01T18:32:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Oopsie: A new project from Matt Godbolt",
-          "publisher": "Hacker News",
-          "url": "https://ooopsie.dev/#program=sum-array"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "Public Domain Day 2027 in Literature",
-      "description": "Comments",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "source": "Hacker News",
-      "date": "2027-01-01T15:09:29",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Public Domain Day 2027 in Literature",
-          "publisher": "Hacker News",
-          "url": "https://standardebooks.org/blog/public-domain-day-2027"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "The Bell: A Muon Detecting Christmas Ornament",
       "description": "Comments",
       "url": "https://github.com/idlehandsdev/the-bell",
@@ -180,6 +180,28 @@
     },
     {
       "type": "article",
+      "title": "Public Domain Day 2027 in Literature",
+      "description": "Comments",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "source": "Hacker News",
+      "date": "2027-01-01T15:09:29",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Public Domain Day 2027 in Literature",
+          "publisher": "Hacker News",
+          "url": "https://standardebooks.org/blog/public-domain-day-2027"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51146328",
@@ -196,28 +218,6 @@
           "title": "Ask HN: What career will you switch to when AI replaces developers?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51146328"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "description": "Comments",
-      "url": "https://www.workatastartup.com/jobs/130666",
-      "source": "Hacker News",
-      "date": "2027-01-01T17:00:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-          "publisher": "Hacker News",
-          "url": "https://www.workatastartup.com/jobs/130666"
         }
       ],
       "faculty_summary": "Comments"
