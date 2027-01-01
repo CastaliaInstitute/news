@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:04:43.308427",
+  "generated_at": "2027-01-01T21:04:30.248327",
   "total_items": 10,
   "items": [
     {
@@ -42,6 +42,28 @@
           "title": "OoOpsie: A new project from Matt Godbolt",
           "publisher": "Hacker News",
           "url": "https://ooopsie.dev/#program=sum-array"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "date": "2027-01-01T18:48:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51150413"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51150413",
+      "url": "https://www.heliosinc.ai/engineer",
       "source": "Hacker News",
-      "date": "2027-01-01T18:48:35",
+      "date": "2027-01-01T21:00:50",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -105,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51150413"
+          "url": "https://www.heliosinc.ai/engineer"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "Fil-C's Legacy Capability Models",
+      "description": "Comments",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "source": "Hacker News",
+      "date": "2027-01-01T20:03:12",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fil-C's Legacy Capability Models",
+          "publisher": "Hacker News",
+          "url": "https://fil-c.org/legacy_capability_models"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Chongqing on Cyberpunk 35mm",
       "description": "Comments",
       "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
@@ -152,50 +196,6 @@
           "title": "Chongqing on Cyberpunk 35mm",
           "publisher": "Hacker News",
           "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "description": "Comments",
-      "url": "https://github.com/idlehandsdev/the-bell",
-      "source": "Hacker News",
-      "date": "2026-12-29T23:25:45",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Bell: A Muon Detecting Christmas Ornament",
-          "publisher": "Hacker News",
-          "url": "https://github.com/idlehandsdev/the-bell"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Public Domain Day 2027 in Literature",
-      "description": "Comments",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "source": "Hacker News",
-      "date": "2027-01-01T15:09:29",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Public Domain Day 2027 in Literature",
-          "publisher": "Hacker News",
-          "url": "https://standardebooks.org/blog/public-domain-day-2027"
         }
       ],
       "faculty_summary": "Comments"
