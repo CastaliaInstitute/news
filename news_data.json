@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:04:41.426754",
+  "generated_at": "2027-01-01T12:05:48.343499",
   "total_items": 10,
   "items": [
     {
@@ -70,28 +70,6 @@
     },
     {
       "type": "article",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "description": "Comments",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News",
-      "date": "2026-12-31T18:35:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
-          "publisher": "Hacker News",
-          "url": "https://river.ai/river-1-base"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "description": "Comments",
       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
@@ -108,6 +86,28 @@
           "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
           "publisher": "Hacker News",
           "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "description": "Comments",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "date": "2026-12-31T18:35:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "publisher": "Hacker News",
+          "url": "https://river.ai/river-1-base"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +202,11 @@
     },
     {
       "type": "article",
-      "title": "Optimus Gen 3 plays soccer [video]",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
       "description": "Comments",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "url": "https://github.com/ianchitdas/Cadence",
       "source": "Hacker News",
-      "date": "2026-12-31T19:00:02",
+      "date": "2027-01-01T10:46:35",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Optimus Gen 3 plays soccer [video]",
+          "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
           "publisher": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+          "url": "https://github.com/ianchitdas/Cadence"
         }
       ],
       "faculty_summary": "Comments"
