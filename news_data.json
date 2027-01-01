@@ -1,36 +1,63 @@
 {
-  "generated_at": "2027-01-01T17:04:39.757604",
+  "generated_at": "2027-01-01T18:05:17.309747",
   "total_items": 10,
   "items": [
     {
-      "type": "article",
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "description": "Comments",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "source": "Hacker News",
-      "date": "2027-01-01T15:04:49",
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: hanzoai/zen-designer-235b-a22b-thinking",
+      "description": "Downloads: 0 | Likes: 0",
+      "url": "https://huggingface.co/hanzoai/zen-designer-235b-a22b-thinking",
+      "source": "Hugging Face",
+      "date": "2027-01-01T18:03:47.000Z",
       "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
+        "downloads": 0,
+        "likes": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "designer-thinking",
+          "image-text-to-text",
+          "hanzo-edition",
+          "zen",
+          "zenlm",
+          "hanzo-ai",
+          "zoo-labs",
+          "apache-2.0",
+          "vision",
+          "multimodal",
+          "design",
+          "thinking-mode",
+          "moe",
+          "zoo-gym",
+          "text-generation",
+          "visual-reasoning",
+          "visual-question-answering",
+          "en",
+          "zh",
+          "base_model:zenlm/zen-designer-235b-a22b-thinking",
+          "base_model:finetune:zenlm/zen-designer-235b-a22b-thinking",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us"
+        ]
       },
-      "relevance_score": 0.0,
+      "relevance_score": 0.0880316063899495,
       "sources": [
         {
-          "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "publisher": "Hacker News",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+          "title": "\ud83e\udd16 New Model: hanzoai/zen-designer-235b-a22b-thinking",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/hanzoai/zen-designer-235b-a22b-thinking"
         }
       ],
-      "faculty_summary": "Comments"
+      "faculty_summary": "Downloads: 0 | Likes: 0"
     },
     {
       "type": "article",
-      "title": "The frustrations of Show HN in the AI age",
+      "title": "TRELLIS.3",
       "description": "Comments",
-      "url": "https://timjansen.id/p/feed/post/21",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
-      "date": "2027-01-01T15:42:20",
+      "date": "2027-01-01T17:06:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -39,9 +66,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The frustrations of Show HN in the AI age",
+          "title": "TRELLIS.3",
           "publisher": "Hacker News",
-          "url": "https://timjansen.id/p/feed/post/21"
+          "url": "https://microsoft.github.io/TRELLIS.3/"
         }
       ],
       "faculty_summary": "Comments"
@@ -70,11 +97,11 @@
     },
     {
       "type": "article",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "title": "What if the bottleneck is software demand, not supply?",
       "description": "Comments",
-      "url": "https://github.com/openai/codex/issues/71902",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "Hacker News",
-      "date": "2027-01-01T07:21:10",
+      "date": "2027-01-01T15:43:02",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,20 +110,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "title": "What if the bottleneck is software demand, not supply?",
           "publisher": "Hacker News",
-          "url": "https://github.com/openai/codex/issues/71902"
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Chongqing on Cyberpunk 35mm",
+      "title": "Crusader Kings III and AI Use",
       "description": "Comments",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "source": "Hacker News",
-      "date": "2027-01-01T16:32:13",
+      "date": "2027-01-01T16:24:32",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -105,31 +132,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Chongqing on Cyberpunk 35mm",
+          "title": "Crusader Kings III and AI Use",
           "publisher": "Hacker News",
-          "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "description": "Comments",
-      "url": "https://www.workatastartup.com/jobs/130666",
-      "source": "Hacker News",
-      "date": "2027-01-01T17:00:54",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-          "publisher": "Hacker News",
-          "url": "https://www.workatastartup.com/jobs/130666"
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +163,11 @@
     },
     {
       "type": "article",
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "title": "Chongqing on Cyberpunk 35mm",
       "description": "Comments",
-      "url": "https://thelastshelf.org/",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
       "source": "Hacker News",
-      "date": "2026-12-31T19:19:02",
+      "date": "2027-01-01T16:32:13",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,9 +176,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+          "title": "Chongqing on Cyberpunk 35mm",
           "publisher": "Hacker News",
-          "url": "https://thelastshelf.org/"
+          "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
         }
       ],
       "faculty_summary": "Comments"
@@ -202,11 +207,11 @@
     },
     {
       "type": "article",
-      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
       "description": "Comments",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "url": "https://www.workatastartup.com/jobs/130666",
       "source": "Hacker News",
-      "date": "2027-01-01T15:43:02",
+      "date": "2027-01-01T17:00:54",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +220,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+          "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
           "publisher": "Hacker News",
-          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+          "url": "https://www.workatastartup.com/jobs/130666"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "description": "Comments",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "Hacker News",
+      "date": "2027-01-01T15:04:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "publisher": "Hacker News",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
         }
       ],
       "faculty_summary": "Comments"
