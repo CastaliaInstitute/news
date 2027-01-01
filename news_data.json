@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:05:13.456906",
+  "generated_at": "2027-01-01T04:05:21.891575",
   "total_items": 10,
   "items": [
     {
@@ -114,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "title": "Grok 5 and River-1-Base",
       "description": "Comments",
-      "url": "https://pathguided.com/reports/workhorses",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "source": "Hacker News",
-      "date": "2027-01-01T02:27:19",
+      "date": "2026-12-31T23:40:31",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -127,9 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "title": "Grok 5 and River-1-Base",
           "publisher": "Hacker News",
-          "url": "https://pathguided.com/reports/workhorses"
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
         }
       ],
       "faculty_summary": "Comments"
@@ -152,28 +152,6 @@
           "title": "Grok 5",
           "publisher": "Hacker News",
           "url": "https://spacexsi.com/news/grok-5"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Grok 5 and River-1-Base",
-      "description": "Comments",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "source": "Hacker News",
-      "date": "2026-12-31T23:40:31",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Grok 5 and River-1-Base",
-          "publisher": "Hacker News",
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
         }
       ],
       "faculty_summary": "Comments"
@@ -218,6 +196,28 @@
           "title": "What Do People Do All Day?",
           "publisher": "Hacker News",
           "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "BeanDeck: A Z80 Cyberdeck",
+      "description": "Comments",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "source": "Hacker News",
+      "date": "2026-12-29T04:15:32",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "BeanDeck: A Z80 Cyberdeck",
+          "publisher": "Hacker News",
+          "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/"
         }
       ],
       "faculty_summary": "Comments"
