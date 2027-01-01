@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:04:54.643088",
+  "generated_at": "2027-01-01T00:08:53.486564",
   "total_items": 10,
   "items": [
     {
@@ -114,6 +114,94 @@
     },
     {
       "type": "article",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "date": "2026-12-31T22:33:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51139671"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "description": "Comments",
+      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "source": "Hacker News",
+      "date": "2026-12-31T22:13:04",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+          "publisher": "Hacker News",
+          "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Fil-C Forks",
+      "description": "Comments",
+      "url": "https://fil-c.org/forks",
+      "source": "Hacker News",
+      "date": "2026-12-31T21:41:33",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Fil-C Forks",
+          "publisher": "Hacker News",
+          "url": "https://fil-c.org/forks"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "No One Knows What's Coming",
+      "description": "Comments",
+      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "source": "Hacker News",
+      "date": "2026-12-31T21:00:27",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "No One Knows What's Coming",
+          "publisher": "Hacker News",
+          "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "description": "Comments",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -130,94 +218,6 @@
           "title": "ChatGPT Desktop uploads local code with training and analytics off",
           "publisher": "Hacker News",
           "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "description": "Comments",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "Hacker News",
-      "date": "2026-12-31T21:12:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "publisher": "Hacker News",
-          "url": "https://twitter.com/thdxr/status/2138493207973376212"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "description": "Comments",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "source": "Hacker News",
-      "date": "2026-12-31T20:11:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-          "publisher": "Hacker News",
-          "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "description": "Comments",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "source": "Hacker News",
-      "date": "2026-12-31T16:03:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-          "publisher": "Hacker News",
-          "url": "https://alexalejandre.com/interviews/doug-moen/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
-      "description": "Comments",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "source": "Hacker News",
-      "date": "2026-12-29T15:33:06",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
-          "publisher": "Hacker News",
-          "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night"
         }
       ],
       "faculty_summary": "Comments"
