@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:04:30.248327",
+  "generated_at": "2027-01-01T22:04:35.092527",
   "total_items": 10,
   "items": [
     {
@@ -26,11 +26,11 @@
     },
     {
       "type": "article",
-      "title": "OoOpsie: A new project from Matt Godbolt",
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "description": "Comments",
-      "url": "https://ooopsie.dev/#program=sum-array",
+      "url": "https://ooopsie.dev/",
       "source": "Hacker News",
-      "date": "2027-01-01T18:32:25",
+      "date": "2027-01-01T13:29:19",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -39,20 +39,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OoOpsie: A new project from Matt Godbolt",
+          "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
           "publisher": "Hacker News",
-          "url": "https://ooopsie.dev/#program=sum-array"
+          "url": "https://ooopsie.dev/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51150413",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "source": "Hacker News",
-      "date": "2027-01-01T18:48:35",
+      "date": "2027-01-01T20:14:16",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -61,9 +61,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51150413"
+          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
         }
       ],
       "faculty_summary": "Comments"
@@ -108,6 +108,50 @@
           "title": "What if the bottleneck is software demand, not supply?",
           "publisher": "Hacker News",
           "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "date": "2027-01-01T18:48:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51150413"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "date": "2027-01-01T20:54:03",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.49265"
         }
       ],
       "faculty_summary": "Comments"
@@ -174,50 +218,6 @@
           "title": "Fil-C's Legacy Capability Models",
           "publisher": "Hacker News",
           "url": "https://fil-c.org/legacy_capability_models"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Chongqing on Cyberpunk 35mm",
-      "description": "Comments",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "source": "Hacker News",
-      "date": "2027-01-01T16:32:13",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Chongqing on Cyberpunk 35mm",
-          "publisher": "Hacker News",
-          "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "Hacker News",
-      "date": "2027-01-01T13:04:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What career will you switch to when AI replaces developers?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51146328"
         }
       ],
       "faculty_summary": "Comments"
