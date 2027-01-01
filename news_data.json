@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:04:57.742634",
+  "generated_at": "2027-01-01T16:04:42.478392",
   "total_items": 10,
   "items": [
     {
@@ -20,6 +20,28 @@
           "title": "localhost has automatic subdomains",
           "publisher": "Hacker News",
           "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "description": "Comments",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "Hacker News",
+      "date": "2027-01-01T15:04:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "publisher": "Hacker News",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
         }
       ],
       "faculty_summary": "Comments"
@@ -48,6 +70,28 @@
     },
     {
       "type": "article",
+      "title": "The frustrations of Show HN in the AI age",
+      "description": "Comments",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "date": "2027-01-01T15:42:20",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The frustrations of Show HN in the AI age",
+          "publisher": "Hacker News",
+          "url": "https://timjansen.id/p/feed/post/21"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
       "description": "Comments",
       "url": "https://thelastshelf.org/",
@@ -70,11 +114,11 @@
     },
     {
       "type": "article",
-      "title": "How not to release historic source code (2024)",
+      "title": "Public Domain Day 2027 in Literature",
       "description": "Comments",
-      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
       "source": "Hacker News",
-      "date": "2027-01-01T12:23:28",
+      "date": "2027-01-01T15:09:29",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,53 +127,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "How not to release historic source code (2024)",
+          "title": "Public Domain Day 2027 in Literature",
           "publisher": "Hacker News",
-          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "description": "Comments",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "source": "Hacker News",
-      "date": "2027-01-01T08:13:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-          "publisher": "Hacker News",
-          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "description": "Comments",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "source": "Hacker News",
-      "date": "2027-01-01T05:54:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-          "publisher": "Hacker News",
-          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+          "url": "https://standardebooks.org/blog/public-domain-day-2027"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,11 +158,11 @@
     },
     {
       "type": "article",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "description": "Comments",
-      "url": "https://river.ai/river-1-base",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "source": "Hacker News",
-      "date": "2026-12-31T18:35:42",
+      "date": "2027-01-01T05:54:22",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,20 +171,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
           "publisher": "Hacker News",
-          "url": "https://river.ai/river-1-base"
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
       "source": "Hacker News",
-      "date": "2026-12-31T22:33:02",
+      "date": "2027-01-01T08:13:18",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -193,20 +193,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51139671"
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Lisp Interpreter in SQL (2025)",
+      "title": "No Trace Project",
       "description": "Comments",
-      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "url": "https://www.notrace.how/",
       "source": "Hacker News",
-      "date": "2026-12-30T05:17:55",
+      "date": "2027-01-01T14:58:04",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +215,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Lisp Interpreter in SQL (2025)",
+          "title": "No Trace Project",
           "publisher": "Hacker News",
-          "url": "https://explainextended.com/2025/12/31/happy-new-year-17/"
+          "url": "https://www.notrace.how/"
         }
       ],
       "faculty_summary": "Comments"
