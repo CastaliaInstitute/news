@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:04:52.348554",
+  "generated_at": "2027-01-01T15:04:57.742634",
   "total_items": 10,
   "items": [
     {
@@ -70,11 +70,11 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: You can't ever change your Anthropic email",
+      "title": "How not to release historic source code (2024)",
       "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51145835",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
       "source": "Hacker News",
-      "date": "2027-01-01T12:02:37",
+      "date": "2027-01-01T12:23:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -83,9 +83,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Tell HN: You can't ever change your Anthropic email",
+          "title": "How not to release historic source code (2024)",
           "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51145835"
+          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
         }
       ],
       "faculty_summary": "Comments"
@@ -136,6 +136,28 @@
     },
     {
       "type": "article",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "Hacker News",
+      "date": "2027-01-01T12:02:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: You can't ever change your Anthropic email",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51145835"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "description": "Comments",
       "url": "https://river.ai/river-1-base",
@@ -152,28 +174,6 @@
           "title": "River-1-Base: 2.66T-parameter open-weight model",
           "publisher": "Hacker News",
           "url": "https://river.ai/river-1-base"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How not to release historic source code (2024)",
-      "description": "Comments",
-      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-      "source": "Hacker News",
-      "date": "2027-01-01T12:23:28",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How not to release historic source code (2024)",
-          "publisher": "Hacker News",
-          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
         }
       ],
       "faculty_summary": "Comments"
