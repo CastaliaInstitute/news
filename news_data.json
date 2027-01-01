@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:08:53.486564",
+  "generated_at": "2027-01-01T01:05:08.862951",
   "total_items": 10,
   "items": [
     {
@@ -42,6 +42,28 @@
           "title": "River-1-Base: 2.66T-parameter open-weight model",
           "publisher": "Hacker News",
           "url": "https://river.ai/river-1-base"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "What Do People Do All Day?",
+      "description": "Comments",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "source": "Hacker News",
+      "date": "2026-12-31T23:45:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What Do People Do All Day?",
+          "publisher": "Hacker News",
+          "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
         }
       ],
       "faculty_summary": "Comments"
@@ -92,28 +114,6 @@
     },
     {
       "type": "article",
-      "title": "Grok 5",
-      "description": "Comments",
-      "url": "https://spacexsi.com/news/grok-5",
-      "source": "Hacker News",
-      "date": "2026-12-31T20:43:39",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Grok 5",
-          "publisher": "Hacker News",
-          "url": "https://spacexsi.com/news/grok-5"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51139671",
@@ -136,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "title": "The $25B Eigenvector [pdf]",
       "description": "Comments",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
       "source": "Hacker News",
-      "date": "2026-12-31T22:13:04",
+      "date": "2027-01-01T00:33:49",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,9 +149,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+          "title": "The $25B Eigenvector [pdf]",
           "publisher": "Hacker News",
-          "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
+          "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Grok 5",
+      "description": "Comments",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "date": "2026-12-31T20:43:39",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Grok 5",
+          "publisher": "Hacker News",
+          "url": "https://spacexsi.com/news/grok-5"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "No One Knows What's Coming",
           "publisher": "Hacker News",
           "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "description": "Comments",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "date": "2026-12-31T15:01:25",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "ChatGPT Desktop uploads local code with training and analytics off",
-          "publisher": "Hacker News",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
         }
       ],
       "faculty_summary": "Comments"
