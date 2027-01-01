@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:05:01.807606",
+  "generated_at": "2027-01-01T10:05:06.036534",
   "total_items": 10,
   "items": [
     {
@@ -92,6 +92,50 @@
     },
     {
       "type": "article",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "description": "Comments",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "Hacker News",
+      "date": "2027-01-01T08:13:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+          "publisher": "Hacker News",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "date": "2026-12-31T22:33:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51139671"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Another jaguar spotted in Arizona, raising hope for species in US",
       "description": "Comments",
       "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
@@ -158,28 +202,6 @@
     },
     {
       "type": "article",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "source": "Hacker News",
-      "date": "2026-12-31T22:33:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51139671"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Optimus Gen 3 plays soccer [video]",
       "description": "Comments",
       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
@@ -196,28 +218,6 @@
           "title": "Optimus Gen 3 plays soccer [video]",
           "publisher": "Hacker News",
           "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "\"Read Kierkegaard. and Flush.\"",
-      "description": "Comments",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-      "source": "Hacker News",
-      "date": "2026-12-29T19:37:40",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "\"Read Kierkegaard. and Flush.\"",
-          "publisher": "Hacker News",
-          "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush"
         }
       ],
       "faculty_summary": "Comments"
