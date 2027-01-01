@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:04:35.092527",
+  "generated_at": "2027-01-01T23:04:46.731381",
   "total_items": 10,
   "items": [
     {
@@ -48,7 +48,29 @@
     },
     {
       "type": "article",
-      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "date": "2027-01-01T14:12:19",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51147014"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
       "description": "Comments",
       "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "source": "Hacker News",
@@ -61,75 +83,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+          "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
           "publisher": "Hacker News",
           "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "localhost has automatic subdomains",
-      "description": "Comments",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News",
-      "date": "2027-01-01T12:46:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "localhost has automatic subdomains",
-          "publisher": "Hacker News",
-          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "description": "Comments",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "source": "Hacker News",
-      "date": "2027-01-01T15:43:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What if the bottleneck is software demand, not supply?",
-          "publisher": "Hacker News",
-          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "source": "Hacker News",
-      "date": "2027-01-01T18:48:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Tell HN: Travis CI shutting down by July 2027",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51150413"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,6 +114,94 @@
     },
     {
       "type": "article",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "description": "Comments",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "Hacker News",
+      "date": "2027-01-01T15:43:02",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "What if the bottleneck is software demand, not supply?",
+          "publisher": "Hacker News",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "localhost has automatic subdomains",
+      "description": "Comments",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "date": "2027-01-01T12:46:10",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "localhost has automatic subdomains",
+          "publisher": "Hacker News",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "description": "Comments",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "Hacker News",
+      "date": "2027-01-01T22:25:11",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Is there anything left in the dream of cold fusion?",
+          "publisher": "Hacker News",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "description": "Comments",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "Hacker News",
+      "date": "2026-12-28T19:09:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Vim flaw allows Linux, macOS command execution when opening files",
+          "publisher": "Hacker News",
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
       "description": "Comments",
       "url": "https://www.heliosinc.ai/engineer",
@@ -174,50 +218,6 @@
           "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
           "publisher": "Hacker News",
           "url": "https://www.heliosinc.ai/engineer"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "description": "Comments",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "Hacker News",
-      "date": "2027-01-01T16:38:30",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Newer Claude seems more willing to implement user tracking",
-          "publisher": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Fil-C's Legacy Capability Models",
-      "description": "Comments",
-      "url": "https://fil-c.org/legacy_capability_models",
-      "source": "Hacker News",
-      "date": "2027-01-01T20:03:12",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Fil-C's Legacy Capability Models",
-          "publisher": "Hacker News",
-          "url": "https://fil-c.org/legacy_capability_models"
         }
       ],
       "faculty_summary": "Comments"
