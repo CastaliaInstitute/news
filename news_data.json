@@ -1,56 +1,7 @@
 {
-  "generated_at": "2027-01-01T18:05:17.309747",
+  "generated_at": "2027-01-01T19:04:24.020245",
   "total_items": 10,
   "items": [
-    {
-      "type": "model_release",
-      "title": "\ud83e\udd16 New Model: hanzoai/zen-designer-235b-a22b-thinking",
-      "description": "Downloads: 0 | Likes: 0",
-      "url": "https://huggingface.co/hanzoai/zen-designer-235b-a22b-thinking",
-      "source": "Hugging Face",
-      "date": "2027-01-01T18:03:47.000Z",
-      "metadata": {
-        "downloads": 0,
-        "likes": 0,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "designer-thinking",
-          "image-text-to-text",
-          "hanzo-edition",
-          "zen",
-          "zenlm",
-          "hanzo-ai",
-          "zoo-labs",
-          "apache-2.0",
-          "vision",
-          "multimodal",
-          "design",
-          "thinking-mode",
-          "moe",
-          "zoo-gym",
-          "text-generation",
-          "visual-reasoning",
-          "visual-question-answering",
-          "en",
-          "zh",
-          "base_model:zenlm/zen-designer-235b-a22b-thinking",
-          "base_model:finetune:zenlm/zen-designer-235b-a22b-thinking",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us"
-        ]
-      },
-      "relevance_score": 0.0880316063899495,
-      "sources": [
-        {
-          "title": "\ud83e\udd16 New Model: hanzoai/zen-designer-235b-a22b-thinking",
-          "publisher": "Hugging Face",
-          "url": "https://huggingface.co/hanzoai/zen-designer-235b-a22b-thinking"
-        }
-      ],
-      "faculty_summary": "Downloads: 0 | Likes: 0"
-    },
     {
       "type": "article",
       "title": "TRELLIS.3",
@@ -119,11 +70,11 @@
     },
     {
       "type": "article",
-      "title": "Crusader Kings III and AI Use",
+      "title": "Newer Claude seems more willing to implement user tracking",
       "description": "Comments",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "Hacker News",
-      "date": "2027-01-01T16:24:32",
+      "date": "2027-01-01T16:38:30",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -132,20 +83,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Crusader Kings III and AI Use",
+          "title": "Newer Claude seems more willing to implement user tracking",
           "publisher": "Hacker News",
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Public Domain Day 2027 in Literature",
+      "title": "Oopsie: A new project from Matt Godbolt",
       "description": "Comments",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "url": "https://ooopsie.dev/#program=sum-array",
       "source": "Hacker News",
-      "date": "2027-01-01T15:09:29",
+      "date": "2027-01-01T18:32:25",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -154,9 +105,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Public Domain Day 2027 in Literature",
+          "title": "Oopsie: A new project from Matt Godbolt",
           "publisher": "Hacker News",
-          "url": "https://standardebooks.org/blog/public-domain-day-2027"
+          "url": "https://ooopsie.dev/#program=sum-array"
         }
       ],
       "faculty_summary": "Comments"
@@ -185,11 +136,11 @@
     },
     {
       "type": "article",
-      "title": "Functor, Applicative, Monad",
+      "title": "Public Domain Day 2027 in Literature",
       "description": "Comments",
-      "url": "https://vitez.me/functor-applicative-monad",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
       "source": "Hacker News",
-      "date": "2027-01-01T16:00:09",
+      "date": "2027-01-01T15:09:29",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -198,9 +149,53 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Functor, Applicative, Monad",
+          "title": "Public Domain Day 2027 in Literature",
           "publisher": "Hacker News",
-          "url": "https://vitez.me/functor-applicative-monad"
+          "url": "https://standardebooks.org/blog/public-domain-day-2027"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "description": "Comments",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "source": "Hacker News",
+      "date": "2026-12-29T23:25:45",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Bell: A Muon Detecting Christmas Ornament",
+          "publisher": "Hacker News",
+          "url": "https://github.com/idlehandsdev/the-bell"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News",
+      "date": "2027-01-01T13:04:49",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51146328"
         }
       ],
       "faculty_summary": "Comments"
@@ -223,28 +218,6 @@
           "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
           "publisher": "Hacker News",
           "url": "https://www.workatastartup.com/jobs/130666"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "description": "Comments",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "source": "Hacker News",
-      "date": "2027-01-01T15:04:49",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "publisher": "Hacker News",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
         }
       ],
       "faculty_summary": "Comments"
