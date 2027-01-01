@@ -1,7 +1,67 @@
 {
-  "generated_at": "2027-01-01T12:05:48.343499",
+  "generated_at": "2027-01-01T13:05:07.041736",
   "total_items": 10,
   "items": [
+    {
+      "type": "model_release",
+      "title": "\ud83e\udd16 New Model: AlperKTS/KTS-Bilge-9B-Reasoning-NVFP4",
+      "description": "Downloads: 180 | Likes: 2",
+      "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-NVFP4",
+      "source": "Hugging Face",
+      "date": "2027-01-01T13:02:55.000Z",
+      "metadata": {
+        "downloads": 180,
+        "likes": 2,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3",
+          "text-generation",
+          "nvfp4",
+          "blackwell",
+          "compressed-tensors",
+          "vllm",
+          "turkish",
+          "reasoning",
+          "conversational",
+          "tr",
+          "en",
+          "dataset:MarulAI/Marul-SFT-TR",
+          "dataset:serhatkagans/turkish-chat-sft-v4",
+          "dataset:barandinho/turkish-reasoning-distilled-sft",
+          "dataset:bugrabilge/Bilge-Turkish-CoT-50K",
+          "dataset:AlicanKiraz0/Turkce-Atlas-Instruct",
+          "dataset:ytu-ce-cosmos/gsm8k_tr",
+          "dataset:ituperceptron/turkish-tool-calling",
+          "dataset:bilalabic/turkish-tool-calling",
+          "dataset:Trendyol/Trendyol-Cybersecurity-Instruction-Tuning-Dataset",
+          "dataset:AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1",
+          "dataset:erenfazlioglu/turkish-instruct-reasoning-dpo-3.4m",
+          "dataset:yusufbaykaloglu/helpsteer3-tr",
+          "dataset:barandinho/DAPO-Math-14k-Turkish",
+          "dataset:barandinho/turkish-mcq-rlvr",
+          "base_model:AlperKTS/KTS-Bilge-9B-Reasoning",
+          "base_model:quantized:AlperKTS/KTS-Bilge-9B-Reasoning",
+          "license:other",
+          "text-generation-inference",
+          "endpoints_compatible",
+          "8-bit",
+          "region:us"
+        ],
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.0830164781596556,
+      "sources": [
+        {
+          "title": "\ud83e\udd16 New Model: AlperKTS/KTS-Bilge-9B-Reasoning-NVFP4",
+          "publisher": "Hugging Face",
+          "url": "https://huggingface.co/AlperKTS/KTS-Bilge-9B-Reasoning-NVFP4"
+        }
+      ],
+      "faculty_summary": "Downloads: 180 | Likes: 2"
+    },
     {
       "type": "article",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
@@ -48,28 +108,6 @@
     },
     {
       "type": "article",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "description": "Comments",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "source": "Hacker News",
-      "date": "2027-01-01T05:54:22",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-          "publisher": "Hacker News",
-          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "description": "Comments",
       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
@@ -86,6 +124,28 @@
           "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
           "publisher": "Hacker News",
           "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "description": "Comments",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "Hacker News",
+      "date": "2027-01-01T05:54:22",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "publisher": "Hacker News",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
         }
       ],
       "faculty_summary": "Comments"
@@ -114,6 +174,28 @@
     },
     {
       "type": "article",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "description": "Comments",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "Hacker News",
+      "date": "2027-01-01T12:02:37",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Tell HN: You can't ever change your Anthropic email",
+          "publisher": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51145835"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51139671",
@@ -136,11 +218,11 @@
     },
     {
       "type": "article",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "title": "How not to release historic source code",
       "description": "Comments",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
       "source": "Hacker News",
-      "date": "2026-12-30T04:35:53",
+      "date": "2027-01-01T12:23:28",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -149,20 +231,20 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+          "title": "How not to release historic source code",
           "publisher": "Hacker News",
-          "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91"
+          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
         }
       ],
       "faculty_summary": "Comments"
     },
     {
       "type": "article",
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "title": "Lisp Interpreter in SQL (2025)",
       "description": "Comments",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
       "source": "Hacker News",
-      "date": "2026-12-31T21:37:17",
+      "date": "2026-12-30T05:17:55",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -171,53 +253,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Squid reveal a different evolutionary route to complex nervous systems",
+          "title": "Lisp Interpreter in SQL (2025)",
           "publisher": "Hacker News",
-          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Bliss lies on the other side of boredom",
-      "description": "Comments",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "source": "Hacker News",
-      "date": "2026-12-31T18:36:08",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Bliss lies on the other side of boredom",
-          "publisher": "Hacker News",
-          "url": "https://www.henrikkarlsson.xyz/p/boredom"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "description": "Comments",
-      "url": "https://github.com/ianchitdas/Cadence",
-      "source": "Hacker News",
-      "date": "2027-01-01T10:46:35",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-          "publisher": "Hacker News",
-          "url": "https://github.com/ianchitdas/Cadence"
+          "url": "https://explainextended.com/2025/12/31/happy-new-year-17/"
         }
       ],
       "faculty_summary": "Comments"
