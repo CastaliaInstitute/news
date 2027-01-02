@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:04:24.925963",
+  "generated_at": "2027-01-02T14:04:34.147316",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
         "source_excerpt": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequate for the tested collections and intended use. We then used relevant standards to refine the schema's terminology and representation, producing the final 37-field Data Snapshot Metadata Schema. The source code is available at https://github.com/worldbank/ai4data/tree/main/experimental/schema-development."
       },
-      "relevance_score": 0.02583385528922313,
+      "relevance_score": 0.025793425120459776,
       "sources": [
         {
           "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.025565266646685986,
+      "relevance_score": 0.025626916445568908,
       "sources": [
         {
           "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
@@ -73,6 +73,50 @@
     },
     {
       "type": "article",
+      "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+      "description": "Comments",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "source": "Hacker News",
+      "date": "2027-01-02T13:29:44",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+          "publisher": "Hacker News",
+          "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "description": "Comments",
+      "url": "https://42-decks.vercel.app/",
+      "source": "Hacker News",
+      "date": "2027-01-02T12:08:03",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+          "publisher": "Hacker News",
+          "url": "https://42-decks.vercel.app/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Stewart Brand has died",
       "description": "Comments",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
@@ -95,28 +139,6 @@
     },
     {
       "type": "article",
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-      "description": "Comments",
-      "url": "https://data.pewdiepie.com/",
-      "source": "Hacker News",
-      "date": "2027-01-02T11:58:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-          "publisher": "Hacker News",
-          "url": "https://data.pewdiepie.com/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Blood language: More sweat and tears than proper benchmarking",
       "description": "Comments",
       "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
@@ -133,6 +155,28 @@
           "title": "Blood language: More sweat and tears than proper benchmarking",
           "publisher": "Hacker News",
           "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "description": "Comments",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "source": "Hacker News",
+      "date": "2027-01-02T13:12:43",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+          "publisher": "Hacker News",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838"
         }
       ],
       "faculty_summary": "Comments"
@@ -177,50 +221,6 @@
           "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
           "publisher": "Hacker News",
           "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "description": "Comments",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "Hacker News",
-      "date": "2027-01-01T14:12:19",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Ask HN: What tools are you using to avoid AI lock in?",
-          "publisher": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51147014"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "description": "Comments",
-      "url": "https://ghost.hack.build",
-      "source": "Hacker News",
-      "date": "2027-01-02T04:13:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "StarCraft Ghost Full Game Restored (Mostly)",
-          "publisher": "Hacker News",
-          "url": "https://ghost.hack.build"
         }
       ],
       "faculty_summary": "Comments"
