@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:05:25.322805",
+  "generated_at": "2027-01-02T11:04:36.295088",
   "total_items": 10,
   "items": [
     {
@@ -117,28 +117,6 @@
     },
     {
       "type": "article",
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "description": "Comments",
-      "url": "https://ghost.hack.build",
-      "source": "Hacker News",
-      "date": "2027-01-02T04:13:42",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "StarCraft Ghost Full Game Restored (Mostly)",
-          "publisher": "Hacker News",
-          "url": "https://ghost.hack.build"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "description": "Comments",
       "url": "https://font.subf.dev/?v=8",
@@ -177,6 +155,28 @@
           "title": "Ask HN: What tools are you using to avoid AI lock in?",
           "publisher": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51147014"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "description": "Comments",
+      "url": "https://ghost.hack.build",
+      "source": "Hacker News",
+      "date": "2027-01-02T04:13:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "publisher": "Hacker News",
+          "url": "https://ghost.hack.build"
         }
       ],
       "faculty_summary": "Comments"
