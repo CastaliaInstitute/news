@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:05:11.011009",
+  "generated_at": "2027-01-02T08:05:22.888443",
   "total_items": 10,
   "items": [
     {
@@ -61,7 +61,7 @@
         "author": "Jaeseok Kim, Anand Kumar Mishra",
         "source_excerpt": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform."
       },
-      "relevance_score": 0.02438629189493176,
+      "relevance_score": 0.024460509263159968,
       "sources": [
         {
           "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
@@ -139,6 +139,28 @@
     },
     {
       "type": "article",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "description": "Comments",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Hacker News",
+      "date": "2027-01-02T05:49:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "publisher": "Hacker News",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "2026 in LLMs: The year of tools in a loop",
       "description": "Comments",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -155,28 +177,6 @@
           "title": "2026 in LLMs: The year of tools in a loop",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "TRELLIS.3",
-      "description": "Comments",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "source": "Hacker News",
-      "date": "2027-01-01T17:06:58",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "TRELLIS.3",
-          "publisher": "Hacker News",
-          "url": "https://microsoft.github.io/TRELLIS.3/"
         }
       ],
       "faculty_summary": "Comments"
@@ -205,11 +205,11 @@
     },
     {
       "type": "article",
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "title": "TRELLIS.3",
       "description": "Comments",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
-      "date": "2027-01-02T04:43:15",
+      "date": "2027-01-01T17:06:58",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -218,9 +218,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+          "title": "TRELLIS.3",
           "publisher": "Hacker News",
-          "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
+          "url": "https://microsoft.github.io/TRELLIS.3/"
         }
       ],
       "faculty_summary": "Comments"
