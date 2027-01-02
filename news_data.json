@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:05:40.549575",
+  "generated_at": "2027-01-02T03:05:17.986414",
   "total_items": 10,
   "items": [
     {
@@ -48,7 +48,29 @@
     },
     {
       "type": "article",
-      "title": "OpenAudible Has Been Discontinued",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Comments",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "date": "2027-01-02T01:14:47",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "publisher": "Hacker News",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "OpenAudible has been discontinued",
       "description": "Comments",
       "url": "https://openaudible.org/",
       "source": "Hacker News",
@@ -61,7 +83,7 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "OpenAudible Has Been Discontinued",
+          "title": "OpenAudible has been discontinued",
           "publisher": "Hacker News",
           "url": "https://openaudible.org/"
         }
@@ -136,6 +158,28 @@
     },
     {
       "type": "article",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "description": "Comments",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "date": "2027-01-02T01:59:26",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+          "publisher": "Hacker News",
+          "url": "https://www.petervijeh.com/projects/iran-strike"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Detecting speech without AI in just 18 KiB of C",
       "description": "Comments",
       "url": "https://arxiv.org/abs/2612.49265",
@@ -174,50 +218,6 @@
           "title": "What if the bottleneck is software demand, not supply?",
           "publisher": "Hacker News",
           "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "localhost has automatic subdomains",
-      "description": "Comments",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News",
-      "date": "2027-01-01T12:46:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "localhost has automatic subdomains",
-          "publisher": "Hacker News",
-          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "description": "Comments",
-      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "source": "Hacker News",
-      "date": "2027-01-01T22:25:11",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Is there anything left in the dream of cold fusion?",
-          "publisher": "Hacker News",
-          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
         }
       ],
       "faculty_summary": "Comments"
