@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:04:44.381327",
+  "generated_at": "2027-01-02T10:05:25.322805",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "description": "Comments",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Hacker News",
+      "date": "2027-01-02T05:49:21",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "publisher": "Hacker News",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "description": "Comments",
       "url": "https://ghost.hack.build",
@@ -117,11 +139,11 @@
     },
     {
       "type": "article",
-      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "description": "Comments",
-      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "url": "https://font.subf.dev/?v=8",
       "source": "Hacker News",
-      "date": "2027-01-02T05:49:21",
+      "date": "2027-01-02T08:15:53",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -130,9 +152,9 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
           "publisher": "Hacker News",
-          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+          "url": "https://font.subf.dev/?v=8"
         }
       ],
       "faculty_summary": "Comments"
@@ -199,28 +221,6 @@
           "title": "2026 in LLMs: The year of tools in a loop",
           "publisher": "Hacker News",
           "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "How many hours does it take to make a friend?",
-      "description": "Comments",
-      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
-      "source": "Hacker News",
-      "date": "2026-12-31T09:24:37",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "How many hours does it take to make a friend?",
-          "publisher": "Hacker News",
-          "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
         }
       ],
       "faculty_summary": "Comments"
