@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:06:07.657124",
+  "generated_at": "2027-01-02T13:04:24.925963",
   "total_items": 10,
   "items": [
     {
@@ -95,6 +95,28 @@
     },
     {
       "type": "article",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "description": "Comments",
+      "url": "https://data.pewdiepie.com/",
+      "source": "Hacker News",
+      "date": "2027-01-02T11:58:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+          "publisher": "Hacker News",
+          "url": "https://data.pewdiepie.com/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Blood language: More sweat and tears than proper benchmarking",
       "description": "Comments",
       "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
@@ -139,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "description": "Comments",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "source": "Hacker News",
+      "date": "2027-01-02T11:48:35",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "publisher": "Hacker News",
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "description": "Comments",
       "url": "https://news.ycombinator.com/item?id=51147014",
@@ -177,50 +221,6 @@
           "title": "StarCraft Ghost Full Game Restored (Mostly)",
           "publisher": "Hacker News",
           "url": "https://ghost.hack.build"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "3D printing: How we print our own server parts",
-      "description": "Comments",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "source": "Hacker News",
-      "date": "2026-12-30T18:55:50",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "3D printing: How we print our own server parts",
-          "publisher": "Hacker News",
-          "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "description": "Comments",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "source": "Hacker News",
-      "date": "2027-01-02T01:14:47",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "2026 in LLMs: The year of tools in a loop",
-          "publisher": "Hacker News",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
         }
       ],
       "faculty_summary": "Comments"
