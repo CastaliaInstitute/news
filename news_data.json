@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:05:50.178155",
+  "generated_at": "2027-01-02T02:05:40.549575",
   "total_items": 10,
   "items": [
     {
@@ -48,6 +48,28 @@
     },
     {
       "type": "article",
+      "title": "OpenAudible Has Been Discontinued",
+      "description": "Comments",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News",
+      "date": "2027-01-02T00:52:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "OpenAudible Has Been Discontinued",
+          "publisher": "Hacker News",
+          "url": "https://openaudible.org/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "description": "Comments",
       "url": "https://ooopsie.dev/",
@@ -70,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "description": "Comments",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "source": "Hacker News",
-      "date": "2027-01-01T20:14:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-          "publisher": "Hacker News",
-          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
       "description": "Comments",
       "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
@@ -108,6 +108,28 @@
           "title": "Vim flaw allows Linux, macOS command execution when opening files",
           "publisher": "Hacker News",
           "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "description": "Comments",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "date": "2027-01-01T20:14:16",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+          "publisher": "Hacker News",
+          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
         }
       ],
       "faculty_summary": "Comments"
@@ -196,28 +218,6 @@
           "title": "Is there anything left in the dream of cold fusion?",
           "publisher": "Hacker News",
           "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "source": "Hacker News",
-      "date": "2027-01-01T16:58:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-          "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace"
         }
       ],
       "faculty_summary": "Comments"
