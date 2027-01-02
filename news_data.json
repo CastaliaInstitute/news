@@ -1,7 +1,76 @@
 {
-  "generated_at": "2027-01-02T04:04:58.334111",
+  "generated_at": "2027-01-02T05:05:05.720889",
   "total_items": 10,
   "items": [
+    {
+      "type": "article",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "description": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be ...",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv",
+      "date": "2027-01-02T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
+        "source_excerpt": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequate for the tested collections and intended use. We then used relevant standards to refine the schema's terminology and representation, producing the final 37-field Data Snapshot Metadata Schema. The source code is available at https://github.com/worldbank/ai4data/tree/main/experimental/schema-development."
+      },
+      "relevance_score": 0.02583385528922313,
+      "sources": [
+        {
+          "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.49306"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be ..."
+    },
+    {
+      "type": "article",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "description": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to per...",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv",
+      "date": "2027-01-02T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Agastya Seth, Yash Tomar, Sehej Jain",
+        "source_excerpt": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+        "matched_keywords": [
+          "reasoning"
+        ]
+      },
+      "relevance_score": 0.025565266646685986,
+      "sources": [
+        {
+          "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.49335"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to per..."
+    },
+    {
+      "type": "article",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "description": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across fou...",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv",
+      "date": "2027-01-02T05:00:00",
+      "metadata": {
+        "feed_url": "https://arxiv.org/rss/cs.AI",
+        "author": "Jaeseok Kim, Anand Kumar Mishra",
+        "source_excerpt": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform."
+      },
+      "relevance_score": 0.02438629189493176,
+      "sources": [
+        {
+          "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.49295"
+        }
+      ],
+      "faculty_summary": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across fou..."
+    },
     {
       "type": "article",
       "title": "Stewart Brand has died",
@@ -92,6 +161,28 @@
     },
     {
       "type": "article",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "description": "Comments",
+      "url": "https://ghost.hack.build",
+      "source": "Hacker News",
+      "date": "2027-01-02T04:13:42",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "publisher": "Hacker News",
+          "url": "https://ghost.hack.build"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
       "description": "Comments",
       "url": "https://ooopsie.dev/",
@@ -130,94 +221,6 @@
           "title": "Vim flaw allows Linux, macOS command execution when opening files",
           "publisher": "Hacker News",
           "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "description": "Comments",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "source": "Hacker News",
-      "date": "2027-01-01T20:14:16",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-          "publisher": "Hacker News",
-          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "description": "Comments",
-      "url": "https://www.petervijeh.com/projects/iran-strike",
-      "source": "Hacker News",
-      "date": "2027-01-02T01:59:26",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-          "publisher": "Hacker News",
-          "url": "https://www.petervijeh.com/projects/iran-strike"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "localhost has automatic subdomains",
-      "description": "Comments",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News",
-      "date": "2027-01-01T12:46:10",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "localhost has automatic subdomains",
-          "publisher": "Hacker News",
-          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "description": "Comments",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "source": "Hacker News",
-      "date": "2027-01-01T15:43:02",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "What if the bottleneck is software demand, not supply?",
-          "publisher": "Hacker News",
-          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
         }
       ],
       "faculty_summary": "Comments"
