@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:06:03.004958",
+  "generated_at": "2027-01-02T07:05:11.011009",
   "total_items": 10,
   "items": [
     {
@@ -14,7 +14,7 @@
         "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
         "source_excerpt": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequate for the tested collections and intended use. We then used relevant standards to refine the schema's terminology and representation, producing the final 37-field Data Snapshot Metadata Schema. The source code is available at https://github.com/worldbank/ai4data/tree/main/experimental/schema-development."
       },
-      "relevance_score": 0.02579332483581867,
+      "relevance_score": 0.02583385528922313,
       "sources": [
         {
           "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
@@ -39,7 +39,7 @@
           "reasoning"
         ]
       },
-      "relevance_score": 0.025527432961128985,
+      "relevance_score": 0.025565266646685986,
       "sources": [
         {
           "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
@@ -61,7 +61,7 @@
         "author": "Jaeseok Kim, Anand Kumar Mishra",
         "source_excerpt": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform."
       },
-      "relevance_score": 0.024360527264889475,
+      "relevance_score": 0.02438629189493176,
       "sources": [
         {
           "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
@@ -183,6 +183,28 @@
     },
     {
       "type": "article",
+      "title": "3D printing: How we print our own server parts",
+      "description": "Comments",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "source": "Hacker News",
+      "date": "2026-12-30T18:55:50",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "3D printing: How we print our own server parts",
+          "publisher": "Hacker News",
+          "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
       "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
       "description": "Comments",
       "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
@@ -199,28 +221,6 @@
           "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
           "publisher": "Hacker News",
           "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "description": "Comments",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "source": "Hacker News",
-      "date": "2026-12-28T19:09:21",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Vim flaw allows Linux, macOS command execution when opening files",
-          "publisher": "Hacker News",
-          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
         }
       ],
       "faculty_summary": "Comments"
