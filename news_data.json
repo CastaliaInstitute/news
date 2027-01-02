@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:07:51.744106",
+  "generated_at": "2027-01-02T01:05:50.178155",
   "total_items": 10,
   "items": [
     {
@@ -92,28 +92,6 @@
     },
     {
       "type": "article",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "description": "Comments",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "source": "Hacker News",
-      "date": "2027-01-01T20:54:03",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "Detecting speech without AI in just 18 KiB of C",
-          "publisher": "Hacker News",
-          "url": "https://arxiv.org/abs/2612.49265"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
       "description": "Comments",
       "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
@@ -130,6 +108,28 @@
           "title": "Vim flaw allows Linux, macOS command execution when opening files",
           "publisher": "Hacker News",
           "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "Comments",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "date": "2027-01-01T20:54:03",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "publisher": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.49265"
         }
       ],
       "faculty_summary": "Comments"
@@ -158,28 +158,6 @@
     },
     {
       "type": "article",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "description": "Comments",
-      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "source": "Hacker News",
-      "date": "2027-01-01T16:58:18",
-      "metadata": {
-        "feed_url": "https://news.ycombinator.com/rss",
-        "author": "",
-        "source_excerpt": "Comments"
-      },
-      "relevance_score": 0.0,
-      "sources": [
-        {
-          "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-          "publisher": "Hacker News",
-          "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace"
-        }
-      ],
-      "faculty_summary": "Comments"
-    },
-    {
-      "type": "article",
       "title": "localhost has automatic subdomains",
       "description": "Comments",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
@@ -202,11 +180,11 @@
     },
     {
       "type": "article",
-      "title": "We got a copy of a scammer's computer drive",
+      "title": "Is there anything left in the dream of cold fusion?",
       "description": "Comments",
-      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "source": "Hacker News",
-      "date": "2027-01-01T03:22:05",
+      "date": "2027-01-01T22:25:11",
       "metadata": {
         "feed_url": "https://news.ycombinator.com/rss",
         "author": "",
@@ -215,9 +193,31 @@
       "relevance_score": 0.0,
       "sources": [
         {
-          "title": "We got a copy of a scammer's computer drive",
+          "title": "Is there anything left in the dream of cold fusion?",
           "publisher": "Hacker News",
-          "url": "https://techxplore.com/news/2026-12-scammer-revealed.html"
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+        }
+      ],
+      "faculty_summary": "Comments"
+    },
+    {
+      "type": "article",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "description": "Comments",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "source": "Hacker News",
+      "date": "2027-01-01T16:58:18",
+      "metadata": {
+        "feed_url": "https://news.ycombinator.com/rss",
+        "author": "",
+        "source_excerpt": "Comments"
+      },
+      "relevance_score": 0.0,
+      "sources": [
+        {
+          "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+          "publisher": "Hacker News",
+          "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace"
         }
       ],
       "faculty_summary": "Comments"
